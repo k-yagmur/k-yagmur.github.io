@@ -214,7 +214,7 @@ def build(lang):
         "transfer.intro": e(t(tr_["intro"], lang)), "transfer.rows": rows,
         "soft.t1": e(t(d["softskills"]["title"], lang)[0]), "soft.t2": e(t(d["softskills"]["title"], lang)[1]),
         "soft.intro": e(t(d["softskills"]["intro"], lang)),
-        "soft.items": "\n".join(f'''    <article class="soft-card" data-reveal><span class="soft-no mono">{i:02d}</span><h3>{e(t(x["skill"], lang))}</h3><p>{e(t(x["example"], lang))}</p><p class="soft-proof mono">{ui["proof"]}: {proof_links(x["proof"])}</p></article>''' for i, x in enumerate(d["softskills"]["items"], 1)),
+        "soft.items": "\n".join(f'''    <article class="soft-card" data-reveal><span class="soft-no mono">{i:02d}</span><h3>{e(t(x["skill"], lang))}</h3><p>{e(t(x["example"], lang))}</p><p class="soft-proof mono">{ui["proof"]}: {proof_links(x["proof"])}{"".join(f'<a href="{e(l["url"])}" target="_blank" rel="noopener">{e(t(l["label"], lang))} ↗</a>' for l in x.get("links", []))}</p></article>''' for i, x in enumerate(d["softskills"]["items"], 1)),
         "skills": skills, "keywords": " — ".join(d["keywords"]),
         "experience": "\n".join(xp), "education": edu, "certificates": certs, "languages": langs,
         "socials": socials,

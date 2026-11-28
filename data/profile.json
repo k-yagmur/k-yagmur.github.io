@@ -1244,6 +1244,26 @@
     "items": [
       {
         "skill": {
+          "tr": "Topluluk çalışmaları ve organizasyon",
+          "en": "Community work and organization"
+        },
+        "example": {
+          "tr": "Pandemi döneminde Biricik Bilim bilim topluluğunun yönetiminde görev aldım. Üniversite öğrencilerinden oluşan ekipte, ortak sorumluluk ve katılımı esas alan yatay bir çalışma modeliyle ilerledik. Haftalık içerik planlarının oluşturulmasında, araştırma konularının belirlenmesinde ve ekip içi görev paylaşımında aktif rol aldım; bilimsel etkinliklerin organizasyonuna katkıda bulundum ve topluluk adına bilimsel sunumlar yaptım.",
+          "en": "During the pandemic I served on the management team of the Biricik Bilim science community. Our team of university students worked in a flat structure built on shared responsibility and participation. I took an active role in weekly content planning, choosing research topics and dividing tasks across the team; I helped organize science events and gave scientific presentations on behalf of the community."
+        },
+        "proof": [],
+        "links": [
+          {
+            "label": {
+              "tr": "Etkinlik videosu: Astroparçacık Fiziği (2021)",
+              "en": "Event video: Astroparticle Physics (2021)"
+            },
+            "url": "https://www.youtube.com/watch?v=OVEakJ7K0dY"
+          }
+        ]
+      },
+      {
+        "skill": {
           "tr": "Takım çalışması",
           "en": "Teamwork"
         },
