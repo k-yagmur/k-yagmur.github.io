@@ -1292,8 +1292,8 @@
       },
       {
         "skill": {
-          "tr": "Dürüst raporlama ve eleştirel düşünme",
-          "en": "Honest reporting and critical thinking"
+          "tr": "Raporlama ve eleştirel düşünme",
+          "en": "Reporting and critical thinking"
         },
         "example": {
           "tr": "Landsat çalışmasında 2010 sahnesindeki bulutların hesapları bozduğunu raporda açıkça yazdım. Mühendislik firmasındaki stajımda iş akışı ve operasyonel süreç optimizasyonuna dair gözlemlerimi raporuma açıkça ekledim.",
