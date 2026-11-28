@@ -1,0 +1,1328 @@
+{
+  "_readme": "TEK KAYNAK. Site ve CV'ler bu dosyadan üretilir. Her metin alanı {tr, en}. Rakamlar yalnızca kanıtı olan kaynaklardan; kaynak alanı dosya yerini gösterir (yayında görünmez).",
+  "meta": {
+    "name": "Yağmur Koca",
+    "updated": "2026-11-28",
+    "email": "koca_yagmur@icloud.com",
+    "github": "https://github.com/k-yagmur",
+    "linkedin": "",
+    "location": {
+      "tr": "Adana · Ankara'ya taşınmaya ve uzaktan çalışmaya açık",
+      "en": "Adana, Türkiye · open to relocating to Ankara or remote work"
+    }
+  },
+  "hero": {
+    "role": {
+      "tr": "Veri Analisti · Data Scientist · Araştırmacı",
+      "en": "Data Analyst · Data Scientist · Researcher"
+    },
+    "headline": {
+      "tr": [
+        "Veriden",
+        "karara."
+      ],
+      "en": [
+        "From data",
+        "to decisions."
+      ]
+    },
+    "sub": {
+      "tr": "Uzay Bilimleri ve Teknolojileri mezunuyum ve Astronomi ve Astrofizik alanında yüksek lisans mezunuyum. Farklı disiplinlerden gelen verileri analiz etmeye, karmaşık problemleri veri odaklı yaklaşımlarla ele almaya ilgi duyuyorum. Bilimsel araştırma geçmişimi Python, veri analizi ve makine öğrenmesi becerilerimle birleştirerek farklı alanlardaki veri problemlerine çözümler geliştiriyor, analitik yetkinliklerimi veri bilimi alanında ilerletiyorum.",
+      "en": "I graduated in Space Sciences and Technologies and hold a master's degree in Astronomy and Astrophysics. I enjoy analyzing data from different disciplines and approaching complex problems in a data-driven way. By combining my scientific research background with Python, data analysis and machine learning, I build solutions to data problems across different fields while advancing my analytical skills in data science."
+    },
+    "eyebrow": {
+      "tr": "VERİ ANALİZİ · VERİ BİLİMİ · ARAŞTIRMA",
+      "en": "DATA ANALYSIS · DATA SCIENCE · RESEARCH"
+    },
+    "titles": {
+      "tr": [
+        "Junior Veri Analisti",
+        "Junior Data Scientist",
+        "Junior Araştırmacı"
+      ],
+      "en": [
+        "Junior Data Analyst",
+        "Junior Data Scientist",
+        "Junior Researcher"
+      ]
+    },
+    "education": [
+      {
+        "tr": "Yüksek Lisans · Astronomi ve Astrofizik · Çukurova Üniversitesi",
+        "en": "MSc · Astronomy and Astrophysics · Çukurova University"
+      },
+      {
+        "tr": "Lisans · Uzay Bilimleri ve Teknolojileri · Akdeniz Üniversitesi",
+        "en": "BSc · Space Sciences and Technologies · Akdeniz University"
+      }
+    ],
+    "cv": {
+      "tr": [
+        {
+          "label": "CV · Veri Analisti",
+          "href": "cv/Yagmur_Koca_CV_Veri_Analisti.pdf"
+        },
+        {
+          "label": "CV · Data Scientist",
+          "href": "cv/Yagmur_Koca_CV_Data_Scientist.pdf"
+        },
+        {
+          "label": "CV · English",
+          "href": "cv/Yagmur_Koca_CV_Data_Scientist_EN.pdf"
+        }
+      ],
+      "en": [
+        {
+          "label": "CV · Data Scientist",
+          "href": "cv/Yagmur_Koca_CV_Data_Scientist_EN.pdf"
+        },
+        {
+          "label": "CV · Türkçe",
+          "href": "cv/Yagmur_Koca_CV_Data_Scientist.pdf"
+        }
+      ]
+    }
+  },
+  "about": {
+    "statement": {
+      "tr": "Akademik araştırma ve veri analizi disiplinini iş süreçlerine taşıyarak farklı problemlere veri odaklı yaklaşıyorum.",
+      "en": "I bring the discipline of academic research and data analysis into business processes, approaching different problems through data."
+    },
+    "story": [
+      {
+        "tr": "Veriyle çalışırken beni en çok motive eden şey, ilk bakışta karmaşık veya dağınık görünen bilgilerin içindeki örüntüleri keşfetmek ve bunlardan anlamlı sonuçlar çıkarmak. Astronomi ve astrofizik araştırmalarından uzaktan algılamaya, makine öğrenmesinden iş süreçlerine kadar farklı alanlarda bu yaklaşımı uygulama fırsatı buldum.",
+        "en": "What motivates me most when working with data is uncovering the patterns hidden in information that looks complex or messy at first glance, and drawing meaningful conclusions from them. I have had the chance to apply this approach across many fields, from astronomy and astrophysics research to remote sensing, and from machine learning to business processes."
+      },
+      {
+        "tr": "Lisans eğitimim sırasında Python kullanarak Güneş tayfındaki çizgilerin otomatik teşhisine yönelik algoritmalar geliştirdim ve uydu görüntüleri üzerinden zamansal değişim analizleri gerçekleştirdim. Yüksek lisans araştırmamda ise Hubble Uzay Teleskobu'nun yaklaşık 22 milyon astronomik kaynak içeren PHATTER veri setiyle çalışarak, M33 gökadasındaki kaynakların fotometrik özelliklerinden yararlanıp yeni gezegenimsi bulutsu adaylarını araştırdım.",
+        "en": "During my bachelor's degree I developed Python algorithms for automated identification of lines in the solar spectrum and carried out temporal change analyses on satellite imagery. In my master's research I worked with the Hubble Space Telescope's PHATTER dataset of roughly 22 million astronomical sources, using the photometric properties of sources in the M33 galaxy to search for new planetary nebula candidates."
+      },
+      {
+        "tr": "Akademik çalışmalarımın yanı sıra freelance projelerde uydu görüntülerinin analizi, kentsel değişimin incelenmesi ve dijital ikiz çalışmalarına yönelik veri işleme görevlerinde yer aldım. Mühendislik firmasında süreç ve CRM yönetimi, hukuk alanında İngilizce-Türkçe teknik ve psikolojik metin çevirisi, sokak görüntülerinin etiketlenmesi gibi farklı iş deneyimleri de edindim.",
+        "en": "Alongside my academic work, I took part in freelance projects involving satellite image analysis, the study of urban change, and data processing for digital twin work. I also gained diverse work experience: process and CRM management at an engineering firm, English–Turkish translation of technical and psychological texts in the legal field, and street-level image annotation."
+      },
+      {
+        "tr": "Bu farklı deneyimler, veriyi yalnızca teknik bir çıktı olarak değil, gerçek problemlere ışık tutan bir kaynak olarak değerlendirmemi sağladı. Veri analizi, makine öğrenmesi ve bilimsel araştırma alanlarında kendimi geliştirmeye, farklı veri kaynaklarından anlamlı bilgiler elde ederek bunları kullanılabilir sonuçlara dönüştürmeye odaklanıyorum.",
+        "en": "These different experiences taught me to see data not just as a technical output, but as a resource that sheds light on real problems. I focus on growing in data analysis, machine learning and scientific research, extracting meaningful information from different data sources and turning it into usable results."
+      }
+    ],
+    "proof": [
+      {
+        "value": "22M",
+        "label": {
+          "tr": "Astronomik kaynak",
+          "en": "Astronomical sources"
+        },
+        "sub": {
+          "tr": "PHATTER veri seti",
+          "en": "PHATTER dataset"
+        }
+      },
+      {
+        "value": {
+          "tr": "0,96",
+          "en": "0.96"
+        },
+        "label": {
+          "tr": "Precision",
+          "en": "Precision"
+        },
+        "sub": {
+          "tr": "Dengesiz veri sınıflandırması",
+          "en": "Imbalanced-data classification"
+        }
+      },
+      {
+        "value": {
+          "tr": "%89",
+          "en": "89%"
+        },
+        "label": {
+          "tr": "Recall",
+          "en": "Recall"
+        },
+        "sub": {
+          "tr": "Dolandırıcılık tespiti",
+          "en": "Fraud detection"
+        }
+      }
+    ]
+  },
+  "areas": [
+    {
+      "id": "model",
+      "label": {
+        "tr": "Sınıflandırma ve Anomali",
+        "en": "Classification & Anomaly"
+      }
+    },
+    {
+      "id": "analiz",
+      "label": {
+        "tr": "SQL ve Veri Analizi",
+        "en": "SQL & Data Analysis"
+      }
+    },
+    {
+      "id": "goruntu",
+      "label": {
+        "tr": "Görüntü ve Coğrafi Veri",
+        "en": "Imagery & Geospatial"
+      }
+    },
+    {
+      "id": "otomasyon",
+      "label": {
+        "tr": "Otomasyon ve Dokümantasyon",
+        "en": "Automation & Documentation"
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "tez-ml",
+      "tier": "vitrin",
+      "areas": [
+        "model"
+      ],
+      "year": "2025–2026",
+      "art": "scatter",
+      "title": {
+        "tr": "M33 Gökadası'nda makine öğrenmesi ile gezegenimsi bulutsu tespiti",
+        "en": "Planetary nebula detection in the M33 galaxy with machine learning"
+      },
+      "summary": {
+        "tr": "Yüksek lisans tezimin makine öğrenmesi uygulaması: sektör verisindeki nadir olay ve anomali tespiti problemleriyle benzerlik gösteren, aşırı dengesiz bir veri seti.",
+        "en": "The machine learning application of my MSc thesis: an extremely imbalanced dataset that closely resembles rare-event and anomaly detection problems in industry data."
+      },
+      "problem": {
+        "tr": "Hubble'ın M33 kataloğundaki 285 bin temiz kaynak arasında yalnızca 54 bilinen gezegenimsi bulutsu var. Model, bu iğneleri samanlıkta bulabilir mi?",
+        "en": "Among 285,000 clean sources in Hubble's M33 catalog there are only 54 known planetary nebulae. Can a model find these needles in the haystack?"
+      },
+      "method": {
+        "tr": "SIMBAD çapraz eşleştirmesi ve A–D güven sınıflamasıyla 43 pozitif ve 5.407 temiz negatif etiket kurdum. 5 algoritmayı katmanlı, tekrarlı ve gökyüzü bölgesine göre gruplanmış çapraz doğrulama dahil 5 şemayla karşılaştırdım.",
+        "en": "Built 43 positive and 5,407 clean negative labels via SIMBAD cross-matching and an A–D confidence grade. Compared 5 algorithms under 5 schemes, including stratified, repeated and sky-region group cross-validation."
+      },
+      "metrics": [
+        {
+          "value": {
+            "tr": "0,96",
+            "en": "0.96"
+          },
+          "label": {
+            "tr": "kesinlik (Random Forest)",
+            "en": "precision (Random Forest)"
+          }
+        },
+        {
+          "value": "5×5",
+          "label": {
+            "tr": "algoritma × doğrulama şeması",
+            "en": "algorithms × validation schemes"
+          }
+        },
+        {
+          "value": {
+            "tr": "1.490",
+            "en": "1,490"
+          },
+          "label": {
+            "tr": "yanlış alarm yakalandı (LR elendi)",
+            "en": "false alarms caught (LR rejected)"
+          }
+        }
+      ],
+      "reflection": {
+        "tr": "Dengeli test kümesinde en iyi görünen model, gerçek dağılımda en kötüsü çıktı. Metriği verinin gerçek dağılımında ölçmeden model seçmemeyi öğrendim.",
+        "en": "The model that looked best on a balanced test set was the worst on the real distribution. I learned never to pick a model before measuring it on the data's true distribution."
+      },
+      "tools": [
+        "Python",
+        "scikit-learn",
+        "XGBoost",
+        "SQL (ADQL)",
+        "pandas"
+      ],
+      "links": [],
+      "note": {
+        "tr": "Kod ve ayrıntılar tez yayımlandıktan sonra paylaşılacak.",
+        "en": "Code and details will be shared after the thesis is published."
+      },
+      "source": "GitHub M33_PN_ML (gizli) / ADIM_LOG.md",
+      "context": {
+        "tr": "Yüksek lisans tezi · Makine öğrenmesi uygulaması",
+        "en": "MSc thesis · Machine learning application"
+      }
+    },
+    {
+      "id": "tez-veri",
+      "tier": "vitrin",
+      "areas": [
+        "analiz"
+      ],
+      "year": "2023–2026",
+      "art": "wave",
+      "title": {
+        "tr": "M33 Gökadası'nda HST/PHATTER fotometrisi ile gezegenimsi bulutsu adaylarının araştırılması",
+        "en": "Searching for planetary nebula candidates in the M33 galaxy with HST/PHATTER photometry"
+      },
+      "summary": {
+        "tr": "Tezimin veri analizi ayağı: SQL ile çekilen dev bir katalogu filtreleyip histogram ve diyagramlarla yorumlanabilir bir aday listesine dönüştürdüm.",
+        "en": "The data-analysis side of my thesis: filtering a huge SQL-queried catalog and turning it into an interpretable candidate list with histograms and diagrams."
+      },
+      "problem": {
+        "tr": "Yaklaşık 22 milyon kaynaklı, 6 filtreli bir Hubble kataloğunda hangi kaynaklara güvenilebilir ve bilinen bulutsular nerede kümeleniyor?",
+        "en": "In a ~22-million-source, 6-filter Hubble catalog, which sources can be trusted, and where do the known nebulae cluster?"
+      },
+      "method": {
+        "tr": "Kameraya özel kalite kriterlerini SQL ile uyguladım, sonucu yayımlanmış referansla birebir doğruladım. Renk-kadir ve renk-renk diyagramları, histogramlar, görüntü kesitleri ve SED ile adayları inceledim.",
+        "en": "Applied camera-specific quality cuts in SQL and verified the result one-to-one against the published reference. Examined candidates with color-magnitude and color-color diagrams, histograms, image cutouts and SEDs."
+      },
+      "metrics": [
+        {
+          "value": "22M → 285K",
+          "label": {
+            "tr": "kalite filtresi sonrası kaynak",
+            "en": "sources after quality cuts"
+          }
+        },
+        {
+          "value": {
+            "tr": "%89,3",
+            "en": "89.3%"
+          },
+          "label": {
+            "tr": "bilinen bulutsuların seçim bölgesinde kalma oranı",
+            "en": "of known nebulae inside the selection region"
+          }
+        },
+        {
+          "value": "74 / 100",
+          "label": {
+            "tr": "literatürde karşılığı olmayan aday",
+            "en": "candidates with no prior catalog match"
+          }
+        }
+      ],
+      "reflection": {
+        "tr": "Yeni aday seçmeden önce yöntemi bildiğim örneklerle sınadım: 56 bilinen bulutsunun %89,3'ünün seçim bölgesine düştüğünü görmeden aday listesine geçmedim. Veri temizliğini de yayımlanmış referans kümeyle birebir doğruladım. Bir bulguya güvenmenin yolu, önce yöntemin bilinen cevabı bulabildiğini göstermek.",
+        "en": "Before selecting new candidates, I tested the method on examples I already knew: I didn't move on to the candidate list until I saw that 89.3% of the 56 known nebulae fell inside the selection region. I also validated the data cleaning one-to-one against the published reference set. The way to trust a finding is to first show the method can recover the known answer."
+      },
+      "tools": [
+        "SQL (ADQL/TAP)",
+        "pandas",
+        "NumPy",
+        "Matplotlib",
+        "Astropy",
+        "DOLPHOT"
+      ],
+      "links": [],
+      "note": {
+        "tr": "Herkese açık PHATTER verisiyle bir demo not defteri hazırlanıyor.",
+        "en": "A demo notebook on the public PHATTER data is in preparation."
+      },
+      "source": "Tez ÖZ bölümü (İndirilenler), tez/24pn/cmd histogram.ipynb",
+      "context": {
+        "tr": "Yüksek lisans tezi",
+        "en": "MSc thesis"
+      }
+    },
+    {
+      "id": "fraud",
+      "tier": "vitrin",
+      "areas": [
+        "model",
+        "analiz"
+      ],
+      "year": "2025",
+      "art": "tokens",
+      "title": {
+        "tr": "Kredi kartı dolandırıcılık tespiti",
+        "en": "Credit card fraud detection"
+      },
+      "summary": {
+        "tr": "Dolandırıcılığın işlemlerin yalnızca %0,17'si olduğu bir veri setinde, kaçırılan dolandırıcılığın maliyetini merkeze alan uçtan uca bir ML hattı.",
+        "en": "An end-to-end ML pipeline on a dataset where fraud is only 0.17% of transactions, built around the cost of a missed fraud."
+      },
+      "problem": {
+        "tr": "Bir dolandırıcılığı kaçırmak, şüpheli bir işlemi teyit etmekten çok daha pahalı. %99 doğruluk bu durumda hiçbir şey söylemiyor.",
+        "en": "Missing a fraud costs far more than verifying a suspicious transaction. In this setting, 99% accuracy says nothing."
+      },
+      "method": {
+        "tr": "Keşifsel analizle yüksek riskli saat aralığını buldum. Veri sızıntısını önlemek için ölçekleme ve undersampling'i yalnızca eğitim setine uyguladım. Karar eşiğini 0,10'a çektim ve modeli Streamlit ile yayına aldım.",
+        "en": "Found the high-risk time window through EDA. Applied scaling and undersampling to the training set only, to prevent leakage. Lowered the decision threshold to 0.10 and deployed the model with Streamlit."
+      },
+      "metrics": [
+        {
+          "value": {
+            "tr": "%64 → %89",
+            "en": "64% → 89%"
+          },
+          "label": {
+            "tr": "recall (duyarlılık)",
+            "en": "recall"
+          }
+        },
+        {
+          "value": "87 / 98",
+          "label": {
+            "tr": "yakalanan dolandırıcılık",
+            "en": "frauds caught"
+          }
+        },
+        {
+          "value": {
+            "tr": "284.807",
+            "en": "284,807"
+          },
+          "label": {
+            "tr": "işlem",
+            "en": "transactions"
+          }
+        }
+      ],
+      "reflection": {
+        "tr": "Doğru metrik, iş problemini doğru tanımlamaktan geçiyor. Kodu yapay zekâ ile birlikte yazdım; amacım bu yeni çalışma biçimini de öğrenmekti.",
+        "en": "The right metric starts with defining the business problem correctly. I wrote the code together with an AI assistant; learning that way of working was part of the goal."
+      },
+      "tools": [
+        "Python",
+        "scikit-learn",
+        "pandas",
+        "Streamlit",
+        "Power BI"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/k-yagmur/Fraud_project"
+        }
+      ],
+      "source": "GitHub Fraud_project README",
+      "context": {
+        "tr": "Finans · bağımsız proje",
+        "en": "Finance · independent project"
+      }
+    },
+    {
+      "id": "landsat",
+      "tier": "vitrin",
+      "areas": [
+        "goruntu"
+      ],
+      "year": "2021",
+      "art": "ridge",
+      "title": {
+        "tr": "Adana'da 15 yıllık uydu görüntüsüyle değişim tespiti",
+        "en": "Change detection in Adana from 15 years of satellite imagery"
+      },
+      "summary": {
+        "tr": "Adana'da 2005–2020 arasında tarım alanlarının kente dönüşümünü dört dönemlik Landsat görüntüleriyle ölçtüm.",
+        "en": "Measured the conversion of farmland to urban area in Adana between 2005 and 2020 using four Landsat scenes."
+      },
+      "problem": {
+        "tr": "Seyhan'dan Çukurova'ya doğru büyüyen kent, 15 yılda ne kadar tarım alanını yuttu?",
+        "en": "How much farmland did the city swallow in 15 years as it grew from Seyhan toward Çukurova?"
+      },
+      "method": {
+        "tr": "Aynı mevsimden seçilen Landsat 5 ve 8 sahnelerine atmosferik, radyometrik ve güneş açısı düzeltmeleri uyguladım. İlçe sınırıyla kesip kontrolsüz ve kontrollü sınıflandırma yaptım; raster farkıyla değişimi hesapladım.",
+        "en": "Applied atmospheric, radiometric and sun-angle corrections to same-season Landsat 5 and 8 scenes. Clipped to district boundaries, ran unsupervised and supervised classification, and computed change by raster differencing."
+      },
+      "metrics": [
+        {
+          "value": {
+            "tr": "~3.510 ha",
+            "en": "~3,510 ha"
+          },
+          "label": {
+            "tr": "kentleşen tarım alanı (2005–2020)",
+            "en": "farmland urbanized (2005–2020)"
+          }
+        },
+        {
+          "value": "4",
+          "label": {
+            "tr": "zaman noktası",
+            "en": "time points"
+          }
+        }
+      ],
+      "reflection": {
+        "tr": "2010 sahnesindeki bulutlar hesapları bozdu ve bulutsuz bir alternatif yoktu. Sonucu düzeltilmiş gibi göstermek yerine veri kalitesi sorununu raporda açıkça yazdım.",
+        "en": "Clouds in the 2010 scene broke the numbers, and no cloud-free alternative existed. Instead of presenting a cleaned-up result, I documented the data-quality issue openly in the report."
+      },
+      "tools": [
+        "ArcGIS",
+        "QGIS",
+        "Landsat 5/8"
+      ],
+      "related": [
+        "goller",
+        "hava-foto",
+        "lidar"
+      ],
+      "links": [],
+      "source": "TOSHIBA 3.sınıf/ua değişim tespiti/dönemödevi",
+      "context": {
+        "tr": "Uzaktan algılama · Lisans projesi",
+        "en": "Remote sensing · BSc project"
+      }
+    },
+    {
+      "id": "tayf",
+      "tier": "vitrin",
+      "areas": [
+        "otomasyon",
+        "analiz"
+      ],
+      "year": "2022–2023",
+      "title": {
+        "tr": "Güneş tayfında Python ile otomatik çizgi teşhisi",
+        "en": "Automated solar spectral line identification with Python"
+      },
+      "summary": {
+        "tr": "Lisans bitirme tezim: Güneş'in kırmızıöte tayfında elle yapılan çizgi teşhisini, kendi yazdığım bir Python algoritmasıyla otomatikleştirdim.",
+        "en": "My BSc thesis: I automated the manual identification of lines in the Sun's infrared spectrum with a Python algorithm I wrote myself."
+      },
+      "tools": [
+        "Python",
+        "pandas",
+        "NumPy",
+        "Matplotlib",
+        "VALD"
+      ],
+      "source": "pc-onemli/final_code, 2023pc/kod/raporlar",
+      "context": {
+        "tr": "Lisans bitirme tezi · Python",
+        "en": "BSc thesis · Python"
+      },
+      "art": "wave",
+      "problem": {
+        "tr": "Tayftaki her soğurma çizgisinin merkez dalga boyunu elle bulmak ve hangi elemente ait olduğunu katalogdan aramak, binlerce çizgi için haftalar süren, hataya açık bir iş.",
+        "en": "Finding each absorption line's centre by hand and looking up its element in a catalog is a weeks-long, error-prone job when there are thousands of lines."
+      },
+      "method": {
+        "tr": "Şiddetin azalıp arttığı bölgelerden merkez dalga boyunu bulan bir algoritma yazdım; çizgileri izole, blend ve süreklilik kontrolü olarak sınıflandırdım, VALD Fe kataloğuyla eşleştirdim.",
+        "en": "I wrote an algorithm that finds line centres from where intensity falls and rises, classified lines as isolated, blended or continuum-check, and matched them to the VALD Fe catalog."
+      },
+      "metrics": [
+        {
+          "value": {
+            "tr": "80.000",
+            "en": "80,000"
+          },
+          "label": {
+            "tr": "tayf noktası",
+            "en": "spectrum points"
+          }
+        },
+        {
+          "value": {
+            "tr": "1.951",
+            "en": "1,951"
+          },
+          "label": {
+            "tr": "bulunan merkez dalga boyu",
+            "en": "line centres found"
+          }
+        },
+        {
+          "value": "921",
+          "label": {
+            "tr": "VALD Fe kataloğuyla eşleşme",
+            "en": "matches to the VALD Fe catalog"
+          }
+        },
+        {
+          "value": {
+            "tr": "0,019 Å",
+            "en": "0.019 Å"
+          },
+          "label": {
+            "tr": "ortalama eşleşme farkı",
+            "en": "mean match offset"
+          }
+        }
+      ],
+      "reflection": {
+        "tr": "İlk sürümler çalışmadı; koşul durumlarında hatalar vardı. Her hafta test raporu yazıp hatayı belgeledim ve algoritmayı adım adım düzelttim. Bir aracı güvenilir yapan şey, nerede yanıldığını kayıt altına almak.",
+        "en": "The first versions didn't work; there were bugs in the conditions. Each week I wrote a test report, documented the error and fixed the algorithm step by step. What makes a tool trustworthy is recording where it went wrong."
+      }
+    },
+    {
+      "id": "enerji",
+      "tier": "vitrin",
+      "placeholder": true,
+      "areas": [
+        "analiz",
+        "model"
+      ],
+      "year": "2026",
+      "art": "wave",
+      "context": {
+        "tr": "Enerji verisi · Yeni proje",
+        "en": "Energy data · New project"
+      },
+      "title": {
+        "tr": "Enerji veri seti projesi",
+        "en": "Energy dataset project"
+      },
+      "summary": {
+        "tr": "Hazırlanıyor.",
+        "en": "In progress."
+      },
+      "tools": []
+    },
+    {
+      "id": "ml-karsilastirma",
+      "tier": "arsiv",
+      "areas": [
+        "model"
+      ],
+      "year": "2023–2024",
+      "title": {
+        "tr": "Klasik ML algoritmalarının karşılaştırması",
+        "en": "Comparing classic ML algorithms"
+      },
+      "summary": {
+        "tr": "Diyabet ve anemi veri setlerinde KNN, SVM, karar ağacı, RF, GB ve XGBoost'u GridSearch ile karşılaştırdım; aşırı öğrenmeyi gözlemledim.",
+        "en": "Compared KNN, SVM, decision trees, RF, GB and XGBoost with GridSearch on diabetes and anemia data, and observed overfitting first-hand."
+      },
+      "tools": [
+        "scikit-learn",
+        "XGBoost"
+      ],
+      "source": "pc-onemli/datasci",
+      "context": {
+        "tr": "Sağlık verisi · eğitim",
+        "en": "Health data · training"
+      }
+    },
+    {
+      "id": "ml-notlar",
+      "tier": "arsiv",
+      "areas": [
+        "model",
+        "otomasyon"
+      ],
+      "year": "2026",
+      "title": {
+        "tr": "ML öğrenme notları (açık kaynak)",
+        "en": "ML learning notes (open source)"
+      },
+      "summary": {
+        "tr": "Feynman tekniğiyle yazılmış sınıflandırma metrikleri ve doğrulama notları.",
+        "en": "Notes on classification metrics and validation, written with the Feynman technique."
+      },
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/k-yagmur/DataScience-Learning-Notes"
+        }
+      ],
+      "source": "GitHub",
+      "context": {
+        "tr": "Açık kaynak",
+        "en": "Open source"
+      }
+    },
+    {
+      "id": "spectral-explorer",
+      "tier": "arsiv",
+      "areas": [
+        "otomasyon"
+      ],
+      "year": "2020",
+      "title": {
+        "tr": "Spectral Explorer: NASA Space Apps Challenge",
+        "en": "Spectral Explorer: NASA Space Apps Challenge"
+      },
+      "summary": {
+        "tr": "\"Hey! What Are You Looking At?\" görevinde, astrofizikçilerin kod yazmadan uzay ajansı spektrumlarına ulaşıp grafiklerini çizebileceği web tabanlı bir araç geliştirdik (Python, Django, pyvo). Ekipteki astrofizik öğrencisi olarak gözlem araçlarının neden önemli olduğunu ve kullanıcı ihtiyacını tanımladım.",
+        "en": "For the \"Hey! What Are You Looking At?\" challenge, we built a web tool that lets astrophysicists retrieve and plot space-agency spectra without writing code (Python, Django, pyvo). As the team's astrophysics student, I defined the user need and why observation tools matter."
+      },
+      "tools": [
+        "Python",
+        "Django",
+        "pyvo",
+        "IVOA SSA"
+      ],
+      "source": "2020.spaceappschallenge.org takım sayfası (üyeler: Ayşe Ayyüce Demirbaş, Hasan Koç, Yağmur Koca); repo 04.10.2020, commitler ekip arkadaşlarında",
+      "context": {
+        "tr": "Hackathon · NASA Space Apps 2020 · 3 kişilik ekip",
+        "en": "Hackathon · NASA Space Apps 2020 · team of 3"
+      },
+      "links": [
+        {
+          "label": "Space Apps",
+          "url": "https://2020.spaceappschallenge.org/challenges/observe/hey-heasarc/teams/spectral-explorer"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Spectral-Explorer/Spectral-Explorer"
+        },
+        {
+          "label": "Demo",
+          "url": "https://youtu.be/p0d7jmKf6rk"
+        }
+      ]
+    },
+    {
+      "id": "cutouts",
+      "tier": "arsiv",
+      "areas": [
+        "goruntu"
+      ],
+      "year": "2026",
+      "title": {
+        "tr": "Sokak görüntülerinden parsel bazlı bina görüntüsü (Cutouts)",
+        "en": "Parcel-level building imagery from street views (Cutouts)"
+      },
+      "summary": {
+        "tr": "Vergi parseli bazında doğru yapıyı bulup açı, kadraj ve engel sınıfı kurallarına göre görüntü kestim.",
+        "en": "Located the correct structure per tax parcel and captured images under angle, framing and obstruction-class rules."
+      },
+      "tools": [
+        "Insights360"
+      ],
+      "source": "Windows Downloads/Cutout Güncel Döküman",
+      "todo": "hacim, süre",
+      "context": {
+        "tr": "Serbest çalışma",
+        "en": "Freelance"
+      }
+    },
+    {
+      "id": "goller",
+      "tier": "arsiv",
+      "areas": [
+        "goruntu"
+      ],
+      "year": "2021",
+      "context": {
+        "tr": "Uzaktan algılama · Lisans projesi",
+        "en": "Remote sensing · BSc project"
+      },
+      "title": {
+        "tr": "Google Earth ile göl alanlarının zamansal değişim analizi: Seyfe Gölü ve Akyatan Lagünü",
+        "en": "Temporal change analysis of lake areas with Google Earth: Lake Seyfe and Akyatan Lagoon"
+      },
+      "summary": {
+        "tr": "İki Ramsar sulak alanında farklı yıllara ait Google Earth görüntülerinden göl ve sığ alan sınırlarını sayısallaştırdım, değişimi iki raporda yorumladım. Seyfe Gölü'nün su yüzeyi 2004'te 12,25 km² iken 2006'da 10,48 km²'ye indi (−%14).",
+        "en": "For two Ramsar wetlands, I digitized lake and shallow-water boundaries from Google Earth imagery of different years and interpreted the change in two reports. Lake Seyfe's water surface shrank from 12.25 km² in 2004 to 10.48 km² in 2006 (−14%)."
+      },
+      "tools": [
+        "Google Earth",
+        "KML/KMZ"
+      ],
+      "links": [
+        {
+          "label": "Seyfe Gölü · Ramsar",
+          "url": "https://rsis.ramsar.org/ris/659"
+        },
+        {
+          "label": "Akyatan Lagünü · Ramsar",
+          "url": "https://rsis.ramsar.org/ris/943"
+        }
+      ],
+      "source": "TOSHIBA 3.sınıf/gönüllülük/göller (KMZ poligonları + SEYFE GÖLÜ.pdf, AKYATAN LAGÜNÜ.pdf); alanlar poligonlardan hesaplandı",
+      "thumb": {
+        "tr": "assets/projeler/goller-sinirlar-tr.png",
+        "en": "assets/projeler/goller-sinirlar-en.png"
+      }
+    },
+    {
+      "id": "hava-foto",
+      "tier": "arsiv",
+      "areas": [
+        "goruntu"
+      ],
+      "year": "2021",
+      "title": {
+        "tr": "Hava fotoğrafı yorumlama (Antalya, Aksu)",
+        "en": "Aerial photo interpretation (Antalya, Aksu)"
+      },
+      "summary": {
+        "tr": "4 kişilik ekiple stereoskop altında uçuş hattı ve arazi yorumu; 1984–2018 arası değişim analizi.",
+        "en": "With a team of four: flight line and terrain interpretation under a stereoscope, plus 1984–2018 change analysis."
+      },
+      "source": "İndirilenler/_Yağmur kişisinden belge.pdf",
+      "context": {
+        "tr": "Fotogrametri · lisans",
+        "en": "Photogrammetry · BSc"
+      }
+    },
+    {
+      "id": "lidar",
+      "tier": "arsiv",
+      "areas": [
+        "goruntu"
+      ],
+      "year": "2021",
+      "title": {
+        "tr": "LiDAR nokta bulutundan yüzey modeli",
+        "en": "Surface model from LiDAR point cloud"
+      },
+      "summary": {
+        "tr": "LAZ nokta bulutundan TIN yüzey modeli ürettim.",
+        "en": "Produced a TIN surface model from a LAZ point cloud."
+      },
+      "source": "4.sınıd-1.dönem/laser",
+      "todo": "ders ve amaç",
+      "context": {
+        "tr": "Lazer tarama · lisans",
+        "en": "Laser scanning · BSc"
+      }
+    },
+    {
+      "id": "iraf",
+      "tier": "arsiv",
+      "areas": [
+        "otomasyon"
+      ],
+      "year": "2023",
+      "title": {
+        "tr": "IRAF fotometri ve tayf indirgeme kılavuzları",
+        "en": "IRAF photometry and spectral reduction guides"
+      },
+      "summary": {
+        "tr": "Stajda bias, flat, dalga boyu ve akı kalibrasyonu adımlarını ekip için iki Türkçe kılavuza döktüm.",
+        "en": "During my internship I documented bias, flat, wavelength and flux calibration in two Turkish guides for the team."
+      },
+      "source": "pc-onemli/yüksek",
+      "context": {
+        "tr": "Staj · UZAYMER",
+        "en": "Internship · UZAYMER"
+      }
+    },
+    {
+      "id": "optik",
+      "tier": "arsiv",
+      "areas": [
+        "analiz"
+      ],
+      "year": "Lisans",
+      "title": {
+        "tr": "Eldeki malzemeyle deney tasarımı: ince film girişimi",
+        "en": "Designing an experiment with what's at hand: thin-film interference"
+      },
+      "summary": {
+        "tr": "Optik laboratuvarında projemiz \"var olan malzemeyle yeni bir deney tasarlamak\"tı. Bir lamele streç film sararak ince film oluşturdum ve Michelson interferometresinde girişim desenindeki değişimi inceledim; ölçümü nicel hâle getirecek iki aşamalı bir yöntem önerdim.",
+        "en": "Our optics lab project was to \"design a new experiment with the equipment at hand\". I made a thin film by wrapping cling film around a cover slip, studied the change in a Michelson interferometer's fringe pattern, and proposed a two-step method to make the measurement quantitative."
+      },
+      "source": "İndirilenler/İNCE FİLMLERDE...",
+      "context": {
+        "tr": "Optik laboratuvarı · lisans",
+        "en": "Optics lab · BSc"
+      }
+    },
+    {
+      "id": "model-secimi",
+      "tier": "arsiv",
+      "areas": [
+        "model"
+      ],
+      "year": "Lisans",
+      "title": {
+        "tr": "HD 122956: süreklilik fitinde model seçimi",
+        "en": "HD 122956: model selection for continuum fitting"
+      },
+      "summary": {
+        "tr": "2., 4., 6. ve 10. derece polinomlarla spline'ları karşılaştırıp en uygun sürekliliği seçtim; aşırı öğrenmenin fizikteki karşılığı.",
+        "en": "Compared 2nd–10th order polynomials and splines to choose the best continuum — overfitting, in physics form."
+      },
+      "source": "4.sınıd-1.dönem/astrotayfuyg",
+      "context": {
+        "tr": "Spektroskopi · lisans",
+        "en": "Spectroscopy · BSc"
+      }
+    },
+    {
+      "id": "akademik",
+      "tier": "akademik",
+      "areas": [],
+      "items": [
+        {
+          "tr": "Yörünge mekaniği: Hill küresi ve dolanım periyodu hesapları (Python)",
+          "en": "Orbital mechanics: Hill sphere and orbital period calculations (Python)"
+        },
+        {
+          "tr": "Koordinat sistemleri ve datumlar",
+          "en": "Coordinate systems and datums"
+        },
+        {
+          "tr": "Görüntü füzyonu, Tasseled Cap, PCA, yüzey sıcaklığı ve NDVI",
+          "en": "Image fusion, Tasseled Cap, PCA, land surface temperature and NDVI"
+        },
+        {
+          "tr": "Keck teleskopları ile RTT150'nin teknik karşılaştırması",
+          "en": "Technical comparison of the Keck telescopes and RTT150"
+        },
+        {
+          "tr": "Gezegenimsi bulutsu literatürü: 3 makale özeti",
+          "en": "Planetary nebula literature: 3 paper summaries"
+        }
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "start": "2026-03",
+      "end": "2026-06",
+      "org": "Pusula Mühendislik",
+      "role": {
+        "tr": "Kurumsal ve Operasyonel Süreçler Stajyeri",
+        "en": "Corporate & Operational Processes Intern"
+      },
+      "desc": {
+        "tr": "İş akışlarını dokümante ettim, CRM entegrasyonunu yürütüp ekibe eğitim verdim, Excel raporları hazırladım.",
+        "en": "Documented workflows, led the CRM integration and team training, and prepared Excel reports."
+      }
+    },
+    {
+      "start": "2023-09",
+      "end": "2026-11",
+      "org": "Çukurova Üniversitesi, UZAYMER",
+      "role": {
+        "tr": "Lisansüstü Araştırmacı · Veri Analizi ve ML",
+        "en": "Graduate Researcher · Data Analysis & ML"
+      },
+      "desc": {
+        "tr": "22 milyon kaynaklı Hubble kataloğunda SQL, istatistik ve ML ile gezegenimsi bulutsu adayı tespiti. MEB öğrencilerine haftalık uzay atölyeleri.",
+        "en": "Planetary nebula candidate detection in a 22-million-source Hubble catalog using SQL, statistics and ML. Weekly space workshops for school students."
+      }
+    },
+    {
+      "start": "2025-07",
+      "end": "2025-12",
+      "org": {
+        "tr": "Hukuk Bürosu",
+        "en": "Law Firm"
+      },
+      "role": {
+        "tr": "Çevirmen ve Belge Hazırlama",
+        "en": "Translator & Document Specialist"
+      },
+      "desc": {
+        "tr": "ABD hukuk süreçleri için tıbbi ve psikolojik raporların İngilizce çevirisi.",
+        "en": "English translation of medical and psychological reports for U.S. legal proceedings."
+      }
+    },
+    {
+      "start": "",
+      "end": "",
+      "org": {
+        "tr": "Serbest",
+        "en": "Freelance"
+      },
+      "role": {
+        "tr": "CBS ve Görüntü Verisi",
+        "en": "GIS & Image Data"
+      },
+      "desc": {
+        "tr": "Yabancı bir müşteri için dünya haritası georeferanslama; nokta bulutundan reklam tabelası sayısallaştırma; Cutouts görüntü etiketleme.",
+        "en": "Georeferenced a world map for an international client; digitized billboards from point clouds; Cutouts image annotation."
+      },
+      "todo": "tarihler"
+    },
+    {
+      "start": "2023-05",
+      "end": "2024-06",
+      "org": "Çukurova Üniversitesi, UZAYMER",
+      "role": {
+        "tr": "Stajyer → Eğitmen",
+        "en": "Intern → Workshop Instructor"
+      },
+      "desc": {
+        "tr": "Tayf indirgeme için Python betikleri ve IRAF kılavuzları; Güneş gözlemi atölyeleri.",
+        "en": "Python scripts and IRAF guides for spectral reduction; solar observation workshops."
+      }
+    }
+  ],
+  "skills": [
+    {
+      "group": {
+        "tr": "Veri Analizi",
+        "en": "Data Analysis"
+      },
+      "items": [
+        "SQL",
+        "Python",
+        "pandas",
+        "NumPy",
+        "Excel",
+        "EDA"
+      ],
+      "proof": [
+        "tez-veri",
+        "fraud"
+      ]
+    },
+    {
+      "group": {
+        "tr": "Makine Öğrenmesi",
+        "en": "Machine Learning"
+      },
+      "items": [
+        "scikit-learn",
+        "XGBoost",
+        "Random Forest",
+        "Imbalanced learning",
+        "Cross-validation"
+      ],
+      "proof": [
+        "tez-ml",
+        "fraud",
+        "ml-karsilastirma"
+      ]
+    },
+    {
+      "group": {
+        "tr": "Görselleştirme",
+        "en": "Visualization"
+      },
+      "items": [
+        "Power BI",
+        "Matplotlib",
+        "Seaborn",
+        "Streamlit"
+      ],
+      "proof": [
+        "tez-veri",
+        "fraud"
+      ]
+    },
+    {
+      "group": {
+        "tr": "Görüntü ve Coğrafi Veri",
+        "en": "Imagery & Geospatial"
+      },
+      "items": [
+        "ArcGIS",
+        "QGIS",
+        "Landsat",
+        "LiDAR",
+        "Image annotation"
+      ],
+      "proof": [
+        "landsat",
+        "hava-foto",
+        "lidar",
+        "cutouts"
+      ]
+    },
+    {
+      "group": {
+        "tr": "Çalışma Araçları",
+        "en": "Workflow"
+      },
+      "items": [
+        "Git",
+        "GitHub",
+        "Linux",
+        "Bash",
+        "Jupyter",
+        "LaTeX"
+      ],
+      "proof": [
+        "ml-notlar"
+      ]
+    },
+    {
+      "group": {
+        "tr": "Şu An Öğreniyor",
+        "en": "Currently Learning"
+      },
+      "items": [
+        {
+          "tr": "LLM ve RAG sistemleri",
+          "en": "LLM and RAG systems"
+        },
+        {
+          "tr": "Derin öğrenme",
+          "en": "Deep learning"
+        },
+        {
+          "tr": "Bilgisayarlı görü",
+          "en": "Computer vision"
+        }
+      ],
+      "proof": []
+    }
+  ],
+  "education": [
+    {
+      "degree": {
+        "tr": "Yüksek Lisans, Astronomi ve Astrofizik",
+        "en": "MSc, Astronomy and Astrophysics"
+      },
+      "school": {
+        "tr": "Çukurova Üniversitesi",
+        "en": "Çukurova University"
+      },
+      "years": "2023–2026",
+      "note": {
+        "tr": "Tez savunuldu",
+        "en": "Thesis defended"
+      }
+    },
+    {
+      "degree": {
+        "tr": "Lisans, Uzay Bilimleri ve Teknolojileri",
+        "en": "BSc, Space Sciences and Technologies"
+      },
+      "school": {
+        "tr": "Akdeniz Üniversitesi",
+        "en": "Akdeniz University"
+      },
+      "years": "2018–2023"
+    }
+  ],
+  "certificates": [
+    {
+      "tr": "Ford Otosan Gelecek Hayalim Programı (2025–2026)",
+      "en": "Ford Otosan \"Gelecek Hayalim\" Program (2025–2026)"
+    },
+    {
+      "tr": "Miuul: Data Science and AI Engineering Mini Bootcamp (Aralık 2024)",
+      "en": "Miuul: Data Science and AI Engineering Mini Bootcamp (Dec 2024)"
+    },
+    {
+      "tr": "CS50x: Bilgisayar Bilimine Giriş, Harvard Üniversitesi (2020)",
+      "en": "CS50x: Introduction to Computer Science, Harvard University (2020)"
+    },
+    {
+      "tr": "Geleceği Yazan Kadınlar: Yapay Zekâ eğitim modülleri",
+      "en": "Women Who Code the Future: AI training modules"
+    },
+    {
+      "tr": "Makine Öğrenmesi Bootcamp (SQL)",
+      "en": "Machine Learning Bootcamp (SQL)"
+    }
+  ],
+  "languages": [
+    {
+      "tr": "Türkçe — ana dil",
+      "en": "Turkish — native"
+    },
+    {
+      "tr": "İngilizce — ileri (profesyonel çeviri deneyimi)",
+      "en": "English — advanced (professional translation experience)"
+    },
+    {
+      "tr": "Almanca — başlangıç",
+      "en": "German — beginner"
+    }
+  ],
+  "transfer": {
+    "title": {
+      "tr": [
+        "Aynı beceriler.",
+        "Yeni alan."
+      ],
+      "en": [
+        "Same skills.",
+        "New domain."
+      ]
+    },
+    "intro": {
+      "tr": "Astrofizikte yaptığım işlerin iş dünyasındaki karşılıkları.",
+      "en": "What my astrophysics work means in a business setting."
+    },
+    "rows": [
+      {
+        "from": {
+          "tr": "Milyonlarca kaynakta nadir bulutsuları bulmak",
+          "en": "Finding rare nebulae among millions of sources"
+        },
+        "to": {
+          "tr": "Dolandırıcılık ve anomali tespiti",
+          "en": "Fraud and anomaly detection"
+        },
+        "proof": [
+          "tez-ml",
+          "fraud"
+        ]
+      },
+      {
+        "from": {
+          "tr": "Teleskop verisine kalite kriterleri uygulamak",
+          "en": "Applying quality cuts to telescope data"
+        },
+        "to": {
+          "tr": "Veri temizleme ve veri kalitesi kuralları",
+          "en": "Data cleaning and data-quality rules"
+        },
+        "proof": [
+          "tez-veri"
+        ]
+      },
+      {
+        "from": {
+          "tr": "Katalogları koordinatla çapraz eşleştirmek",
+          "en": "Cross-matching catalogs by coordinates"
+        },
+        "to": {
+          "tr": "Farklı kaynaklardan gelen kayıtları birleştirmek (SQL JOIN)",
+          "en": "Joining records from different sources (SQL JOIN)"
+        },
+        "proof": [
+          "tez-ml",
+          "tez-veri"
+        ]
+      },
+      {
+        "from": {
+          "tr": "Tayf çizgisi teşhisini otomatikleştirmek",
+          "en": "Automating spectral line identification"
+        },
+        "to": {
+          "tr": "Manuel süreçleri Python ile otomatikleştirmek",
+          "en": "Automating manual processes with Python"
+        },
+        "proof": [
+          "tayf"
+        ]
+      },
+      {
+        "from": {
+          "tr": "Uydu görüntülerinde zamansal değişim",
+          "en": "Temporal change in satellite imagery"
+        },
+        "to": {
+          "tr": "Zaman içindeki trendleri ölçmek ve raporlamak",
+          "en": "Measuring and reporting trends over time"
+        },
+        "proof": [
+          "landsat"
+        ]
+      },
+      {
+        "from": {
+          "tr": "Gözlemevi için teknik kılavuz yazmak",
+          "en": "Writing technical guides for an observatory"
+        },
+        "to": {
+          "tr": "Süreç dokümantasyonu ve ekip eğitimi",
+          "en": "Process documentation and team training"
+        },
+        "proof": [
+          "iraf"
+        ]
+      }
+    ]
+  },
+  "keywords": [
+    "PYTHON",
+    "SQL",
+    "PANDAS",
+    "SCIKIT-LEARN",
+    "XGBOOST",
+    "POWER BI",
+    "EXCEL",
+    "STREAMLIT",
+    "GIT",
+    "ARCGIS",
+    "QGIS",
+    "LINUX"
+  ],
+  "softskills": {
+    "title": {
+      "tr": [
+        "Nasıl çalışırım?",
+        "Örnekleriyle."
+      ],
+      "en": [
+        "How I work.",
+        "With examples."
+      ]
+    },
+    "intro": {
+      "tr": "Yetkinlik listesi yerine, her birini gösteren somut bir iş.",
+      "en": "Instead of a list of traits, a concrete piece of work that shows each one."
+    },
+    "items": [
+      {
+        "skill": {
+          "tr": "Takım çalışması",
+          "en": "Teamwork"
+        },
+        "example": {
+          "tr": "Dört kişilik bir ekiple hava fotoğraflarını stereoskopla yorumlayıp ortak bir rapor hazırladık. NASA Space Apps Challenge 2020'de ekipçe spektral verilere erişim arayüzü geliştirdik. Göl izleme gönüllülük projesinde görevleri ortak bir tabloyla paylaştık.",
+          "en": "With a team of four I interpreted aerial photos under a stereoscope and co-wrote a report. At NASA Space Apps Challenge 2020 our team built an interface for spectral data. In a lake-monitoring volunteer project we split tasks through a shared tracking sheet."
+        },
+        "proof": [
+          "hava-foto",
+          "spectral-explorer",
+          "goller"
+        ]
+      },
+      {
+        "skill": {
+          "tr": "Elimdeki malzemeyle yeni bir şey üretmek",
+          "en": "Making something new with what's at hand"
+        },
+        "example": {
+          "tr": "Optik laboratuvarında projemiz \"var olan malzemeyle yeni bir deney tasarlamak\"tı. Bir lamele streç film sararak ince film oluşturdum ve Michelson interferometresinde girişim desenindeki değişimi inceledim; ölçümü nicel hâle getirecek iki aşamalı bir yöntem önerdim.",
+          "en": "Our optics lab project was to \"design a new experiment with the equipment at hand\". I made a thin film by wrapping cling film around a cover slip, studied the change in a Michelson interferometer's fringe pattern, and proposed a two-step method to make the measurement quantitative."
+        },
+        "proof": [
+          "optik"
+        ]
+      },
+      {
+        "skill": {
+          "tr": "Dürüst raporlama ve eleştirel düşünme",
+          "en": "Honest reporting and critical thinking"
+        },
+        "example": {
+          "tr": "Landsat çalışmasında 2010 sahnesindeki bulutların hesapları bozduğunu raporda açıkça yazdım. Mühendislik firmasındaki stajımda iş akışı ve operasyonel süreç optimizasyonuna dair gözlemlerimi raporuma açıkça ekledim.",
+          "en": "In the Landsat study I openly reported that clouds in the 2010 scene broke the numbers. During my engineering-firm internship I clearly documented my observations on workflows and operational process optimization in my report."
+        },
+        "proof": [
+          "landsat"
+        ]
+      },
+      {
+        "skill": {
+          "tr": "Anlatmak ve öğretmek",
+          "en": "Explaining and teaching"
+        },
+        "example": {
+          "tr": "UZAYMER'de 2 yıl boyunca MEB öğrencilerine her hafta teleskop, Güneş sistemi ve Güneş gözlemi atölyeleri verdim. ML notlarımı başkasına anlatır gibi açık kaynak olarak paylaşıyorum.",
+          "en": "For 2 years at UZAYMER I ran weekly telescope, solar system and solar observation workshops for school students. I share my ML notes openly, written as if explaining to someone else."
+        },
+        "proof": [
+          "ml-notlar"
+        ]
+      },
+      {
+        "skill": {
+          "tr": "Yeni alana hızlı uyum",
+          "en": "Adapting quickly to new domains"
+        },
+        "example": {
+          "tr": "Hukuk bürosunda ABD hukuk süreçleri için tıbbi ve psikolojik raporlar çevirdim. Bir mühendislik firmasında CRM geçişini yürütüp ekibe eğitim verdim. Sokak, cadde ve reklam tabelası görüntülerinde yeni bir kural setine göre analizler yaptım.",
+          "en": "At a law firm I translated medical and psychological reports for U.S. legal proceedings. At an engineering firm I led a CRM migration and trained the team. I analyzed street, avenue and billboard imagery under a new rule set."
+        },
+        "proof": [
+          "cutouts"
+        ]
+      },
+      {
+        "skill": {
+          "tr": "Planlama ve takip",
+          "en": "Planning and follow-through"
+        },
+        "example": {
+          "tr": "Bitirme projemde ve tez sürecimde haftalık ilerleme ve test raporları tuttum; hataları da raporladım. Tezde her veri adımını bir adım defterine kaydettim ve Git ile sürümleyerek güncel tuttum.",
+          "en": "In my BSc project and throughout my thesis I kept weekly progress and test reports, including the errors. In my thesis I logged every data step in a step log and kept it up to date with Git version control."
+        },
+        "proof": [
+          "tayf",
+          "tez-ml"
+        ]
+      }
+    ]
+  }
+}

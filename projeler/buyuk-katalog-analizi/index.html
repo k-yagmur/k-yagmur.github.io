@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M33 Gökadası&#x27;nda HST/PHATTER fotometrisi ile gezegenimsi bulutsu adaylarının araştırılması — Yağmur Koca</title>
+<meta name="description" content="Tezimin veri analizi ayağı: SQL ile çekilen dev bir katalogu filtreleyip histogram ve diyagramlarla yorumlanabilir bir aday listesine dönüştürdüm.">
+<meta name="theme-color" content="#090b0b">
+<meta property="og:title" content="M33 Gökadası&#x27;nda HST/PHATTER fotometrisi ile gezegenimsi bulutsu adaylarının araştırılması — Yağmur Koca">
+<meta property="og:description" content="Tezimin veri analizi ayağı: SQL ile çekilen dev bir katalogu filtreleyip histogram ve diyagramlarla yorumlanabilir bir aday listesine dönüştürdüm.">
+<meta property="og:type" content="article">
+<link rel="alternate" hreflang="en" href="../../en/projects/buyuk-katalog-analizi/">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/pages.css">
+</head>
+<body class="pp">
+<!-- Bu dosya src/build.py ile data/profile.json + data/details.json'dan üretilir. Doğrudan düzenleme. -->
+<a class="skip-link" href="#icerik">İçeriğe geç</a>
+<header class="pp-nav">
+  <a href="../../" class="pp-logo">YAĞMUR<i>·</i>KOCA</a>
+  <nav class="pp-links mono" aria-label="Ana gezinme">
+    <a href="../../">ANA SAYFA</a>
+    <a href="../../projeler/">PROJELER</a>
+    <a href="../../#contact">İLETİŞİM</a>
+    <a href="../../en/projects/buyuk-katalog-analizi/" class="lang-switch" hreflang="en" lang="en">EN</a>
+  </nav>
+</header>
+<main id="icerik" class="pp-main">
+<nav class="crumbs mono" aria-label="breadcrumb"><a href="../../">Ana Sayfa</a><span>›</span><a href="../../projeler/">Projeler</a><span>›</span><span aria-current="page">M33 Gökadası&#x27;nda HST/PHATTER fotometrisi ile gezegenimsi bulutsu adaylarının araştırılması</span></nav>
+<article>
+<header><h1 class="pp-title">M33 Gökadası&#x27;nda HST/PHATTER fotometrisi ile gezegenimsi bulutsu adaylarının araştırılması</h1><p class="pp-lead">Tezimin veri analizi ayağı: SQL ile çekilen dev bir katalogu filtreleyip histogram ve diyagramlarla yorumlanabilir bir aday listesine dönüştürdüm.</p>
+<ul class="badges mono"><li>YÜKSEK LİSANS TEZİ</li><li>ÖNE ÇIKAN</li></ul>
+
+<dl class="meta"><div><dt class="mono">TİP</dt><dd>Büyük veri analizi · Veri kalitesi</dd></div><div><dt class="mono">YIL</dt><dd>2023–2026</dd></div><div><dt class="mono">ROL</dt><dd>Lisansüstü araştırmacı · Çukurova Üniversitesi</dd></div><div><dt class="mono">VERİ</dt><dd>HST PHATTER · ~22 milyon kaynaklık katalog, 6 filtre</dd></div><div><dt class="mono">KAYNAK</dt><dd>Gizli depo (tez yayın süreci)</dd></div></dl>
+<div class="tech mono"><span>TEKNOLOJİLER</span><ul class="tech" style="margin:0"><li>SQL (ADQL/TAP)</li><li>PANDAS</li><li>NUMPY</li><li>MATPLOTLİB</li><li>ASTROPY</li><li>DOLPHOT</li></ul></div>
+<div class="pp-metrics"><div><b>22M → 285K</b><span>kalite filtresi sonrası kaynak</span></div><div><b>%89,3</b><span>bilinen bulutsuların seçim bölgesinde kalma oranı</span></div><div><b>74 / 100</b><span>literatürde karşılığı olmayan aday</span></div></div>
+</header>
+<figure class="figure"><img src="../../assets/projeler/tez-huni-tr.png" alt="Veri hunisi: ~22 milyon kaynaktan 74 yeni gezegenimsi bulutsu adayına. Rakamlar tezin özetinden alındı." loading="lazy"><figcaption>Veri hunisi: ~22 milyon kaynaktan 74 yeni gezegenimsi bulutsu adayına. Rakamlar tezin özetinden alındı.</figcaption></figure><p class="figure-note mono">Tezin grafik ve diyagramları yayın sürecinden sonra eklenecek.</p>
+<section class="sec"><span class="sec-no">01</span><div><h2>Genel bakış</h2><p>Tezimin veri analizi ayağında, yaklaşık 22 milyon kaynak içeren bir Hubble kataloğunu güvenilir bir örnekleme indirdim ve bilinen gezegenimsi bulutsuların özelliklerinden yola çıkarak yeni adaylar seçtim.</p></div></section><section class="sec"><span class="sec-no">02</span><div><h2>Problem</h2><p>Ham katalogdaki ölçümlerin hepsi güvenilir değil: kalabalık bölgelerde karışan kaynaklar, düşük sinyal ve bozuk ölçümler var. Önce hangi kayıtlara güvenebileceğimi, sonra bilinen nesnelerin bu verinin neresinde durduğunu bulmam gerekiyordu.</p></div></section><section class="sec"><span class="sec-no">03</span><div><h2>Yöntem ve veri hattı</h2><ol class="steps"><li>Kameraya özel kalite kriterleri (S/N, keskinlik, kalabalık) SQL ile</li><li>Sonucun yayımlanmış referans kümeyle birebir doğrulanması</li><li>Literatürden 56 bilinen bulutsu kataloğu ve koordinat doğrulaması</li><li>Renk-kadir ve renk-renk diyagramları, histogramlar</li><li>Seçim bölgesi ve evrim izine göre en mavi 100 adayın seçimi</li><li>Adayların görüntü kesitleri, SIMBAD taraması ve SED ile incelenmesi</li></ol></div></section><section class="sec"><span class="sec-no">04</span><div><h2>Neden önemli</h2><p>İş verisinde de ilk adım aynı: hangi kayıtların güvenilir olduğuna karar vermek, kuralları belgelemek ve sonucu bağımsız bir kaynakla doğrulamak. Bu çalışma; büyük veriyi SQL ile filtrelemeyi, dağılımları görselleştirmeyi ve bulguyu kanıtla savunmayı gösteriyor.</p></div></section><section class="sec"><span class="sec-no">05</span><div><h2>Sonuç</h2><p>Kalite kriterleri yaklaşık 22 milyon kaynağı 285.106 kaynağa indirdi. Bilinen 56 bulutsunun %89,3&#x27;ü seçim bölgesinin içinde kaldı. Seçilen 100 adayın 74&#x27;ünün literatürde karşılığı yok; böylece M33 için HST tabanlı ilk gezegenimsi bulutsu aday listesi oluşturuldu. Tez savunuldu.</p></div></section><section class="sec"><span class="sec-no">06</span><div><h2>Öne çıkanlar</h2><ul class="ticks"><li>Yayımlanmış referansla birebir doğrulanmış veri temizliği</li><li>Bilinen örneklerle ölçülmüş seçim yöntemi (%89,3 kapsama)</li><li>Çok kaynaklı doğrulama: görüntü, katalog ve SED</li><li>Yöntemi önce bilinen örneklerle sınayıp sonra yeni aday seçmek</li></ul></div></section><section class="sec"><span class="sec-no">07</span><div><h2>Teknik yapı</h2><div class="layers"><div><h3>VERİ</h3><ul><li>SQL (ADQL/TAP)</li><li>MAST</li><li>SIMBAD</li><li>VizieR</li></ul></div><div><h3>ANALİZ</h3><ul><li>pandas</li><li>NumPy</li><li>İstatistik</li></ul></div><div><h3>GÖRSELLEŞTİRME</h3><ul><li>Matplotlib</li><li>Renk-kadir diyagramı</li><li>SED</li></ul></div><div><h3>ALAN ARAÇLARI</h3><ul><li>Astropy</li><li>DOLPHOT</li><li>FITS</li><li>DS9</li></ul></div></div></div></section><section class="sec"><span class="sec-no">08</span><div><h2>Ne öğrendim</h2><p class="reflection">Yeni aday seçmeden önce yöntemi bildiğim örneklerle sınadım: 56 bilinen bulutsunun %89,3&#x27;ünün seçim bölgesine düştüğünü görmeden aday listesine geçmedim. Veri temizliğini de yayımlanmış referans kümeyle birebir doğruladım. Bir bulguya güvenmenin yolu, önce yöntemin bilinen cevabı bulabildiğini göstermek.</p></div></section>
+</article>
+<a class="next" href="../dolandiricilik-tespiti/"><span>SIRADAKİ PROJE</span><b>Kredi kartı dolandırıcılık tespiti →</b><p>Dolandırıcılığın işlemlerin yalnızca %0,17&#x27;si olduğu bir veri setinde, kaçırılan dolandırıcılığın maliyetini merkeze alan uçtan uca bir ML hattı.</p></a>
+</main>
+<footer class="pp-footer mono">
+  <span>© 2026 YAĞMUR KOCA</span>
+  <a href="mailto:koca_yagmur@icloud.com">koca_yagmur@icloud.com</a>
+  <a href="https://github.com/k-yagmur" target="_blank" rel="noopener">GITHUB ↗</a>
+</footer>
+</body>
+</html>

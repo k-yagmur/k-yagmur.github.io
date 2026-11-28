@@ -9,6 +9,8 @@ const IS_TOUCH  = matchMedia('(pointer:coarse)').matches;
 const REDUCED   = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $  = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
+const LANG = document.body.dataset.lang || 'tr';
+const UI = JSON.parse(document.body.dataset.ui || '{}');
 
 gsap.registerPlugin(ScrollTrigger);
 document.body.classList.add('anim');
@@ -34,19 +36,18 @@ $$('a[data-scroll]').forEach(a => a.addEventListener('click', e => {
 /* ==================== WEBGL ==================== */
 let gl = { morphTo() {} };
 try { gl = initGL($('#gl')); } catch { $('#gl')?.remove(); }
-const shapeNames = ['KÜRE', 'DÜĞÜM', 'GALAKSİ', 'ALAN', 'SARMAL', 'GİRDAP'];
 $$('[data-shape]').forEach(button => button.addEventListener('click', () => {
   const shape = Number(button.dataset.shape);
   gl.morphTo(shape);
   $$('[data-shape]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-  $('.specimen-label').textContent = `ŞEK. ${String(shape + 1).padStart(3, '0')} / ${shapeNames[shape]}`;
+  $('.specimen-label').textContent = `${LANG === 'en' ? 'FIG.' : 'ŞEK.'} ${String(shape + 1).padStart(3, '0')} / ${button.textContent.split('/').pop().trim()}`;
 }));
 const menu = $('.menu-toggle');
-const closeMenu = () => { $('#nav').classList.remove('menu-open'); menu.setAttribute('aria-expanded', 'false'); menu.textContent = 'MENÜ +'; };
+const closeMenu = () => { $('#nav').classList.remove('menu-open'); menu.setAttribute('aria-expanded', 'false'); menu.textContent = UI.menu; };
 menu.addEventListener('click', () => {
   const open = $('#nav').classList.toggle('menu-open');
   menu.setAttribute('aria-expanded', String(open));
-  menu.textContent = open ? 'KAPAT −' : 'MENÜ +';
+  menu.textContent = open ? UI.menu_close : UI.menu;
 });
 $$('.nav-links a').forEach(link => link.addEventListener('click', closeMenu));
 addEventListener('keydown', event => { if (event.key === 'Escape') { closeMenu(); menu.focus(); } });
@@ -66,13 +67,21 @@ $$('[data-split]').forEach(el => {
 });
 
 /* ==================== PRELOADER ==================== */
-const LOG_LINES = [
-  ['ok',   '> tensor çekirdekleri bağlanıyor ..... OK'],
-  ['',     '> checkpoint yükleniyor yagmur_v3.safetensors'],
-  ['ok',   '> gölgelendiriciler derleniyor [glsl]. OK'],
-  ['',     '> 55.000 parçacık ayrılıyor'],
-  ['wr',   '> üretken çalışmalar besteleniyor'],
-  ['ok',   '> dikkat başlıkları 16/16 ............ OK'],
+const LOG_LINES = LANG === 'en' ? [
+  ['ok',   '> loading catalog ........ 22,000,000 rows'],
+  ['',     '> applying quality cuts [6 filters]'],
+  ['ok',   '> clean sample ........... 285,106 OK'],
+  ['',     '> cross-matching with SIMBAD'],
+  ['wr',   '> class balance 54 : 15,700'],
+  ['ok',   '> cross-validation 5x5 ... OK'],
+  ['',     '> ready.'],
+] : [
+  ['ok',   '> katalog yükleniyor ...... 22.000.000 satır'],
+  ['',     '> kalite kriterleri uygulanıyor [6 filtre]'],
+  ['ok',   '> temiz örneklem ......... 285.106 OK'],
+  ['',     '> SIMBAD ile çapraz eşleştirme'],
+  ['wr',   '> sınıf dengesi 54 : 15.700'],
+  ['ok',   '> çapraz doğrulama 5x5 ... OK'],
   ['',     '> hazır.'],
 ];
 function runPreloader(done) {
@@ -257,49 +266,27 @@ $$('.cap').forEach(c => c.addEventListener('pointermove', e => {
 /* ==================== HUD FEED ==================== */
 {
   const el = $('#feedText');
-  let ep = 1077, loss = 0.413;
-  setInterval(() => {
-    if (document.hidden) return;
-    ep += 1 + ((Math.random() * 7) | 0);
-    loss = Math.max(0.011, loss * 0.996 + (Math.random() - 0.48) * 0.006);
-    const acc = Math.min(99.4, 96.2 + (0.45 - loss) * 8 + Math.random() * 0.4);
-    el.textContent = `SİMÜLASYON · EPOCH ${String(ep).padStart(4, '0')} · LOSS ${loss.toFixed(4)} · ACC ${acc.toFixed(1)}%`;
-  }, 170);
+  const facts = LANG === 'en'
+    ? ['22,000,000 RECORDS · 285,106 CLEAN · 74 NEW CANDIDATES', 'FRAUD RECALL 64% → 89% · 87 / 98 CAUGHT', 'PRECISION 0.96 · 54 POSITIVES vs 15,700 NEGATIVES', 'ADANA 2005–2020 · ~3,510 HA URBANIZED']
+    : ['22.000.000 KAYIT · 285.106 TEMİZ · 74 YENİ ADAY', 'DOLANDIRICILIK RECALL %64 → %89 · 87 / 98', 'KESİNLİK 0,96 · 54 POZİTİF / 15.700 NEGATİF', 'ADANA 2005–2020 · ~3.510 HA KENTLEŞME'];
+  let i = 0;
+  setInterval(() => { if (!document.hidden) el.textContent = facts[i = (i + 1) % facts.length]; }, 3200);
 }
 
 /* ==================== CLOCK ==================== */
 {
   const el = $('#clock');
   const fmt = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Istanbul', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false });
-  const tick = () => el.textContent = `İST ${fmt.format(new Date())}`;
+  const tick = () => el.textContent = `TR ${fmt.format(new Date())}`;
   tick(); setInterval(tick, 1000);
 }
 
 /* ==================== BOOT ==================== */
-const studies = [
-  'Gürültü giderme ile gizli uzay geometrisi arasındaki ilişkiyi keşfeder. Tohumlu bir akış alanı, difüzyon sürecindeki olası yörüngeleri çiziyor.',
-  'Bir dikkat matrisi çalışması: parlak köşegen hücreler yerel dikkati, köşegen dışı sinyaller uzun menzilli token ilişkilerini temsil ediyor.',
-  'Öğrenilmiş temsillerin görsel bir keşfi. Renkli kümeler, bir kodlayıcının anlamsal kategorileri gömme uzayında nasıl ayırabileceğini tasvir ediyor.',
-  'Konturlar, yerel bir minimum etrafındaki optimizasyon yüzeyini çiziyor. İllüstrasyon prosedürel; deneysel bir eğitim sonucu değil.',
-  'Katmanlı dalga formları, zamansal özniteliklerin farklı frekanslarda nasıl ortaya çıktığını araştırıyor. Üretken bir sinyal çalışması; klinik veri değil.'
-];
-const categories = ['vision', 'language', 'vision', 'systems', 'systems'];
-$$('.card').forEach((card, index) => {
-  card.dataset.category = categories[index];
-  const details = document.createElement('details');
-  details.className = 'card-details';
-  const summary = document.createElement('summary');
-  summary.textContent = 'KONSEPTİ KEŞFET';
-  const description = document.createElement('p');
-  description.textContent = studies[index];
-  details.append(summary, description);
-  card.querySelector('.card-info').append(details);
-  details.addEventListener('toggle', () => ScrollTrigger.refresh());
-});
+$$('.card-details').forEach(details => details.addEventListener('toggle', () => ScrollTrigger.refresh()));
 initArt();
 $$('[data-filter]').forEach(button => button.addEventListener('click', () => {
   $$('[data-filter]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-  cards.forEach(card => { card.hidden = button.dataset.filter !== 'all' && card.dataset.category !== button.dataset.filter; });
+  $$('[data-areas]').forEach(card => { card.hidden = button.dataset.filter !== 'all' && !card.dataset.areas.split(' ').includes(button.dataset.filter); });
   ScrollTrigger.refresh();
   window.dispatchEvent(new Event('resize'));
 }));
@@ -311,9 +298,9 @@ $$('.bento').forEach(card => card.addEventListener('pointermove', event => {
 const copyEmail = $('.copy-email');
 copyEmail.addEventListener('click', async () => {
   const email = $('.btn-big').getAttribute('href').replace('mailto:', '');
-  try { await navigator.clipboard.writeText(email); copyEmail.textContent = 'E-POSTA KOPYALANDI'; }
+  try { await navigator.clipboard.writeText(email); copyEmail.textContent = UI.copied; }
   catch { copyEmail.textContent = email; }
-  setTimeout(() => { copyEmail.textContent = 'E-POSTAYI KOPYALA'; }, 3500);
+  setTimeout(() => { copyEmail.textContent = UI.copy; }, 3500);
 });
 const navigationObserver = new IntersectionObserver(entries => {
   const current = entries.filter(entry => entry.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];

@@ -592,3 +592,108 @@ body:not(.anim) .cursor,body:not(.anim) .work-filters,body:not(.anim) .copy-emai
   *,*::before,*::after{transition-duration:.01ms!important}
   .system-map path,.caret{animation:none}
 }
+
+/* ===== Gerçek içerik bileşenleri (profile.json'dan üretilir) ===== */
+.lang-switch{border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+.lang-switch:hover{border-color:var(--acid);color:var(--acid)}
+.hero-proof{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:18px}
+.proof-item{display:flex;flex-direction:column;gap:2px;max-width:18ch}
+.proof-item b{font-family:var(--font-d);font-weight:800;font-size:clamp(24px,2.4vw,36px);color:var(--acid);line-height:1}
+.proof-item span{font-family:var(--font-m);font-size:10px;letter-spacing:.06em;color:var(--dim)}
+.card-title{font-size:clamp(28px,3.4vw,56px)}
+.card-metrics{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:2.5vh}
+.metric{display:flex;flex-direction:column;gap:2px}
+.metric b{font-family:var(--font-d);font-weight:800;font-size:clamp(18px,1.7vw,26px);color:var(--acid);line-height:1.05}
+.metric span{font-family:var(--font-m);font-size:9.5px;letter-spacing:.05em;color:var(--dim2);max-width:22ch}
+.card-details p b{color:var(--ink);font-weight:500}
+.card-details a,.tmap-proof a,.cap-proof a,.mini a{color:var(--acid);text-decoration:underline;text-underline-offset:3px;margin-right:10px}
+.card-note{color:var(--dim2);font-size:10px}
+.archive{margin-top:12vh}
+.archive-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:3vh}
+.mini{background:var(--bg2,var(--bg));padding:24px;display:flex;flex-direction:column;gap:10px;transition:background .3s}
+.mini:hover{background:#12121a}
+.mini[hidden]{display:none}
+.mini-top{color:var(--dim2);font-size:9.5px}
+.mini h4{font-family:var(--font-d);font-weight:700;font-size:clamp(17px,1.4vw,21px);line-height:1.15}
+.mini p{color:var(--dim);font-size:13.5px}
+.academic{margin-top:3vh;border-top:1px solid var(--line);padding-top:16px}
+.academic summary{color:var(--acid);cursor:pointer;font-size:10.5px}
+.academic ul{margin-top:14px;display:grid;gap:8px;color:var(--dim);font-size:14px;padding-left:18px;list-style:square}
+.tmap{border-top:1px solid var(--line);margin-top:4vh}
+.tmap-row{display:grid;grid-template-columns:1fr auto 1fr;gap:6px 24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line)}
+.tmap-from{color:var(--dim);font-size:clamp(14px,1.15vw,17px)}
+.tmap-arrow{color:var(--acid);font-size:20px}
+.tmap-to{font-family:var(--font-d);font-weight:700;font-size:clamp(17px,1.6vw,24px);line-height:1.2}
+.tmap-proof{grid-column:1/-1;color:var(--dim2);font-size:10px}
+.cap-proof{margin-top:10px!important}
+.edu{margin-top:10vh}
+.edu-list{display:grid;gap:10px;margin:3vh 0 2vh;color:var(--ink);font-size:clamp(15px,1.2vw,18px)}
+.edu-list b{font-weight:600}
+.edu-extra{color:var(--dim);font-size:10.5px;line-height:1.9;margin-top:8px}
+@media (max-width:760px){
+  .tmap-row{grid-template-columns:1fr}
+  .tmap-arrow{transform:rotate(90deg);justify-self:start}
+}
+
+/* ===== Hero: kimlik özeti ===== */
+.hero-titles{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.hero-titles li{border:1px solid var(--acid);color:var(--acid);border-radius:999px;padding:6px 14px;font-size:10.5px;letter-spacing:.08em}
+.hero-edu{display:grid;gap:4px;margin-bottom:14px;color:var(--ink);font-size:clamp(13px,1vw,15px)}
+.hero-edu li::before{content:'— ';color:var(--acid)}
+.hero-links{flex-wrap:wrap;gap:14px 24px!important}
+.about-proof{margin:4vh 0 2vh}
+/* Hero: isim tek satırda, düğmeler ilk ekranda */
+@media (min-width:761px){
+  .hero{padding-top:110px}
+  .hero-title{display:flex;flex-wrap:wrap;gap:0 .28em;align-items:baseline}
+  .hero-title .ht-word{font-size:clamp(56px,7.2vw,118px)}
+  .hero-title .hero-serif{font-size:clamp(66px,8.4vw,138px)}
+  .hero-eyebrow{margin-bottom:24px}
+  .hero-sub{margin-top:24px;gap:12px}
+  .hero-desc{max-width:58ch;font-size:clamp(14px,1.05vw,16.5px)}
+}
+.hero-links .primary-link{padding:13px 18px;gap:14px;font-size:10px}
+.hero-links .primary-link span{font-size:14px}
+/* Hakkımda: portre fotoğrafı */
+.identity-card{grid-template-columns:120px 1fr}
+.identity-photo{width:120px;height:120px;padding:0;overflow:hidden;border:2px solid #d5ef8b77}
+.identity-photo img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:1100px){.identity-card{grid-template-columns:90px 1fr}.identity-photo{width:90px;height:90px}}
+/* Hakkımda: istatistik kartları */
+.about-proof{gap:1px!important;background:var(--line);border:1px solid var(--line);display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))}
+.about-proof .proof-item{max-width:none;background:var(--bg);padding:22px 24px;gap:6px}
+.about-proof .proof-item b{font-size:clamp(34px,3.6vw,56px)}
+.about-proof .proof-label{font-family:var(--font-d);font-weight:700;font-size:clamp(15px,1.2vw,18px);color:var(--ink);letter-spacing:0}
+.about-proof .proof-sub{font-family:var(--font-m);font-size:10px;letter-spacing:.06em;color:var(--dim)}
+@media(max-width:760px){.about-proof{grid-template-columns:1fr}}
+/* Hakkımda: istatistik kartları kompakt */
+.about-proof{max-width:760px;margin:3vh 0 1vh!important}
+.about-proof .proof-item{padding:14px 18px;gap:3px}
+.about-proof .proof-item b{font-size:clamp(22px,2vw,30px)}
+.about-proof .proof-label{font-size:13px}
+.about-proof .proof-sub{font-size:9.5px}
+/* Ana sayfa: vaka çalışması bağlantıları */
+.card-title a{color:inherit;text-decoration:none}
+.card-case{display:inline-block;margin-top:2.4vh;color:var(--acid);font-size:10.5px;text-decoration:none;border-bottom:1px solid var(--acid);padding-bottom:2px;align-self:flex-start}
+.card-case:hover{color:var(--ink);border-color:var(--ink)}
+.all-projects{display:inline-block;margin-top:22px;color:var(--acid);text-decoration:none;border:1px solid var(--acid);border-radius:999px;padding:10px 18px;font-size:10.5px}
+.all-projects:hover{background:var(--acid);color:var(--bg)}
+/* Yer tutucu vitrin kartı (hazırlanıyor) */
+.card-soon{opacity:.72;border-style:dashed}
+.card-soon .soon{color:var(--acid);letter-spacing:.14em}
+/* Uzun proje başlıkları için kompakt kart başlığı */
+.card .card-title{font-size:clamp(22px,2.3vw,36px);line-height:1.08;text-transform:none;letter-spacing:-.015em;margin:3vh 0 2vh}
+/* Çalışma biçimim: soft skill kartları */
+.soft{padding:14vh var(--pad) 6vh}
+.soft-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:5vh}
+.soft-card{background:var(--bg);padding:28px;display:flex;flex-direction:column;gap:12px}
+.soft-no{color:var(--acid);font-size:10.5px}
+.soft-card h3{font-family:var(--font-d);font-weight:700;font-size:clamp(19px,1.6vw,24px);line-height:1.15}
+.soft-card p{color:var(--dim);font-size:14.5px;line-height:1.6}
+.soft-card .soft-proof{margin-top:auto;font-size:10px;color:var(--dim2,var(--dim))}
+.soft-proof a{color:var(--acid);text-decoration:underline;text-underline-offset:3px;margin-right:10px}
+/* Sertifikalar ve iletişim metni */
+.certs-head{margin-top:6vh}
+.cert-list{display:grid;gap:8px;margin:2.5vh 0 3vh;padding-left:18px;list-style:square;color:var(--ink);font-size:clamp(14px,1.1vw,16.5px)}
+.cert-list li::marker{color:var(--acid)}
+.contact-text{max-width:56ch;font-size:clamp(16px,1.4vw,20px);line-height:1.6;margin:3vh 0 4vh;opacity:.85}

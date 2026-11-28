@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planetary nebula detection in the M33 galaxy with machine learning — Yağmur Koca</title>
+<meta name="description" content="The machine learning application of my MSc thesis: an extremely imbalanced dataset that closely resembles rare-event and anomaly detection problems in industry data.">
+<meta name="theme-color" content="#090b0b">
+<meta property="og:title" content="Planetary nebula detection in the M33 galaxy with machine learning — Yağmur Koca">
+<meta property="og:description" content="The machine learning application of my MSc thesis: an extremely imbalanced dataset that closely resembles rare-event and anomaly detection problems in industry data.">
+<meta property="og:type" content="article">
+<link rel="alternate" hreflang="tr" href="../../../projeler/nadir-olay-tespiti/">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../css/style.css">
+<link rel="stylesheet" href="../../../css/pages.css">
+</head>
+<body class="pp">
+<!-- Bu dosya src/build.py ile data/profile.json + data/details.json'dan üretilir. Doğrudan düzenleme. -->
+<a class="skip-link" href="#icerik">Skip to content</a>
+<header class="pp-nav">
+  <a href="../../../en/" class="pp-logo">YAĞMUR<i>·</i>KOCA</a>
+  <nav class="pp-links mono" aria-label="Main navigation">
+    <a href="../../../en/">HOME</a>
+    <a href="../../../en/projects/">PROJECTS</a>
+    <a href="../../../en/#contact">CONTACT</a>
+    <a href="../../../projeler/nadir-olay-tespiti/" class="lang-switch" hreflang="tr" lang="tr">TR</a>
+  </nav>
+</header>
+<main id="icerik" class="pp-main">
+<nav class="crumbs mono" aria-label="breadcrumb"><a href="../../../en/">Home</a><span>›</span><a href="../../../en/projects/">Projects</a><span>›</span><span aria-current="page">Planetary nebula detection in the M33 galaxy with machine learning</span></nav>
+<article>
+<header><h1 class="pp-title">Planetary nebula detection in the M33 galaxy with machine learning</h1><p class="pp-lead">The machine learning application of my MSc thesis: an extremely imbalanced dataset that closely resembles rare-event and anomaly detection problems in industry data.</p>
+<ul class="badges mono"><li>MSC THESIS</li><li>FEATURED</li></ul>
+
+<dl class="meta"><div><dt class="mono">TYPE</dt><dd>Rare-event detection · Imbalanced classification</dd></div><div><dt class="mono">YEAR</dt><dd>2025–2026</dd></div><div><dt class="mono">ROLE</dt><dd>Graduate researcher · Çukurova University</dd></div><div><dt class="mono">DATA</dt><dd>HST PHATTER · ~22-million-source catalog, 6 filters</dd></div><div><dt class="mono">SOURCE</dt><dd>Private repository (thesis in publication)</dd></div></dl>
+<div class="tech mono"><span>TECH STACK</span><ul class="tech" style="margin:0"><li>PYTHON</li><li>SCIKIT-LEARN</li><li>XGBOOST</li><li>SQL (ADQL)</li><li>PANDAS</li></ul></div>
+<div class="pp-metrics"><div><b>0.96</b><span>precision (Random Forest)</span></div><div><b>5×5</b><span>algorithms × validation schemes</span></div><div><b>1,490</b><span>false alarms caught (LR rejected)</span></div></div>
+</header>
+<figure class="figure"><img src="../../../assets/projeler/tez-ml-hat-en.png" alt="Machine learning pipeline: a clean pool via SQL, labeling via SIMBAD, 5 algorithms × 5 validation schemes." loading="lazy"><figcaption>Machine learning pipeline: a clean pool via SQL, labeling via SIMBAD, 5 algorithms × 5 validation schemes.</figcaption></figure><p class="figure-note mono">Thesis charts and diagrams will be added after publication.</p>
+<section class="sec"><span class="sec-no">01</span><div><h2>Overview</h2><p>In the machine-learning part of my MSc thesis, I built a classification setup to distinguish known planetary nebulae from the crowd of stars in the Hubble Space Telescope&#x27;s M33 galaxy catalog.</p></div></section><section class="sec"><span class="sec-no">02</span><div><h2>Problem</h2><p>Among 285,000 sources that pass quality cuts there are only a few dozen known planetary nebulae. With data this imbalanced, both building reliable labels and evaluating the model honestly are hard.</p></div></section><section class="sec"><span class="sec-no">03</span><div><h2>Method and data pipeline</h2><ol class="steps"><li>Quality cuts and a clean candidate pool with SQL (ADQL)</li><li>Cross-matching with SIMBAD and an A–D confidence grade</li><li>43 positive and 5,407 clean negative labels</li><li>Color features (filter differences)</li><li>5 algorithms: Random Forest, XGBoost, k-NN, Logistic Regression, Naive Bayes</li><li>5 validation schemes, including stratified, repeated and sky-region group CV</li></ol></div></section><section class="sec"><span class="sec-no">04</span><div><h2>Why it matters</h2><p>Fraud, fault, disease or churn detection share the same structure: very few positives, very many negatives and misleading metrics. This work shows how I approach label quality, validation design and metric choice.</p></div></section><section class="sec"><span class="sec-no">05</span><div><h2>Result</h2><p>Random Forest reached 0.96 precision: cautious but reliable. Logistic regression scored well on a balanced test but was rejected after producing 1,490 false alarms on the real distribution. XGBoost generalized best to unseen sky regions.</p></div></section><section class="sec"><span class="sec-no">06</span><div><h2>Highlights</h2><ul class="ticks"><li>Evaluation that caught a misleading metric</li><li>Group cross-validation preventing spatial leakage</li><li>Confidence-graded labeling</li><li>Reproducibility via SHA-256 fingerprints and a step log</li></ul></div></section><section class="sec"><span class="sec-no">07</span><div><h2>Technical structure</h2><div class="layers"><div><h3>DATA</h3><ul><li>SQL (ADQL/TAP)</li><li>NOIRLab Data Lab</li><li>SIMBAD</li></ul></div><div><h3>PROCESSING</h3><ul><li>pandas</li><li>NumPy</li><li>Astropy</li></ul></div><div><h3>MODEL</h3><ul><li>scikit-learn</li><li>XGBoost</li><li>Stratified / Group K-Fold</li></ul></div><div><h3>TRACKING</h3><ul><li>Git</li><li>Step log</li><li>SHA-256</li></ul></div></div></div></section><section class="sec"><span class="sec-no">08</span><div><h2>What I learned</h2><p class="reflection">The model that looked best on a balanced test set was the worst on the real distribution. I learned never to pick a model before measuring it on the data&#x27;s true distribution.</p></div></section>
+</article>
+<a class="next" href="../buyuk-katalog-analizi/"><span>NEXT PROJECT</span><b>Searching for planetary nebula candidates in the M33 galaxy with HST/PHATTER photometry →</b><p>The data-analysis side of my thesis: filtering a huge SQL-queried catalog and turning it into an interpretable candidate list with histograms and diagrams.</p></a>
+</main>
+<footer class="pp-footer mono">
+  <span>© 2026 YAĞMUR KOCA</span>
+  <a href="mailto:koca_yagmur@icloud.com">koca_yagmur@icloud.com</a>
+  <a href="https://github.com/k-yagmur" target="_blank" rel="noopener">GITHUB ↗</a>
+</footer>
+</body>
+</html>

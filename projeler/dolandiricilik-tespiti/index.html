@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kredi kartı dolandırıcılık tespiti — Yağmur Koca</title>
+<meta name="description" content="Dolandırıcılığın işlemlerin yalnızca %0,17&#x27;si olduğu bir veri setinde, kaçırılan dolandırıcılığın maliyetini merkeze alan uçtan uca bir ML hattı.">
+<meta name="theme-color" content="#090b0b">
+<meta property="og:title" content="Kredi kartı dolandırıcılık tespiti — Yağmur Koca">
+<meta property="og:description" content="Dolandırıcılığın işlemlerin yalnızca %0,17&#x27;si olduğu bir veri setinde, kaçırılan dolandırıcılığın maliyetini merkeze alan uçtan uca bir ML hattı.">
+<meta property="og:type" content="article">
+<link rel="alternate" hreflang="en" href="../../en/projects/dolandiricilik-tespiti/">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/pages.css">
+</head>
+<body class="pp">
+<!-- Bu dosya src/build.py ile data/profile.json + data/details.json'dan üretilir. Doğrudan düzenleme. -->
+<a class="skip-link" href="#icerik">İçeriğe geç</a>
+<header class="pp-nav">
+  <a href="../../" class="pp-logo">YAĞMUR<i>·</i>KOCA</a>
+  <nav class="pp-links mono" aria-label="Ana gezinme">
+    <a href="../../">ANA SAYFA</a>
+    <a href="../../projeler/">PROJELER</a>
+    <a href="../../#contact">İLETİŞİM</a>
+    <a href="../../en/projects/dolandiricilik-tespiti/" class="lang-switch" hreflang="en" lang="en">EN</a>
+  </nav>
+</header>
+<main id="icerik" class="pp-main">
+<nav class="crumbs mono" aria-label="breadcrumb"><a href="../../">Ana Sayfa</a><span>›</span><a href="../../projeler/">Projeler</a><span>›</span><span aria-current="page">Kredi kartı dolandırıcılık tespiti</span></nav>
+<article>
+<header><h1 class="pp-title">Kredi kartı dolandırıcılık tespiti</h1><p class="pp-lead">Dolandırıcılığın işlemlerin yalnızca %0,17&#x27;si olduğu bir veri setinde, kaçırılan dolandırıcılığın maliyetini merkeze alan uçtan uca bir ML hattı.</p>
+<ul class="badges mono"><li>AÇIK KAYNAK</li><li>ÖNE ÇIKAN</li></ul>
+<div class="pp-buttons"><a class="pp-btn" href="https://github.com/k-yagmur/Fraud_project" target="_blank" rel="noopener">GITHUB DEPOSU ↗</a></div>
+<dl class="meta"><div><dt class="mono">TİP</dt><dd>Dengesiz sınıflandırma</dd></div><div><dt class="mono">YIL</dt><dd>2025</dd></div><div><dt class="mono">ROL</dt><dd>Tek kişilik proje · Veri analizi ve modelleme</dd></div><div><dt class="mono">VERİ</dt><dd>Kaggle · 284.807 işlem, 2 gün</dd></div><div><dt class="mono">KAYNAK</dt><dd><a href="https://github.com/k-yagmur/Fraud_project" target="_blank" rel="noopener">GitHub ↗</a></dd></div></dl>
+<div class="tech mono"><span>TEKNOLOJİLER</span><ul class="tech" style="margin:0"><li>PYTHON</li><li>SCİKİT-LEARN</li><li>PANDAS</li><li>STREAMLİT</li><li>POWER BI</li></ul></div>
+<div class="pp-metrics"><div><b>%64 → %89</b><span>recall (duyarlılık)</span></div><div><b>87 / 98</b><span>yakalanan dolandırıcılık</span></div><div><b>284.807</b><span>işlem</span></div></div>
+</header>
+<figure class="figure"><img src="../../assets/projeler/fraud-saatlik-tr.png" alt="Saate göre dolandırıcılık oranı. 02:00&#x27;de oran %1,7&#x27;ye çıkıyor; bu, genel ortalamanın (%0,17) yaklaşık 10 katı. Grafik veri setinden yeniden üretildi." loading="lazy"><figcaption>Saate göre dolandırıcılık oranı. 02:00&#x27;de oran %1,7&#x27;ye çıkıyor; bu, genel ortalamanın (%0,17) yaklaşık 10 katı. Grafik veri setinden yeniden üretildi.</figcaption></figure>
+<section class="sec"><span class="sec-no">01</span><div><h2>Genel bakış</h2><p>Avrupalı kart sahiplerinin iki günlük işlemlerinden oluşan herkese açık bir veri setinde, dolandırıcılık işlemlerini yakalayan uçtan uca bir makine öğrenmesi hattı kurdum. Önceliğim yüksek doğruluk değil, dolandırıcılığı kaçırmamaktı.</p></div></section><section class="sec"><span class="sec-no">02</span><div><h2>Problem</h2><p>İşlemlerin yalnızca %0,17&#x27;si dolandırıcılık. Her şeye &quot;normal&quot; diyen bir model %99,8 doğruluk alır ama tek bir dolandırıcılığı bile yakalamaz. Üstelik bir dolandırıcılığı kaçırmanın maliyeti, şüpheli bir işlemi müşteriyi arayarak teyit etmekten çok daha yüksek.</p></div></section><section class="sec"><span class="sec-no">03</span><div><h2>Yöntem ve veri hattı</h2><ol class="steps"><li>Keşifsel analiz: sınıf dengesizliği, tutar ve zaman dağılımları, riskli saat aralığı</li><li>Önce eğitim/test ayrımı, sonra işlem: veri sızıntısını önlemek için</li><li>RobustScaler ile tutar ve zamandaki aykırı değerlerin etkisini azaltma</li><li>Yalnızca eğitim setinde undersampling</li><li>Lojistik regresyon (temel model) → Random Forest</li><li>Karar eşiğini 0,50&#x27;den 0,10&#x27;a çekme</li><li>Streamlit ile etkileşimli uygulama</li></ol></div></section><section class="sec"><span class="sec-no">04</span><div><h2>Neden önemli</h2><p>Bankacılıkta, sigortada ve e-ticarette aynı problem var: nadir ama pahalı olayları, çok sayıda normal kayıt arasında bulmak. Bu projede metriği iş maliyetine göre seçmeyi ve eşik değerini bir iş kararı olarak ayarlamayı gösterdim.</p></div></section><section class="sec"><span class="sec-no">05</span><div><h2>Sonuç</h2><p>Test setindeki 98 dolandırıcılığın 87&#x27;si yakalandı (recall 0,89). Alarm verilen işlemlerin %72&#x27;si gerçekten dolandırıcılıktı (precision 0,72). Yani her 10 alarmdan yaklaşık 3&#x27;ü yanlış alarm; bu, bir dolandırıcılığı kaçırmaktan çok daha ucuz.</p></div></section><section class="sec"><span class="sec-no">06</span><div><h2>Öne çıkanlar</h2><ul class="ticks"><li>Doğruluk yerine recall odaklı değerlendirme</li><li>Veri sızıntısını önleyen işlem sırası</li><li>Eşik değerini iş maliyetine göre ayarlama</li><li>Model, Streamlit ile kullanılabilir bir uygulamaya dönüştürüldü</li></ul></div></section><section class="sec"><span class="sec-no">07</span><div><h2>Teknik yapı</h2><div class="layers"><div><h3>VERİ</h3><ul><li>pandas</li><li>NumPy</li><li>SQL</li></ul></div><div><h3>ANALİZ</h3><ul><li>EDA</li><li>Matplotlib</li><li>Seaborn</li></ul></div><div><h3>MODEL</h3><ul><li>scikit-learn</li><li>Random Forest</li><li>RobustScaler</li><li>Undersampling</li></ul></div><div><h3>ÇIKTI</h3><ul><li>Streamlit</li><li>Power BI</li></ul></div></div></div></section><section class="sec"><span class="sec-no">08</span><div><h2>Ne öğrendim</h2><p class="reflection">Doğru metrik, iş problemini doğru tanımlamaktan geçiyor. Kodu yapay zekâ ile birlikte yazdım; amacım bu yeni çalışma biçimini de öğrenmekti.</p></div></section>
+</article>
+<a class="next" href="../uydudan-kentlesme/"><span>SIRADAKİ PROJE</span><b>Adana&#x27;da 15 yıllık uydu görüntüsüyle değişim tespiti →</b><p>Adana&#x27;da 2005–2020 arasında tarım alanlarının kente dönüşümünü dört dönemlik Landsat görüntüleriyle ölçtüm.</p></a>
+</main>
+<footer class="pp-footer mono">
+  <span>© 2026 YAĞMUR KOCA</span>
+  <a href="mailto:koca_yagmur@icloud.com">koca_yagmur@icloud.com</a>
+  <a href="https://github.com/k-yagmur" target="_blank" rel="noopener">GITHUB ↗</a>
+</footer>
+</body>
+</html>

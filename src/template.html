@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="theme-color" content="#07070a">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:type" content="website">
+<link rel="alternate" hreflang="tr" href="{{root}}">
+<link rel="alternate" hreflang="en" href="{{root}}en/">
+<link rel="icon" href="{{root}}assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{{root}}css/style.css">
+<script type="importmap">
+{ "imports": {
+    "three": "{{root}}vendor/three/three.module.js",
+    "three/addons/": "{{root}}vendor/three/addons/"
+} }
+</script>
+</head>
+<body data-loading data-lang="{{lang}}" data-ui='{{ui_json}}'>
+<a class="skip-link" href="#about">{{ui.skip}}</a>
+
+<!-- Bu dosya src/build.py ile data/profile.json'dan üretilir. Doğrudan düzenleme; profile.json'u değiştirip build.py'yi çalıştır. -->
+
+<div id="preloader" aria-hidden="true">
+  <div class="pre-center">
+    <div class="pre-log mono" id="preLog"></div>
+    <div class="pre-brand">
+      <span class="pre-name">YAĞMUR<i>·</i>KOCA</span>
+      <span class="pre-tag mono">{{ui.pretag}}</span>
+    </div>
+  </div>
+  <div class="pre-count" id="preCount">000</div>
+  <div class="pre-bar"><i id="preBar"></i></div>
+</div>
+
+<div class="cursor" id="cursor" aria-hidden="true">
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"><span class="cursor-label mono" id="cursorLabel"></span></div>
+</div>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+<div class="feed mono" id="feed" aria-hidden="true">
+  <span class="feed-dot"></span><span id="feedText">{{ui.feed0}}</span>
+</div>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<header class="nav" id="nav">
+  <a href="#top" class="nav-logo" data-magnetic data-scroll>YAĞMUR<i>·</i>KOCA</a>
+  <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">{{ui.menu}}</button>
+  <nav class="nav-links mono" id="navigation" aria-label="{{ui.navlabel}}">
+    <a href="#about"    data-scroll data-scramble>{{ui.nav_about}}</a>
+    <a href="#work"     data-scroll data-scramble>{{ui.nav_work}}</a>
+    <a href="#approach" data-scroll data-scramble>{{ui.nav_transfer}}</a>
+    <a href="#calisma"  data-scroll data-scramble>{{ui.nav_soft}}</a>
+    <a href="#stack"    data-scroll data-scramble>{{ui.nav_stack}}</a>
+    <a href="#contact"  data-scroll data-scramble>{{ui.nav_contact}}</a>
+    <a href="{{other_lang_href}}" class="lang-switch" hreflang="{{other_lang}}" lang="{{other_lang}}">{{other_lang_label}}</a>
+  </nav>
+  <a href="#contact" class="nav-status mono" data-scroll data-magnetic><i></i>{{ui.status}}</a>
+</header>
+
+<main>
+
+<section class="hero" id="top" data-scene="0">
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <p class="hero-eyebrow mono" data-intro>{{hero.eyebrow}}</p>
+    <h1 class="hero-title" aria-label="Yağmur Koca">
+      <span class="ht-line"><span class="ht-word" data-split>Yağmur</span></span>
+      <span class="ht-line"><span class="ht-word hero-serif" data-split>Koca</span></span>
+    </h1>
+    <div class="hero-sub">
+      <ul class="hero-titles mono" data-intro>{{hero.titles}}</ul>
+      <ul class="hero-edu" data-intro>{{hero.education}}</ul>
+      <p class="hero-desc" data-intro>{{hero.sub}}</p>
+      <div class="hero-actions hero-links" data-intro>{{hero.links}}</div>
+    </div>
+  </div>
+  <div class="specimen" aria-hidden="true"><span class="mono specimen-label">{{ui.specimen}}</span><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><span class="specimen-cross">+</span><span class="mono specimen-caption">{{ui.specimen_caption}}</span></div>
+  <div class="scene-controls mono" aria-label="{{ui.shape_label}}"><span>{{ui.shape_title}}</span><button data-shape="0" aria-pressed="true">01 / {{ui.shape_sphere}}</button><button data-shape="2" aria-pressed="false">02 / {{ui.shape_galaxy}}</button><button data-shape="4" aria-pressed="false">03 / {{ui.shape_spiral}}</button></div>
+  <div class="hero-hud mono" data-intro>
+    <span class="hud-item">37.00°N — 35.32°E&nbsp; ADANA</span>
+    <span class="hud-item hud-scroll">{{ui.scroll}}<i class="hline"><b></b></i></span>
+    <span class="hud-item hud-gpu">{{ui.open_to}}&nbsp;<em>{{ui.open_to_value}}</em></span>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" data-marquee>
+    <span>{{marquee}}&nbsp;</span>
+    <span>{{marquee}}&nbsp;</span>
+  </div>
+</div>
+
+<section class="about" id="about" data-scene="1">
+  <div class="sec-head mono" data-reveal><span>01</span>// {{ui.sec_about}}</div>
+  <h2 class="about-statement" id="manifesto">{{about.statement}}</h2>
+  <div class="hero-proof about-proof" data-reveal>{{about.proof}}</div>
+  <div class="about-grid">
+    <div class="identity-card" data-reveal><div class="identity-monogram identity-photo"><img src="{{root}}assets/yagmur-koca.jpg" alt="{{ui.photo_alt}}" width="120" height="120" loading="lazy"></div><div><b>Yağmur Koca</b><span class="mono">{{hero.role}}</span></div><span class="identity-signature">{{ui.signature}}</span></div>
+    <div class="about-story" data-reveal>{{about.story}}<a class="text-link mono" href="#approach" data-scroll>{{ui.cta_transfer}} <span>↗</span></a></div>
+  </div>
+</section>
+
+<section class="work" id="work" data-scene="2">
+  <div class="sec-head mono" data-reveal><span>02</span>// {{ui.sec_work}}</div>
+  <div class="section-intro" data-reveal><h2 class="editorial-title">{{ui.work_t1}}<span class="title-dot">.</span><br><em>{{ui.work_t2}}</em></h2><p>{{ui.work_intro}}</p></div>
+  <div class="work-filters mono" aria-label="{{ui.filter_label}}">{{filters}}</div>
+
+  <div class="stack" id="workStack">
+{{vitrin}}
+  </div>
+
+  <div class="archive" data-reveal>
+    <div class="sec-head mono"><span>02.1</span>// {{ui.sec_archive}}</div>
+    <div class="archive-grid">
+{{arsiv}}
+    </div>
+    <a class="all-projects mono" href="{{all_projects_href}}">{{ui.all_projects}}</a>
+    <details class="academic">
+      <summary class="mono">{{ui.academic}}</summary>
+      <ul>{{akademik}}</ul>
+    </details>
+  </div>
+</section>
+
+<section class="approach transfer" id="approach" data-scene="3">
+  <div class="sec-head mono" data-reveal><span>03</span>// {{ui.sec_transfer}}</div>
+  <div class="section-intro" data-reveal><h2 class="editorial-title">{{transfer.t1}}<br><em>{{transfer.t2}}</em></h2><p>{{transfer.intro}}</p></div>
+  <ol class="tmap">
+{{transfer.rows}}
+  </ol>
+</section>
+
+<section class="soft" id="calisma" data-scene="3">
+  <div class="sec-head mono" data-reveal><span>03.1</span>// {{ui.sec_soft}}</div>
+  <div class="section-intro" data-reveal><h2 class="editorial-title">{{soft.t1}}<br><em>{{soft.t2}}</em></h2><p>{{soft.intro}}</p></div>
+  <div class="soft-grid">
+{{soft.items}}
+  </div>
+</section>
+
+<section class="stack-sec" id="stack" data-scene="4">
+  <div class="sec-head mono" data-reveal><span>04</span>// {{ui.sec_stack}}</div>
+  <h2 class="sec-title"><span data-split>{{ui.stack_title}}</span></h2>
+  <div class="caps">
+{{skills}}
+  </div>
+  <p class="stack-strip mono" data-reveal>{{keywords}}</p>
+</section>
+
+<section class="xp" id="xp" data-scene="5">
+  <div class="sec-head mono" data-reveal><span>05</span>// {{ui.sec_xp}}</div>
+  <h2 class="sec-title"><span data-split>{{ui.xp_title}}</span></h2>
+  <ul class="xp-list">
+{{experience}}
+  </ul>
+  <div class="edu" data-reveal>
+    <div class="sec-head mono"><span>05.1</span>// {{ui.sec_edu}}</div>
+    <ul class="edu-list">{{education}}</ul>
+    <div class="sec-head mono certs-head"><span>05.2</span>// {{ui.sec_certs}}</div>
+    <ul class="cert-list">{{certificates}}</ul>
+    <p class="edu-extra mono">{{ui.langs_label}}: {{languages}}</p>
+  </div>
+</section>
+
+<section class="contact" id="contact" data-scene="5">
+  <div class="sec-head mono" data-reveal><span>06</span>// {{ui.sec_contact}}</div>
+  <h2 class="contact-title" aria-label="{{ui.contact_full}}">
+    <span class="ct-line"><span data-split>{{ui.contact1}}</span></span>
+    <span class="ct-line"><span data-split class="ht-outline">{{ui.contact2}}</span></span>
+  </h2>
+  <p class="contact-text" data-reveal>{{ui.contact_text}}</p>
+  <div class="contact-actions">
+    <a class="btn-big" href="mailto:{{email}}" data-magnetic data-cursor="{{ui.cursor_mail}}">
+      <span class="btn-big-in">{{email}}</span>
+    </a>
+    <button class="copy-email" type="button" aria-live="polite">{{ui.copy}}</button>
+    <ul class="socials mono">{{socials}}</ul>
+  </div>
+  <footer class="footer mono">
+    <span>© 2026 YAĞMUR KOCA</span>
+    <span id="clock">TR 00:00:00</span>
+    <a href="#top" data-scroll data-magnetic>{{ui.top}}</a>
+  </footer>
+</section>
+
+</main>
+
+<script src="{{root}}vendor/gsap/gsap.min.js"></script>
+<script src="{{root}}vendor/gsap/ScrollTrigger.min.js"></script>
+<script src="{{root}}vendor/lenis/lenis.min.js"></script>
+<script type="module" src="{{root}}js/main.js"></script>
+</body>
+</html>

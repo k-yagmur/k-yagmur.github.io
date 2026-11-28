@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Credit card fraud detection — Yağmur Koca</title>
+<meta name="description" content="An end-to-end ML pipeline on a dataset where fraud is only 0.17% of transactions, built around the cost of a missed fraud.">
+<meta name="theme-color" content="#090b0b">
+<meta property="og:title" content="Credit card fraud detection — Yağmur Koca">
+<meta property="og:description" content="An end-to-end ML pipeline on a dataset where fraud is only 0.17% of transactions, built around the cost of a missed fraud.">
+<meta property="og:type" content="article">
+<link rel="alternate" hreflang="tr" href="../../../projeler/dolandiricilik-tespiti/">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../css/style.css">
+<link rel="stylesheet" href="../../../css/pages.css">
+</head>
+<body class="pp">
+<!-- Bu dosya src/build.py ile data/profile.json + data/details.json'dan üretilir. Doğrudan düzenleme. -->
+<a class="skip-link" href="#icerik">Skip to content</a>
+<header class="pp-nav">
+  <a href="../../../en/" class="pp-logo">YAĞMUR<i>·</i>KOCA</a>
+  <nav class="pp-links mono" aria-label="Main navigation">
+    <a href="../../../en/">HOME</a>
+    <a href="../../../en/projects/">PROJECTS</a>
+    <a href="../../../en/#contact">CONTACT</a>
+    <a href="../../../projeler/dolandiricilik-tespiti/" class="lang-switch" hreflang="tr" lang="tr">TR</a>
+  </nav>
+</header>
+<main id="icerik" class="pp-main">
+<nav class="crumbs mono" aria-label="breadcrumb"><a href="../../../en/">Home</a><span>›</span><a href="../../../en/projects/">Projects</a><span>›</span><span aria-current="page">Credit card fraud detection</span></nav>
+<article>
+<header><h1 class="pp-title">Credit card fraud detection</h1><p class="pp-lead">An end-to-end ML pipeline on a dataset where fraud is only 0.17% of transactions, built around the cost of a missed fraud.</p>
+<ul class="badges mono"><li>OPEN SOURCE</li><li>FEATURED</li></ul>
+<div class="pp-buttons"><a class="pp-btn" href="https://github.com/k-yagmur/Fraud_project" target="_blank" rel="noopener">GITHUB REPOSITORY ↗</a></div>
+<dl class="meta"><div><dt class="mono">TYPE</dt><dd>Imbalanced classification</dd></div><div><dt class="mono">YEAR</dt><dd>2025</dd></div><div><dt class="mono">ROLE</dt><dd>Solo project · Data analysis and modeling</dd></div><div><dt class="mono">DATA</dt><dd>Kaggle · 284,807 transactions, 2 days</dd></div><div><dt class="mono">SOURCE</dt><dd><a href="https://github.com/k-yagmur/Fraud_project" target="_blank" rel="noopener">GitHub ↗</a></dd></div></dl>
+<div class="tech mono"><span>TECH STACK</span><ul class="tech" style="margin:0"><li>PYTHON</li><li>SCIKIT-LEARN</li><li>PANDAS</li><li>STREAMLIT</li><li>POWER BI</li></ul></div>
+<div class="pp-metrics"><div><b>64% → 89%</b><span>recall</span></div><div><b>87 / 98</b><span>frauds caught</span></div><div><b>284,807</b><span>transactions</span></div></div>
+</header>
+<figure class="figure"><img src="../../../assets/projeler/fraud-saatlik-en.png" alt="Fraud rate by hour. At 02:00 the rate reaches 1.7%, about 10× the overall average (0.17%). Chart regenerated from the dataset." loading="lazy"><figcaption>Fraud rate by hour. At 02:00 the rate reaches 1.7%, about 10× the overall average (0.17%). Chart regenerated from the dataset.</figcaption></figure>
+<section class="sec"><span class="sec-no">01</span><div><h2>Overview</h2><p>On a public dataset of two days of European cardholder transactions, I built an end-to-end machine learning pipeline that catches fraudulent transactions. My priority was not high accuracy but not missing fraud.</p></div></section><section class="sec"><span class="sec-no">02</span><div><h2>Problem</h2><p>Only 0.17% of transactions are fraud. A model that calls everything &quot;normal&quot; scores 99.8% accuracy yet catches no fraud at all. And missing a fraud costs far more than calling the customer to verify a suspicious transaction.</p></div></section><section class="sec"><span class="sec-no">03</span><div><h2>Method and data pipeline</h2><ol class="steps"><li>Exploratory analysis: class imbalance, amount and time distributions, high-risk hours</li><li>Split train/test first, then process: to prevent data leakage</li><li>RobustScaler to dampen outliers in amount and time</li><li>Undersampling on the training set only</li><li>Logistic regression (baseline) → Random Forest</li><li>Lowering the decision threshold from 0.50 to 0.10</li><li>Interactive app with Streamlit</li></ol></div></section><section class="sec"><span class="sec-no">04</span><div><h2>Why it matters</h2><p>Banking, insurance and e-commerce share the same problem: finding rare but expensive events among many normal records. This project shows choosing the metric by business cost and setting the threshold as a business decision.</p></div></section><section class="sec"><span class="sec-no">05</span><div><h2>Result</h2><p>87 of 98 frauds in the test set were caught (recall 0.89). 72% of flagged transactions were truly fraud (precision 0.72). Roughly 3 in 10 alerts are false alarms, which is far cheaper than missing a fraud.</p></div></section><section class="sec"><span class="sec-no">06</span><div><h2>Highlights</h2><ul class="ticks"><li>Recall-driven evaluation instead of accuracy</li><li>Processing order that prevents data leakage</li><li>Threshold tuned to business cost</li><li>Model turned into a usable Streamlit app</li></ul></div></section><section class="sec"><span class="sec-no">07</span><div><h2>Technical structure</h2><div class="layers"><div><h3>DATA</h3><ul><li>pandas</li><li>NumPy</li><li>SQL</li></ul></div><div><h3>ANALYSIS</h3><ul><li>EDA</li><li>Matplotlib</li><li>Seaborn</li></ul></div><div><h3>MODEL</h3><ul><li>scikit-learn</li><li>Random Forest</li><li>RobustScaler</li><li>Undersampling</li></ul></div><div><h3>OUTPUT</h3><ul><li>Streamlit</li><li>Power BI</li></ul></div></div></div></section><section class="sec"><span class="sec-no">08</span><div><h2>What I learned</h2><p class="reflection">The right metric starts with defining the business problem correctly. I wrote the code together with an AI assistant; learning that way of working was part of the goal.</p></div></section>
+</article>
+<a class="next" href="../uydudan-kentlesme/"><span>NEXT PROJECT</span><b>Change detection in Adana from 15 years of satellite imagery →</b><p>Measured the conversion of farmland to urban area in Adana between 2005 and 2020 using four Landsat scenes.</p></a>
+</main>
+<footer class="pp-footer mono">
+  <span>© 2026 YAĞMUR KOCA</span>
+  <a href="mailto:koca_yagmur@icloud.com">koca_yagmur@icloud.com</a>
+  <a href="https://github.com/k-yagmur" target="_blank" rel="noopener">GITHUB ↗</a>
+</footer>
+</body>
+</html>

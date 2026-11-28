@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="theme-color" content="#090b0b">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:type" content="article">
+<link rel="alternate" hreflang="{{other_lang}}" href="{{other_lang_href}}">
+<link rel="icon" href="{{root}}assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{{root}}css/style.css">
+<link rel="stylesheet" href="{{root}}css/pages.css">
+</head>
+<body class="pp">
+<!-- Bu dosya src/build.py ile data/profile.json + data/details.json'dan üretilir. Doğrudan düzenleme. -->
+<a class="skip-link" href="#icerik">{{skip}}</a>
+<header class="pp-nav">
+  <a href="{{home}}" class="pp-logo">YAĞMUR<i>·</i>KOCA</a>
+  <nav class="pp-links mono" aria-label="{{navlabel}}">
+    <a href="{{home}}">{{nav_home}}</a>
+    <a href="{{projects_href}}"{{projects_current}}>{{nav_projects}}</a>
+    <a href="{{home}}#contact">{{nav_contact}}</a>
+    <a href="{{other_lang_href}}" class="lang-switch" hreflang="{{other_lang}}" lang="{{other_lang}}">{{other_lang_label}}</a>
+  </nav>
+</header>
+<main id="icerik" class="pp-main">
+{{body}}
+</main>
+<footer class="pp-footer mono">
+  <span>© 2026 YAĞMUR KOCA</span>
+  <a href="mailto:{{email}}">{{email}}</a>
+  <a href="{{github}}" target="_blank" rel="noopener">GITHUB ↗</a>
+</footer>
+</body>
+</html>

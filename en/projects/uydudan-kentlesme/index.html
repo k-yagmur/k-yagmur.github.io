@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Change detection in Adana from 15 years of satellite imagery — Yağmur Koca</title>
+<meta name="description" content="Measured the conversion of farmland to urban area in Adana between 2005 and 2020 using four Landsat scenes.">
+<meta name="theme-color" content="#090b0b">
+<meta property="og:title" content="Change detection in Adana from 15 years of satellite imagery — Yağmur Koca">
+<meta property="og:description" content="Measured the conversion of farmland to urban area in Adana between 2005 and 2020 using four Landsat scenes.">
+<meta property="og:type" content="article">
+<link rel="alternate" hreflang="tr" href="../../../projeler/uydudan-kentlesme/">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../css/style.css">
+<link rel="stylesheet" href="../../../css/pages.css">
+</head>
+<body class="pp">
+<!-- Bu dosya src/build.py ile data/profile.json + data/details.json'dan üretilir. Doğrudan düzenleme. -->
+<a class="skip-link" href="#icerik">Skip to content</a>
+<header class="pp-nav">
+  <a href="../../../en/" class="pp-logo">YAĞMUR<i>·</i>KOCA</a>
+  <nav class="pp-links mono" aria-label="Main navigation">
+    <a href="../../../en/">HOME</a>
+    <a href="../../../en/projects/">PROJECTS</a>
+    <a href="../../../en/#contact">CONTACT</a>
+    <a href="../../../projeler/uydudan-kentlesme/" class="lang-switch" hreflang="tr" lang="tr">TR</a>
+  </nav>
+</header>
+<main id="icerik" class="pp-main">
+<nav class="crumbs mono" aria-label="breadcrumb"><a href="../../../en/">Home</a><span>›</span><a href="../../../en/projects/">Projects</a><span>›</span><span aria-current="page">Change detection in Adana from 15 years of satellite imagery</span></nav>
+<article>
+<header><h1 class="pp-title">Change detection in Adana from 15 years of satellite imagery</h1><p class="pp-lead">Measured the conversion of farmland to urban area in Adana between 2005 and 2020 using four Landsat scenes.</p>
+<ul class="badges mono"><li>FEATURED</li></ul>
+
+<dl class="meta"><div><dt class="mono">TYPE</dt><dd>Remote sensing · Change analysis</dd></div><div><dt class="mono">YEAR</dt><dd>2021</dd></div><div><dt class="mono">ROLE</dt><dd>Individual term project</dd></div><div><dt class="mono">DATA</dt><dd>Landsat 5 and 8 · 4 scenes · 30 m resolution</dd></div><div><dt class="mono">SOURCE</dt><dd>Private repository (thesis in publication)</dd></div></dl>
+<div class="tech mono"><span>TECH STACK</span><ul class="tech" style="margin:0"><li>ARCGIS</li><li>QGIS</li><li>LANDSAT 5/8</li></ul></div>
+<div class="pp-metrics"><div><b>~3,510 ha</b><span>farmland urbanized (2005–2020)</span></div><div><b>4</b><span>time points</span></div></div>
+</header>
+<figure class="figure"><img src="../../../assets/projeler/landsat-once-sonra-en.png" alt="True-colour images of the same study area in 2005 (Landsat 5) and 2020 (Landsat 8). The city can be seen spreading south into farmland." loading="lazy"><figcaption>True-colour images of the same study area in 2005 (Landsat 5) and 2020 (Landsat 8). The city can be seen spreading south into farmland.</figcaption></figure><figure class="figure"><img src="../../../assets/projeler/landsat-degisim.png" alt="2005→2020 change map. Light-green pixels mark farmland converted to urban land: 39,007 pixels × 900 m² ≈ 3,510 ha. Drawn from the project&#x27;s original raster output." loading="lazy"><figcaption>2005→2020 change map. Light-green pixels mark farmland converted to urban land: 39,007 pixels × 900 m² ≈ 3,510 ha. Drawn from the project&#x27;s original raster output.</figcaption></figure><figure class="figure"><img src="../../../assets/projeler/goller-sinirlar-en.png" alt="Related work: boundaries of Lake Seyfe and Akyatan Lagoon that I digitized in Google Earth for different years." loading="lazy"><figcaption>Related work: boundaries of Lake Seyfe and Akyatan Lagoon that I digitized in Google Earth for different years.</figcaption></figure>
+<section class="sec"><span class="sec-no">01</span><div><h2>Overview</h2><p>Using satellite images from four periods, I measured how much farmland the city converted between 2005 and 2020 as it grew from Seyhan toward Çukurova in Adana.</p></div></section><section class="sec"><span class="sec-no">02</span><div><h2>Problem</h2><p>Urban growth quietly consumes farmland, but how much and where is rarely measured. The question: how much farmland turned urban in 15 years, and when did it accelerate?</p></div></section><section class="sec"><span class="sec-no">03</span><div><h2>Method and data pipeline</h2><ol class="steps"><li>Selecting scenes from the same season and similar days (to remove seasonal differences)</li><li>Atmospheric, radiometric and sun-angle corrections</li><li>Clipping to district boundaries and building band composites</li><li>Unsupervised classification to find class count, supervised classification to refine</li><li>Zeroing non-target classes, raster differencing between periods</li><li>Area calculation and period table</li></ol></div></section><section class="sec"><span class="sec-no">04</span><div><h2>Why it matters</h2><p>The same method measures change over time in retail network planning, crop insurance, power-line corridor monitoring and urban planning. A pipeline from image to number to decision.</p></div></section><section class="sec"><span class="sec-no">05</span><div><h2>Result</h2><p>About 3,510 hectares of farmland were found to have urbanized between 2005 and 2020. Clouds in the 2010 scene caused inconsistencies with no cloud-free alternative; I stated this openly in the report.</p><p><b>Related work:</b> Temporal change analysis of lake areas with Google Earth: Lake Seyfe and Akyatan Lagoon, Aerial photo interpretation (Antalya, Aksu), Surface model from LiDAR point cloud</p></div></section><section class="sec"><span class="sec-no">06</span><div><h2>Highlights</h2><ul class="ticks"><li>Multi-temporal (4-period) satellite data</li><li>Unsupervised + supervised classification</li><li>Area figure verifiable by pixel count</li><li>Transparent reporting of a data-quality issue</li></ul></div></section><section class="sec"><span class="sec-no">07</span><div><h2>Technical structure</h2><div class="layers"><div><h3>DATA</h3><ul><li>Landsat 5 TM</li><li>Landsat 8 OLI</li><li>USGS EarthExplorer</li></ul></div><div><h3>PREPROCESSING</h3><ul><li>Atmospheric correction</li><li>Radiometric correction</li></ul></div><div><h3>ANALYSIS</h3><ul><li>Classification</li><li>Raster differencing</li></ul></div><div><h3>TOOLS</h3><ul><li>ArcGIS</li><li>QGIS</li></ul></div></div></div></section><section class="sec"><span class="sec-no">08</span><div><h2>What I learned</h2><p class="reflection">Clouds in the 2010 scene broke the numbers, and no cloud-free alternative existed. Instead of presenting a cleaned-up result, I documented the data-quality issue openly in the report.</p></div></section>
+</article>
+<a class="next" href="../gunes-tayfi-cizgi-teshisi/"><span>NEXT PROJECT</span><b>Automated solar spectral line identification with Python →</b><p>My BSc thesis: I automated the manual identification of lines in the Sun&#x27;s infrared spectrum with a Python algorithm I wrote myself.</p></a>
+</main>
+<footer class="pp-footer mono">
+  <span>© 2026 YAĞMUR KOCA</span>
+  <a href="mailto:koca_yagmur@icloud.com">koca_yagmur@icloud.com</a>
+  <a href="https://github.com/k-yagmur" target="_blank" rel="noopener">GITHUB ↗</a>
+</footer>
+</body>
+</html>

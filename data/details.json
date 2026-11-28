@@ -1,0 +1,789 @@
+{
+  "_readme": "Vitrin projelerinin detay sayfası içeriği. Anahtar = profile.json'daki proje id. build.py bunu profile.json ile birleştirir.",
+  "fraud": {
+    "slug": "dolandiricilik-tespiti",
+    "badges": [
+      {
+        "tr": "Açık kaynak",
+        "en": "Open source"
+      },
+      {
+        "tr": "Öne çıkan",
+        "en": "Featured"
+      }
+    ],
+    "meta": {
+      "type": {
+        "tr": "Dengesiz sınıflandırma",
+        "en": "Imbalanced classification"
+      },
+      "role": {
+        "tr": "Tek kişilik proje · Veri analizi ve modelleme",
+        "en": "Solo project · Data analysis and modeling"
+      },
+      "data": {
+        "tr": "Kaggle · 284.807 işlem, 2 gün",
+        "en": "Kaggle · 284,807 transactions, 2 days"
+      }
+    },
+    "overview": {
+      "tr": "Avrupalı kart sahiplerinin iki günlük işlemlerinden oluşan herkese açık bir veri setinde, dolandırıcılık işlemlerini yakalayan uçtan uca bir makine öğrenmesi hattı kurdum. Önceliğim yüksek doğruluk değil, dolandırıcılığı kaçırmamaktı.",
+      "en": "On a public dataset of two days of European cardholder transactions, I built an end-to-end machine learning pipeline that catches fraudulent transactions. My priority was not high accuracy but not missing fraud."
+    },
+    "problem": {
+      "tr": "İşlemlerin yalnızca %0,17'si dolandırıcılık. Her şeye \"normal\" diyen bir model %99,8 doğruluk alır ama tek bir dolandırıcılığı bile yakalamaz. Üstelik bir dolandırıcılığı kaçırmanın maliyeti, şüpheli bir işlemi müşteriyi arayarak teyit etmekten çok daha yüksek.",
+      "en": "Only 0.17% of transactions are fraud. A model that calls everything \"normal\" scores 99.8% accuracy yet catches no fraud at all. And missing a fraud costs far more than calling the customer to verify a suspicious transaction."
+    },
+    "pipeline": [
+      {
+        "tr": "Keşifsel analiz: sınıf dengesizliği, tutar ve zaman dağılımları, riskli saat aralığı",
+        "en": "Exploratory analysis: class imbalance, amount and time distributions, high-risk hours"
+      },
+      {
+        "tr": "Önce eğitim/test ayrımı, sonra işlem: veri sızıntısını önlemek için",
+        "en": "Split train/test first, then process: to prevent data leakage"
+      },
+      {
+        "tr": "RobustScaler ile tutar ve zamandaki aykırı değerlerin etkisini azaltma",
+        "en": "RobustScaler to dampen outliers in amount and time"
+      },
+      {
+        "tr": "Yalnızca eğitim setinde undersampling",
+        "en": "Undersampling on the training set only"
+      },
+      {
+        "tr": "Lojistik regresyon (temel model) → Random Forest",
+        "en": "Logistic regression (baseline) → Random Forest"
+      },
+      {
+        "tr": "Karar eşiğini 0,50'den 0,10'a çekme",
+        "en": "Lowering the decision threshold from 0.50 to 0.10"
+      },
+      {
+        "tr": "Streamlit ile etkileşimli uygulama",
+        "en": "Interactive app with Streamlit"
+      }
+    ],
+    "why": {
+      "tr": "Bankacılıkta, sigortada ve e-ticarette aynı problem var: nadir ama pahalı olayları, çok sayıda normal kayıt arasında bulmak. Bu projede metriği iş maliyetine göre seçmeyi ve eşik değerini bir iş kararı olarak ayarlamayı gösterdim.",
+      "en": "Banking, insurance and e-commerce share the same problem: finding rare but expensive events among many normal records. This project shows choosing the metric by business cost and setting the threshold as a business decision."
+    },
+    "result": {
+      "tr": "Test setindeki 98 dolandırıcılığın 87'si yakalandı (recall 0,89). Alarm verilen işlemlerin %72'si gerçekten dolandırıcılıktı (precision 0,72). Yani her 10 alarmdan yaklaşık 3'ü yanlış alarm; bu, bir dolandırıcılığı kaçırmaktan çok daha ucuz.",
+      "en": "87 of 98 frauds in the test set were caught (recall 0.89). 72% of flagged transactions were truly fraud (precision 0.72). Roughly 3 in 10 alerts are false alarms, which is far cheaper than missing a fraud."
+    },
+    "highlights": [
+      {
+        "tr": "Doğruluk yerine recall odaklı değerlendirme",
+        "en": "Recall-driven evaluation instead of accuracy"
+      },
+      {
+        "tr": "Veri sızıntısını önleyen işlem sırası",
+        "en": "Processing order that prevents data leakage"
+      },
+      {
+        "tr": "Eşik değerini iş maliyetine göre ayarlama",
+        "en": "Threshold tuned to business cost"
+      },
+      {
+        "tr": "Model, Streamlit ile kullanılabilir bir uygulamaya dönüştürüldü",
+        "en": "Model turned into a usable Streamlit app"
+      }
+    ],
+    "stack": [
+      {
+        "layer": {
+          "tr": "Veri",
+          "en": "Data"
+        },
+        "items": [
+          "pandas",
+          "NumPy",
+          "SQL"
+        ]
+      },
+      {
+        "layer": {
+          "tr": "Analiz",
+          "en": "Analysis"
+        },
+        "items": [
+          "EDA",
+          "Matplotlib",
+          "Seaborn"
+        ]
+      },
+      {
+        "layer": {
+          "tr": "Model",
+          "en": "Model"
+        },
+        "items": [
+          "scikit-learn",
+          "Random Forest",
+          "RobustScaler",
+          "Undersampling"
+        ]
+      },
+      {
+        "layer": {
+          "tr": "Çıktı",
+          "en": "Output"
+        },
+        "items": [
+          "Streamlit",
+          "Power BI"
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": {
+          "tr": "assets/projeler/fraud-saatlik-tr.png",
+          "en": "assets/projeler/fraud-saatlik-en.png"
+        },
+        "caption": {
+          "tr": "Saate göre dolandırıcılık oranı. 02:00'de oran %1,7'ye çıkıyor; bu, genel ortalamanın (%0,17) yaklaşık 10 katı. Grafik veri setinden yeniden üretildi.",
+          "en": "Fraud rate by hour. At 02:00 the rate reaches 1.7%, about 10× the overall average (0.17%). Chart regenerated from the dataset."
+        }
+      }
+    ]
+  },
+  "landsat": {
+    "slug": "uydudan-kentlesme",
+    "badges": [
+      {
+        "tr": "Öne çıkan",
+        "en": "Featured"
+      }
+    ],
+    "meta": {
+      "type": {
+        "tr": "Uzaktan algılama · Değişim analizi",
+        "en": "Remote sensing · Change analysis"
+      },
+      "role": {
+        "tr": "Bireysel dönem projesi",
+        "en": "Individual term project"
+      },
+      "data": {
+        "tr": "Landsat 5 ve 8 · 4 sahne · 30 m çözünürlük",
+        "en": "Landsat 5 and 8 · 4 scenes · 30 m resolution"
+      }
+    },
+    "overview": {
+      "tr": "Adana'da Seyhan'dan Çukurova'ya doğru büyüyen kentin 2005–2020 arasında ne kadar tarım alanını dönüştürdüğünü, dört dönemlik uydu görüntüleriyle ölçtüm.",
+      "en": "Using satellite images from four periods, I measured how much farmland the city converted between 2005 and 2020 as it grew from Seyhan toward Çukurova in Adana."
+    },
+    "problem": {
+      "tr": "Kent büyümesi tarım alanlarını sessizce tüketiyor, ama bunun ne kadar ve nerede olduğu çoğu zaman ölçülmüyor. Soru şuydu: 15 yılda ne kadar tarım alanı kente dönüştü ve dönüşüm hangi dönemde hızlandı?",
+      "en": "Urban growth quietly consumes farmland, but how much and where is rarely measured. The question: how much farmland turned urban in 15 years, and when did it accelerate?"
+    },
+    "pipeline": [
+      {
+        "tr": "Aynı mevsim ve benzer günlerden sahne seçimi (mevsimsel farkı ortadan kaldırmak için)",
+        "en": "Selecting scenes from the same season and similar days (to remove seasonal differences)"
+      },
+      {
+        "tr": "Atmosferik, radyometrik ve güneş açısı düzeltmeleri",
+        "en": "Atmospheric, radiometric and sun-angle corrections"
+      },
+      {
+        "tr": "İlçe sınırıyla kesme ve kompozit bant oluşturma",
+        "en": "Clipping to district boundaries and building band composites"
+      },
+      {
+        "tr": "Kontrolsüz sınıflandırma ile sınıf sayısını bulma, kontrollü sınıflandırma ile netleştirme",
+        "en": "Unsupervised classification to find class count, supervised classification to refine"
+      },
+      {
+        "tr": "Tarım ve kent dışındaki sınıfları sıfırlama, dönemler arası raster farkı",
+        "en": "Zeroing non-target classes, raster differencing between periods"
+      },
+      {
+        "tr": "Alan hesabı ve dönemlere göre tablo",
+        "en": "Area calculation and period table"
+      }
+    ],
+    "why": {
+      "tr": "Aynı yöntem; perakende ağı planlamasında, tarım sigortasında, enerji hattı güzergâhı izlemede ya da şehir planlamada zaman içindeki değişimi ölçmek için kullanılıyor. Görüntüden sayıya, sayıdan karara giden bir hat.",
+      "en": "The same method measures change over time in retail network planning, crop insurance, power-line corridor monitoring and urban planning. A pipeline from image to number to decision."
+    },
+    "result": {
+      "tr": "2005–2020 arasında yaklaşık 3.510 hektar tarım alanının kentleştiği hesaplandı. 2010 sahnesindeki bulutlar hesaplarda tutarsızlık yarattı ve bulutsuz alternatif yoktu; bunu raporda açıkça belirttim.",
+      "en": "About 3,510 hectares of farmland were found to have urbanized between 2005 and 2020. Clouds in the 2010 scene caused inconsistencies with no cloud-free alternative; I stated this openly in the report."
+    },
+    "highlights": [
+      {
+        "tr": "Çok zamanlı (4 dönem) uydu verisi",
+        "en": "Multi-temporal (4-period) satellite data"
+      },
+      {
+        "tr": "Kontrolsüz + kontrollü sınıflandırma",
+        "en": "Unsupervised + supervised classification"
+      },
+      {
+        "tr": "Piksel sayımıyla doğrulanabilen alan hesabı",
+        "en": "Area figure verifiable by pixel count"
+      },
+      {
+        "tr": "Veri kalitesi sorununun şeffaf raporlanması",
+        "en": "Transparent reporting of a data-quality issue"
+      }
+    ],
+    "stack": [
+      {
+        "layer": {
+          "tr": "Veri",
+          "en": "Data"
+        },
+        "items": [
+          "Landsat 5 TM",
+          "Landsat 8 OLI",
+          "USGS EarthExplorer"
+        ]
+      },
+      {
+        "layer": {
+          "tr": "Ön işleme",
+          "en": "Preprocessing"
+        },
+        "items": [
+          {
+            "tr": "Atmosferik düzeltme",
+            "en": "Atmospheric correction"
+          },
+          {
+            "tr": "Radyometrik düzeltme",
+            "en": "Radiometric correction"
+          }
+        ]
+      },
+      {
+        "layer": {
+          "tr": "Analiz",
+          "en": "Analysis"
+        },
+        "items": [
+          {
+            "tr": "Sınıflandırma",
+            "en": "Classification"
+          },
+          {
+            "tr": "Raster farkı",
+            "en": "Raster differencing"
+          }
+        ]
+      },
+      {
+        "layer": {
+          "tr": "Araçlar",
+          "en": "Tools"
+        },
+        "items": [
+          "ArcGIS",
+          "QGIS"
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": {
+          "tr": "assets/projeler/landsat-once-sonra-tr.png",
+          "en": "assets/projeler/landsat-once-sonra-en.png"
+        },
+        "caption": {
+          "tr": "Aynı çalışma alanının 2005 (Landsat 5) ve 2020 (Landsat 8) gerçek renkli görüntüleri. Kentin güneye doğru tarım alanlarına yayıldığı görülüyor.",
+          "en": "True-colour images of the same study area in 2005 (Landsat 5) and 2020 (Landsat 8). The city can be seen spreading south into farmland."
+        }
+      },
+      {
+        "src": "assets/projeler/landsat-degisim.png",
+        "caption": {
+          "tr": "2005→2020 değişim haritası. Açık yeşil pikseller tarımdan kente dönüşen alanları gösteriyor: 39.007 piksel × 900 m² ≈ 3.510 ha. Harita, projenin orijinal raster çıktısından çizildi.",
+          "en": "2005→2020 change map. Light-green pixels mark farmland converted to urban land: 39,007 pixels × 900 m² ≈ 3,510 ha. Drawn from the project's original raster output."
+        }
+      },
+      {
+        "src": {
+          "tr": "assets/projeler/goller-sinirlar-tr.png",
+          "en": "assets/projeler/goller-sinirlar-en.png"
+        },
+        "caption": {
+          "tr": "İlgili çalışma: Seyfe Gölü ve Akyatan Lagünü'nün Google Earth'te farklı yıllar için sayısallaştırdığım sınırları.",
+          "en": "Related work: boundaries of Lake Seyfe and Akyatan Lagoon that I digitized in Google Earth for different years."
+        }
+      }
+    ]
+  },
+  "tez-ml": {
+    "slug": "nadir-olay-tespiti",
+    "badges": [
+      {
+        "tr": "Yüksek lisans tezi",
+        "en": "MSc thesis"
+      },
+      {
+        "tr": "Öne çıkan",
+        "en": "Featured"
+      }
+    ],
+    "meta": {
+      "type": {
+        "tr": "Nadir olay tespiti · Dengesiz sınıflandırma",
+        "en": "Rare-event detection · Imbalanced classification"
+      },
+      "role": {
+        "tr": "Lisansüstü araştırmacı · Çukurova Üniversitesi",
+        "en": "Graduate researcher · Çukurova University"
+      },
+      "data": {
+        "tr": "HST PHATTER · ~22 milyon kaynaklık katalog, 6 filtre",
+        "en": "HST PHATTER · ~22-million-source catalog, 6 filters"
+      }
+    },
+    "overview": {
+      "tr": "Yüksek lisans tezimin makine öğrenmesi ayağında, Hubble Uzay Teleskobu'nun M33 gökadası kataloğunda bilinen gezegenimsi bulutsuları yıldız kalabalığı içinden ayırt edebilecek bir sınıflandırma düzeni kurdum.",
+      "en": "In the machine-learning part of my MSc thesis, I built a classification setup to distinguish known planetary nebulae from the crowd of stars in the Hubble Space Telescope's M33 galaxy catalog."
+    },
+    "figure_note": {
+      "tr": "Tezin grafik ve diyagramları yayın sürecinden sonra eklenecek.",
+      "en": "Thesis charts and diagrams will be added after publication."
+    },
+    "problem": {
+      "tr": "Kalite filtresinden geçen 285 bin kaynak arasında yalnızca birkaç düzine bilinen gezegenimsi bulutsu var. Bu kadar dengesiz bir veride hem doğru etiket kurmak hem de modeli dürüstçe değerlendirmek zor.",
+      "en": "Among 285,000 sources that pass quality cuts there are only a few dozen known planetary nebulae. With data this imbalanced, both building reliable labels and evaluating the model honestly are hard."
+    },
+    "pipeline": [
+      {
+        "tr": "SQL (ADQL) ile kalite kriterleri ve temiz aday havuzu",
+        "en": "Quality cuts and a clean candidate pool with SQL (ADQL)"
+      },
+      {
+        "tr": "SIMBAD ile çapraz eşleştirme ve A–D güven sınıflaması",
+        "en": "Cross-matching with SIMBAD and an A–D confidence grade"
+      },
+      {
+        "tr": "43 pozitif ve 5.407 temiz negatif etiket seti",
+        "en": "43 positive and 5,407 clean negative labels"
+      },
+      {
+        "tr": "Renk öznitelikleri (filtre farkları)",
+        "en": "Color features (filter differences)"
+      },
+      {
+        "tr": "5 algoritma: Random Forest, XGBoost, k-NN, Lojistik Regresyon, Naive Bayes",
+        "en": "5 algorithms: Random Forest, XGBoost, k-NN, Logistic Regression, Naive Bayes"
+      },
+      {
+        "tr": "5 doğrulama şeması: katmanlı, tekrarlı ve gökyüzü bölgesine göre gruplanmış CV dahil",
+        "en": "5 validation schemes, including stratified, repeated and sky-region group CV"
+      }
+    ],
+    "why": {
+      "tr": "Dolandırıcılık, arıza, hastalık ya da müşteri kaybı tespitinde de aynı yapı var: çok az pozitif, çok fazla negatif ve yanıltıcı metrikler. Bu çalışma; etiket kalitesine, doğru doğrulama düzenine ve metrik seçimine nasıl yaklaştığımı gösteriyor.",
+      "en": "Fraud, fault, disease or churn detection share the same structure: very few positives, very many negatives and misleading metrics. This work shows how I approach label quality, validation design and metric choice."
+    },
+    "result": {
+      "tr": "Random Forest 0,96 kesinliğe ulaştı; model temkinli ama güvenilir. Lojistik regresyon dengeli testte yüksek skor aldı, ama gerçek dağılımda 1.490 yanlış alarm ürettiği için elendi. XGBoost, görmediği gökyüzü bölgesinde en iyi genellemeyi gösterdi.",
+      "en": "Random Forest reached 0.96 precision: cautious but reliable. Logistic regression scored well on a balanced test but was rejected after producing 1,490 false alarms on the real distribution. XGBoost generalized best to unseen sky regions."
+    },
+    "highlights": [
+      {
+        "tr": "Yanıltıcı metriği yakalayan değerlendirme",
+        "en": "Evaluation that caught a misleading metric"
+      },
+      {
+        "tr": "Mekânsal sızıntıyı önleyen grup çapraz doğrulama",
+        "en": "Group cross-validation preventing spatial leakage"
+      },
+      {
+        "tr": "Güven dereceli etiketleme",
+        "en": "Confidence-graded labeling"
+      },
+      {
+        "tr": "SHA-256 parmak izleri ve adım defteriyle tekrarlanabilirlik",
+        "en": "Reproducibility via SHA-256 fingerprints and a step log"
+      }
+    ],
+    "stack": [
+      {
+        "layer": {
+          "tr": "Veri",
+          "en": "Data"
+        },
+        "items": [
+          "SQL (ADQL/TAP)",
+          "NOIRLab Data Lab",
+          "SIMBAD"
+        ]
+      },
+      {
+        "layer": {
+          "tr": "İşleme",
+          "en": "Processing"
+        },
+        "items": [
+          "pandas",
+          "NumPy",
+          "Astropy"
+        ]
+      },
+      {
+        "layer": {
+          "tr": "Model",
+          "en": "Model"
+        },
+        "items": [
+          "scikit-learn",
+          "XGBoost",
+          "Stratified / Group K-Fold"
+        ]
+      },
+      {
+        "layer": {
+          "tr": "Kayıt",
+          "en": "Tracking"
+        },
+        "items": [
+          "Git",
+          {
+            "tr": "Adım defteri",
+            "en": "Step log"
+          },
+          "SHA-256"
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": {
+          "tr": "assets/projeler/tez-ml-hat-tr.png",
+          "en": "assets/projeler/tez-ml-hat-en.png"
+        },
+        "caption": {
+          "tr": "Makine öğrenmesi veri hattı: SQL ile temiz havuz, SIMBAD ile etiketleme, 5 algoritma × 5 doğrulama şeması.",
+          "en": "Machine learning pipeline: a clean pool via SQL, labeling via SIMBAD, 5 algorithms × 5 validation schemes."
+        }
+      }
+    ]
+  },
+  "tez-veri": {
+    "slug": "buyuk-katalog-analizi",
+    "badges": [
+      {
+        "tr": "Yüksek lisans tezi",
+        "en": "MSc thesis"
+      },
+      {
+        "tr": "Öne çıkan",
+        "en": "Featured"
+      }
+    ],
+    "meta": {
+      "type": {
+        "tr": "Büyük veri analizi · Veri kalitesi",
+        "en": "Large-scale data analysis · Data quality"
+      },
+      "role": {
+        "tr": "Lisansüstü araştırmacı · Çukurova Üniversitesi",
+        "en": "Graduate researcher · Çukurova University"
+      },
+      "data": {
+        "tr": "HST PHATTER · ~22 milyon kaynaklık katalog, 6 filtre",
+        "en": "HST PHATTER · ~22-million-source catalog, 6 filters"
+      }
+    },
+    "overview": {
+      "tr": "Tezimin veri analizi ayağında, yaklaşık 22 milyon kaynak içeren bir Hubble kataloğunu güvenilir bir örnekleme indirdim ve bilinen gezegenimsi bulutsuların özelliklerinden yola çıkarak yeni adaylar seçtim.",
+      "en": "In the data-analysis part of my thesis, I reduced a Hubble catalog of about 22 million sources to a trustworthy sample and selected new candidates based on the properties of known planetary nebulae."
+    },
+    "figure_note": {
+      "tr": "Tezin grafik ve diyagramları yayın sürecinden sonra eklenecek.",
+      "en": "Thesis charts and diagrams will be added after publication."
+    },
+    "problem": {
+      "tr": "Ham katalogdaki ölçümlerin hepsi güvenilir değil: kalabalık bölgelerde karışan kaynaklar, düşük sinyal ve bozuk ölçümler var. Önce hangi kayıtlara güvenebileceğimi, sonra bilinen nesnelerin bu verinin neresinde durduğunu bulmam gerekiyordu.",
+      "en": "Not every measurement in the raw catalog is reliable: blended sources in crowded fields, low signal and bad measurements. First I had to decide which records to trust, then where known objects sit in that data."
+    },
+    "pipeline": [
+      {
+        "tr": "Kameraya özel kalite kriterleri (S/N, keskinlik, kalabalık) SQL ile",
+        "en": "Camera-specific quality cuts (S/N, sharpness, crowding) in SQL"
+      },
+      {
+        "tr": "Sonucun yayımlanmış referans kümeyle birebir doğrulanması",
+        "en": "One-to-one validation against the published reference set"
+      },
+      {
+        "tr": "Literatürden 56 bilinen bulutsu kataloğu ve koordinat doğrulaması",
+        "en": "Catalog of 56 known nebulae from the literature with coordinate checks"
+      },
+      {
+        "tr": "Renk-kadir ve renk-renk diyagramları, histogramlar",
+        "en": "Color-magnitude and color-color diagrams, histograms"
+      },
+      {
+        "tr": "Seçim bölgesi ve evrim izine göre en mavi 100 adayın seçimi",
+        "en": "Selecting the 100 bluest candidates by selection region and evolutionary track"
+      },
+      {
+        "tr": "Adayların görüntü kesitleri, SIMBAD taraması ve SED ile incelenmesi",
+        "en": "Reviewing candidates with image cutouts, SIMBAD search and SEDs"
+      }
+    ],
+    "why": {
+      "tr": "İş verisinde de ilk adım aynı: hangi kayıtların güvenilir olduğuna karar vermek, kuralları belgelemek ve sonucu bağımsız bir kaynakla doğrulamak. Bu çalışma; büyük veriyi SQL ile filtrelemeyi, dağılımları görselleştirmeyi ve bulguyu kanıtla savunmayı gösteriyor.",
+      "en": "Business data starts the same way: deciding which records to trust, documenting the rules and validating against an independent source. This work shows filtering large data with SQL, visualizing distributions and defending a finding with evidence."
+    },
+    "result": {
+      "tr": "Kalite kriterleri yaklaşık 22 milyon kaynağı 285.106 kaynağa indirdi. Bilinen 56 bulutsunun %89,3'ü seçim bölgesinin içinde kaldı. Seçilen 100 adayın 74'ünün literatürde karşılığı yok; böylece M33 için HST tabanlı ilk gezegenimsi bulutsu aday listesi oluşturuldu. Tez savunuldu.",
+      "en": "Quality cuts reduced about 22 million sources to 285,106. 89.3% of the 56 known nebulae fell inside the selection region. 74 of the 100 selected candidates have no prior catalog match, forming the first HST-based planetary nebula candidate list for M33. The thesis has been defended."
+    },
+    "highlights": [
+      {
+        "tr": "Yayımlanmış referansla birebir doğrulanmış veri temizliği",
+        "en": "Data cleaning validated one-to-one against a published reference"
+      },
+      {
+        "tr": "Bilinen örneklerle ölçülmüş seçim yöntemi (%89,3 kapsama)",
+        "en": "Selection method measured on known examples (89.3% coverage)"
+      },
+      {
+        "tr": "Çok kaynaklı doğrulama: görüntü, katalog ve SED",
+        "en": "Multi-source verification: images, catalogs and SEDs"
+      },
+      {
+        "tr": "Yöntemi önce bilinen örneklerle sınayıp sonra yeni aday seçmek",
+        "en": "Testing the method on known examples before selecting new candidates"
+      }
+    ],
+    "stack": [
+      {
+        "layer": {
+          "tr": "Veri",
+          "en": "Data"
+        },
+        "items": [
+          "SQL (ADQL/TAP)",
+          "MAST",
+          "SIMBAD",
+          "VizieR"
+        ]
+      },
+      {
+        "layer": {
+          "tr": "Analiz",
+          "en": "Analysis"
+        },
+        "items": [
+          "pandas",
+          "NumPy",
+          {
+            "tr": "İstatistik",
+            "en": "Statistics"
+          }
+        ]
+      },
+      {
+        "layer": {
+          "tr": "Görselleştirme",
+          "en": "Visualization"
+        },
+        "items": [
+          "Matplotlib",
+          {
+            "tr": "Renk-kadir diyagramı",
+            "en": "Color-magnitude diagram"
+          },
+          "SED"
+        ]
+      },
+      {
+        "layer": {
+          "tr": "Alan araçları",
+          "en": "Domain tools"
+        },
+        "items": [
+          "Astropy",
+          "DOLPHOT",
+          "FITS",
+          "DS9"
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": {
+          "tr": "assets/projeler/tez-huni-tr.png",
+          "en": "assets/projeler/tez-huni-en.png"
+        },
+        "caption": {
+          "tr": "Veri hunisi: ~22 milyon kaynaktan 74 yeni gezegenimsi bulutsu adayına. Rakamlar tezin özetinden alındı.",
+          "en": "Data funnel: from ~22 million sources to 74 new planetary nebula candidates. Figures taken from the thesis abstract."
+        }
+      }
+    ]
+  },
+  "tayf": {
+    "slug": "gunes-tayfi-cizgi-teshisi",
+    "badges": [
+      {
+        "tr": "Lisans bitirme tezi",
+        "en": "BSc thesis"
+      },
+      {
+        "tr": "Öne çıkan",
+        "en": "Featured"
+      }
+    ],
+    "meta": {
+      "type": {
+        "tr": "Otomasyon · Sinyal işleme",
+        "en": "Automation · Signal processing"
+      },
+      "role": {
+        "tr": "Bireysel proje · Danışman: Prof. Dr. Timur Şahin",
+        "en": "Individual project · Advisor: Prof. Dr. Timur Şahin"
+      },
+      "data": {
+        "tr": "ESO Güneş tayfı · 1,5–1,7 µm (H-bandı) · 80.000 nokta",
+        "en": "ESO solar spectrum · 1.5–1.7 µm (H band) · 80,000 points"
+      }
+    },
+    "overview": {
+      "tr": "Güneş'in yakın kırmızıöte tayfındaki demir çizgilerini otomatik olarak bulan ve teorik katalogla eşleştiren bir Python aracı geliştirdim. Çalışma, ulusal bir tayf kütüphanesi projesinin alt iş paketi olarak tasarlandı ve danışmanımla bir makale taslağına dönüştü.",
+      "en": "I built a Python tool that automatically finds iron lines in the Sun's near-infrared spectrum and matches them to a theoretical catalog. The work was designed as a sub-package of a national spectral library project and became a draft paper with my advisor."
+    },
+    "figures": [
+      {
+        "src": {
+          "tr": "assets/projeler/tayf-cizgiler-tr.png",
+          "en": "assets/projeler/tayf-cizgiler-en.png"
+        },
+        "caption": {
+          "tr": "Güneş tayfının 25 Å'lük bir bölümü ve algoritmanın bulup VALD Fe kataloğuyla eşleştirdiği çizgiler. Grafik, projenin orijinal girdi ve çıktı dosyalarından çizildi.",
+          "en": "A 25 Å slice of the solar spectrum and the lines the algorithm found and matched to the VALD Fe catalog. Drawn from the project's original input and output files."
+        }
+      }
+    ],
+    "problem": {
+      "tr": "Tayftaki her soğurma çizgisinin merkez dalga boyunu elle bulmak ve hangi elemente ait olduğunu katalogdan aramak, binlerce çizgi için haftalar süren, hataya açık bir iş.",
+      "en": "Finding each absorption line's centre by hand and looking up its element in a catalog is a weeks-long, error-prone job when there are thousands of lines."
+    },
+    "pipeline": [
+      {
+        "tr": "Tellürik etkilerden arındırılmış ESO Güneş tayfını okuma",
+        "en": "Reading the telluric-corrected ESO solar spectrum"
+      },
+      {
+        "tr": "Şiddetin azaldığı ve arttığı bölgeleri listeleyip merkez dalga boyunu bulma",
+        "en": "Listing falling and rising intensity regions to find line centres"
+      },
+      {
+        "tr": "Her çizgiyi izole, blend veya \"sürekliliği kontrol et\" olarak sınıflandırma",
+        "en": "Classifying each line as isolated, blended or \"check continuum\""
+      },
+      {
+        "tr": "Yatay filtreyle gürültüyü eleme",
+        "en": "Filtering noise with a horizontal filter"
+      },
+      {
+        "tr": "VALD veritabanındaki teorik Fe çizgileriyle eşleştirme",
+        "en": "Matching to theoretical Fe lines from the VALD database"
+      },
+      {
+        "tr": "BASS2000 referans tayfıyla karşılaştırma ve haftalık test raporları",
+        "en": "Comparison with the BASS2000 reference spectrum and weekly test reports"
+      }
+    ],
+    "why": {
+      "tr": "Elle yapılan, tekrarlı ve hataya açık bir analiz sürecini kodla otomatikleştirmek; iş dünyasında rapor üretimi, veri temizleme ya da kalite kontrol adımlarında da birebir aynı ihtiyaç.",
+      "en": "Automating a manual, repetitive and error-prone analysis with code is exactly the same need found in report generation, data cleaning and quality-control steps in business."
+    },
+    "result": {
+      "tr": "Algoritma 1.951 merkez dalga boyu buldu: 702 izole, 812 blend ve 437 \"sürekliliği kontrol et\". Bunların 921'i VALD Fe kataloğuyla eşleşti; ortalama fark 0,019 Å. Çalışma, danışmanım Prof. Dr. Timur Şahin ile TJAA için hazırlanan bir makale taslağına dönüştü.",
+      "en": "The algorithm found 1,951 line centres: 702 isolated, 812 blended and 437 \"check continuum\". 921 of them matched the VALD Fe catalog with a mean offset of 0.019 Å. The work became a draft paper for TJAA with my advisor, Prof. Dr. Timur Şahin."
+    },
+    "highlights": [
+      {
+        "tr": "Elle yapılan teşhisin yerini alan, sıfırdan yazılmış algoritma",
+        "en": "A from-scratch algorithm replacing manual identification"
+      },
+      {
+        "tr": "Üç sınıflı otomatik karar kuralı (izole / blend / kontrol)",
+        "en": "A three-class automatic decision rule (isolated / blended / check)"
+      },
+      {
+        "tr": "Teorik katalogla doğrulama",
+        "en": "Validation against a theoretical catalog"
+      },
+      {
+        "tr": "Haftalık ilerleme ve test raporlarıyla belgelenmiş geliştirme",
+        "en": "Development documented through weekly progress and test reports"
+      }
+    ],
+    "stack": [
+      {
+        "layer": {
+          "tr": "Veri",
+          "en": "Data"
+        },
+        "items": [
+          "ESO",
+          "BASS2000",
+          "VALD",
+          "HITRAN"
+        ]
+      },
+      {
+        "layer": {
+          "tr": "Kod",
+          "en": "Code"
+        },
+        "items": [
+          "Python",
+          "pandas",
+          "NumPy"
+        ]
+      },
+      {
+        "layer": {
+          "tr": "Analiz",
+          "en": "Analysis"
+        },
+        "items": [
+          {
+            "tr": "Merkez dalga boyu",
+            "en": "Line centre"
+          },
+          {
+            "tr": "Sınıflandırma",
+            "en": "Classification"
+          },
+          {
+            "tr": "Katalog eşleştirme",
+            "en": "Catalog matching"
+          }
+        ]
+      },
+      {
+        "layer": {
+          "tr": "Çıktı",
+          "en": "Output"
+        },
+        "items": [
+          "CSV",
+          {
+            "tr": "Test raporları",
+            "en": "Test reports"
+          },
+          {
+            "tr": "Makale taslağı",
+            "en": "Draft paper"
+          }
+        ]
+      }
+    ]
+  }
+}

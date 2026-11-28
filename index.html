@@ -3,12 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>YAĞMUR KOCA — Yapay Zekâ / ML Mühendisi</title>
-<meta name="description" content="Yağmur Koca'nın portfolyosu — gören, okuyan ve akıl yürüten sinirsel sistemler kuran yapay zekâ / ML mühendisi. Araştırma makalesinden üretim ölçeğine.">
+<title>Yağmur Koca — Junior Veri Analisti · Data Scientist · Araştırmacı</title>
+<meta name="description" content="Yağmur Koca: astrofizikten veri bilimine. SQL, Python ve makine öğrenmesiyle 22 milyon kayıttan nadir olay tespitine kadar projeler.">
 <meta name="theme-color" content="#07070a">
-<meta property="og:title" content="YAĞMUR KOCA — Yapay Zekâ / ML Mühendisi">
-<meta property="og:description" content="Gören, okuyan ve akıl yürüten sinirsel sistemler — araştırmadan üretim ölçeğine.">
+<meta property="og:title" content="Yağmur Koca — Junior Veri Analisti · Data Scientist · Araştırmacı">
+<meta property="og:description" content="Yağmur Koca: astrofizikten veri bilimine. SQL, Python ve makine öğrenmesiyle 22 milyon kayıttan nadir olay tespitine kadar projeler.">
 <meta property="og:type" content="website">
+<link rel="alternate" hreflang="tr" href="./">
+<link rel="alternate" hreflang="en" href="./en/">
 <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./css/style.css">
 <script type="importmap">
@@ -18,23 +20,23 @@
 } }
 </script>
 </head>
-<body data-loading>
+<body data-loading data-lang="tr" data-ui='{&quot;menu&quot;: &quot;MENÜ +&quot;, &quot;menu_close&quot;: &quot;KAPAT −&quot;, &quot;copy&quot;: &quot;E-POSTAYI KOPYALA&quot;, &quot;copied&quot;: &quot;E-POSTA KOPYALANDI&quot;}'>
 <a class="skip-link" href="#about">İçeriğe geç</a>
 
-<!-- ======================= PRELOADER ======================= -->
+<!-- Bu dosya src/build.py ile data/profile.json'dan üretilir. Doğrudan düzenleme; profile.json'u değiştirip build.py'yi çalıştır. -->
+
 <div id="preloader" aria-hidden="true">
   <div class="pre-center">
     <div class="pre-log mono" id="preLog"></div>
     <div class="pre-brand">
       <span class="pre-name">YAĞMUR<i>·</i>KOCA</span>
-      <span class="pre-tag mono">NÖRAL PORTFOLYO — v3.0</span>
+      <span class="pre-tag mono">VERİ PORTFOLYOSU — 2026</span>
     </div>
   </div>
   <div class="pre-count" id="preCount">000</div>
   <div class="pre-bar"><i id="preBar"></i></div>
 </div>
 
-<!-- ======================= CHROME ======================= -->
 <div class="cursor" id="cursor" aria-hidden="true">
   <div class="cursor-dot" id="cursorDot"></div>
   <div class="cursor-ring" id="cursorRing"><span class="cursor-label mono" id="cursorLabel"></span></div>
@@ -42,7 +44,7 @@
 <div class="grain" aria-hidden="true"></div>
 <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
 <div class="feed mono" id="feed" aria-hidden="true">
-  <span class="feed-dot"></span><span id="feedText">SİMÜLASYON · EPOCH 0000 · LOSS 0.0000 · ACC 00.0%</span>
+  <span class="feed-dot"></span><span id="feedText">22.000.000 KAYIT · 285.106 TEMİZ · 74 YENİ ADAY</span>
 </div>
 
 <canvas id="gl" aria-hidden="true"></canvas>
@@ -52,222 +54,364 @@
   <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">MENÜ +</button>
   <nav class="nav-links mono" id="navigation" aria-label="Ana gezinme">
     <a href="#about"    data-scroll data-scramble>HAKKIMDA</a>
-    <a href="#work"     data-scroll data-scramble>İŞLER</a>
-    <a href="#approach" data-scroll data-scramble>YAKLAŞIM</a>
+    <a href="#work"     data-scroll data-scramble>PROJELER</a>
+    <a href="#approach" data-scroll data-scramble>BECERİ ÇEVİRİSİ</a>
+    <a href="#calisma"  data-scroll data-scramble>ÇALIŞMA BİÇİMİ</a>
     <a href="#stack"    data-scroll data-scramble>ARAÇLAR</a>
     <a href="#contact"  data-scroll data-scramble>İLETİŞİM</a>
+    <a href="./en/" class="lang-switch" hreflang="en" lang="en">EN</a>
   </nav>
   <a href="#contact" class="nav-status mono" data-scroll data-magnetic><i></i>İŞ&nbsp;TEKLİFLERİNE&nbsp;AÇIK</a>
 </header>
 
 <main>
 
-<!-- ======================= HERO ======================= -->
 <section class="hero" id="top" data-scene="0">
   <div class="hero-grid" aria-hidden="true"></div>
   <div class="hero-inner">
-    <p class="hero-eyebrow mono" data-intro>BAĞIMSIZ ZİHİN. AKILLI SİSTEMLER.</p>
-    <h1 class="hero-title" aria-label="Mühendislik zekâsı">
-      <span class="ht-line"><span class="ht-word" data-split>Mühendislik</span></span>
-      <span class="ht-line"><span class="ht-word hero-serif" data-split>zekâsı.</span></span>
+    <p class="hero-eyebrow mono" data-intro>VERİ ANALİZİ · VERİ BİLİMİ · ARAŞTIRMA</p>
+    <h1 class="hero-title" aria-label="Yağmur Koca">
+      <span class="ht-line"><span class="ht-word" data-split>Yağmur</span></span>
+      <span class="ht-line"><span class="ht-word hero-serif" data-split>Koca</span></span>
     </h1>
     <div class="hero-sub">
-      <p class="hero-role mono" data-intro>YAĞMUR KOCA / YAPAY ZEKÂ &amp; ML MÜHENDİSİ</p>
-      <p class="hero-desc" data-intro>Makine öğrenmesinin karmaşasını, neredeyse<br>insani hissettiren şeylere dönüştürüyorum.</p>
-      <div class="hero-actions" data-intro><a href="#work" class="primary-link mono" data-scroll>İŞLERİ KEŞFET <span>↗</span></a><a href="#about" class="text-link mono" data-scroll>BİRAZ BENİ TANI <span>↗</span></a></div>
+      <ul class="hero-titles mono" data-intro><li>Junior Veri Analisti</li><li>Junior Data Scientist</li><li>Junior Araştırmacı</li></ul>
+      <ul class="hero-edu" data-intro><li>Yüksek Lisans · Astronomi ve Astrofizik · Çukurova Üniversitesi</li><li>Lisans · Uzay Bilimleri ve Teknolojileri · Akdeniz Üniversitesi</li></ul>
+      <p class="hero-desc" data-intro>Uzay Bilimleri ve Teknolojileri mezunuyum ve Astronomi ve Astrofizik alanında yüksek lisans mezunuyum. Farklı disiplinlerden gelen verileri analiz etmeye, karmaşık problemleri veri odaklı yaklaşımlarla ele almaya ilgi duyuyorum. Bilimsel araştırma geçmişimi Python, veri analizi ve makine öğrenmesi becerilerimle birleştirerek farklı alanlardaki veri problemlerine çözümler geliştiriyor, analitik yetkinliklerimi veri bilimi alanında ilerletiyorum.</p>
+      <div class="hero-actions hero-links" data-intro><a href="./cv/Yagmur_Koca_CV_Veri_Analisti.pdf" class="primary-link mono" target="_blank" rel="noopener" download>CV · Veri Analisti <span>↓</span></a><a href="./cv/Yagmur_Koca_CV_Data_Scientist.pdf" class="primary-link mono" target="_blank" rel="noopener" download>CV · Data Scientist <span>↓</span></a><a href="./cv/Yagmur_Koca_CV_Data_Scientist_EN.pdf" class="primary-link mono" target="_blank" rel="noopener" download>CV · English <span>↓</span></a><a href="https://github.com/k-yagmur" class="text-link mono" target="_blank" rel="noopener">GITHUB <span>↗</span></a></div>
     </div>
   </div>
-  <div class="specimen" aria-hidden="true"><span class="mono specimen-label">ŞEK. 001 / BELİRİM ÜZERİNE</span><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><span class="specimen-cross">+</span><span class="mono specimen-caption">GÜRÜLTÜDEN DÜZEN.<br>ETKİLEŞİM İÇİN İMLECİ GEZDİR.</span></div>
-  <div class="scene-controls mono" aria-label="Parçacık heykeli biçimi"><span>PERSPEKTİF DEĞİŞTİR</span><button data-shape="0" aria-pressed="true">01 / KÜRE</button><button data-shape="1" aria-pressed="false">02 / DÜĞÜM</button><button data-shape="4" aria-pressed="false">03 / SARMAL</button></div>
+  <div class="specimen" aria-hidden="true"><span class="mono specimen-label">ŞEK. 001 / KÜRE</span><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><span class="specimen-cross">+</span><span class="mono specimen-caption">GÜRÜLTÜDEN SİNYALE.<br>ETKİLEŞİM İÇİN İMLECİ GEZDİR.</span></div>
+  <div class="scene-controls mono" aria-label="Parçacık biçimi"><span>PERSPEKTİF DEĞİŞTİR</span><button data-shape="0" aria-pressed="true">01 / KÜRE</button><button data-shape="2" aria-pressed="false">02 / GALAKSİ</button><button data-shape="4" aria-pressed="false">03 / SARMAL</button></div>
   <div class="hero-hud mono" data-intro>
-    <span class="hud-item">41.01°N — 28.97°E&nbsp; İST</span>
+    <span class="hud-item">37.00°N — 35.32°E&nbsp; ADANA</span>
     <span class="hud-item hud-scroll">KAYDIR<i class="hline"><b></b></i></span>
-    <span class="hud-item hud-gpu">GPU&nbsp;<em>AÇIK</em></span>
+    <span class="hud-item hud-gpu">ANKARA / UZAKTAN&nbsp;<em>UYGUN</em></span>
   </div>
 </section>
 
-<!-- ======================= MARQUEE ======================= -->
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track" data-marquee>
-    <span>MAKİNE ÖĞRENMESİ ✦ DERİN ÖĞRENME ✦ LLM SİSTEMLERİ ✦ BİLGİSAYARLI GÖRÜ ✦ ÜRETİCİ YAPAY ZEKÂ ✦ MLOPS ✦&nbsp;</span>
-    <span>MAKİNE ÖĞRENMESİ ✦ DERİN ÖĞRENME ✦ LLM SİSTEMLERİ ✦ BİLGİSAYARLI GÖRÜ ✦ ÜRETİCİ YAPAY ZEKÂ ✦ MLOPS ✦&nbsp;</span>
+    <span>PYTHON ✦ SQL ✦ PANDAS ✦ SCIKIT-LEARN ✦ XGBOOST ✦ POWER BI ✦ EXCEL ✦ STREAMLIT ✦ GIT ✦ ARCGIS ✦ QGIS ✦ LINUX ✦&nbsp;</span>
+    <span>PYTHON ✦ SQL ✦ PANDAS ✦ SCIKIT-LEARN ✦ XGBOOST ✦ POWER BI ✦ EXCEL ✦ STREAMLIT ✦ GIT ✦ ARCGIS ✦ QGIS ✦ LINUX ✦&nbsp;</span>
   </div>
 </div>
 
-<!-- ======================= ABOUT ======================= -->
 <section class="about" id="about" data-scene="1">
-  <div class="sec-head mono" data-reveal><span>01</span>// MANİFESTO</div>
-  <h2 class="about-statement" id="manifesto">
-    Makinelere <em>görmeyi</em>, <em>okumayı</em> ve <em>akıl yürütmeyi</em> öğretiyorum. Matematiğin sezgiye, sezginin de ürüne dönüştüğü o alana takıntılıyım.
-  </h2>
+  <div class="sec-head mono" data-reveal><span>01</span>// HAKKIMDA</div>
+  <h2 class="about-statement" id="manifesto">Akademik araştırma ve veri analizi disiplinini iş süreçlerine taşıyarak farklı problemlere veri odaklı yaklaşıyorum.</h2>
+  <div class="hero-proof about-proof" data-reveal><div class="proof-item"><b>22M</b><span class="proof-label">Astronomik kaynak</span><span class="proof-sub">PHATTER veri seti</span></div><div class="proof-item"><b>0,96</b><span class="proof-label">Precision</span><span class="proof-sub">Dengesiz veri sınıflandırması</span></div><div class="proof-item"><b>%89</b><span class="proof-label">Recall</span><span class="proof-sub">Dolandırıcılık tespiti</span></div></div>
   <div class="about-grid">
-    <div class="identity-card" data-reveal><div class="identity-monogram" aria-hidden="true">y<span>k.</span></div><div><b>Yağmur Koca</b><span class="mono">YAPAY ZEKÂ / ML MÜHENDİSİ</span></div><span class="identity-signature">Her zaman meraklı.</span></div>
-    <div class="about-story" data-reveal><p class="about-p">Soyut bir fikrin kullanışlı bir şeye dönüştüğü âna çekiliyorum. Makine zekâsı, özenli mühendislik ve insan deneyiminin kesişimi — çalışmak istediğim yer tam orası.</p><p class="about-p">Burası internetteki köşem: fikirlerin, görsel keşiflerin ve dünyaya kazandırmak istediğim sistemlerin koleksiyonu.</p><a class="text-link mono" href="#approach" data-scroll>NASIL DÜŞÜNÜRÜM <span>↗</span></a></div>
+    <div class="identity-card" data-reveal><div class="identity-monogram identity-photo"><img src="./assets/yagmur-koca.jpg" alt="Yağmur Koca portre fotoğrafı" width="120" height="120" loading="lazy"></div><div><b>Yağmur Koca</b><span class="mono">VERİ ANALİSTİ · DATA SCİENTİST · ARAŞTIRMACI</span></div><span class="identity-signature">Veriyle meraklı.</span></div>
+    <div class="about-story" data-reveal><p class="about-p">Veriyle çalışırken beni en çok motive eden şey, ilk bakışta karmaşık veya dağınık görünen bilgilerin içindeki örüntüleri keşfetmek ve bunlardan anlamlı sonuçlar çıkarmak. Astronomi ve astrofizik araştırmalarından uzaktan algılamaya, makine öğrenmesinden iş süreçlerine kadar farklı alanlarda bu yaklaşımı uygulama fırsatı buldum.</p><p class="about-p">Lisans eğitimim sırasında Python kullanarak Güneş tayfındaki çizgilerin otomatik teşhisine yönelik algoritmalar geliştirdim ve uydu görüntüleri üzerinden zamansal değişim analizleri gerçekleştirdim. Yüksek lisans araştırmamda ise Hubble Uzay Teleskobu&#x27;nun yaklaşık 22 milyon astronomik kaynak içeren PHATTER veri setiyle çalışarak, M33 gökadasındaki kaynakların fotometrik özelliklerinden yararlanıp yeni gezegenimsi bulutsu adaylarını araştırdım.</p><p class="about-p">Akademik çalışmalarımın yanı sıra freelance projelerde uydu görüntülerinin analizi, kentsel değişimin incelenmesi ve dijital ikiz çalışmalarına yönelik veri işleme görevlerinde yer aldım. Mühendislik firmasında süreç ve CRM yönetimi, hukuk alanında İngilizce-Türkçe teknik ve psikolojik metin çevirisi, sokak görüntülerinin etiketlenmesi gibi farklı iş deneyimleri de edindim.</p><p class="about-p">Bu farklı deneyimler, veriyi yalnızca teknik bir çıktı olarak değil, gerçek problemlere ışık tutan bir kaynak olarak değerlendirmemi sağladı. Veri analizi, makine öğrenmesi ve bilimsel araştırma alanlarında kendimi geliştirmeye, farklı veri kaynaklarından anlamlı bilgiler elde ederek bunları kullanılabilir sonuçlara dönüştürmeye odaklanıyorum.</p><a class="text-link mono" href="#approach" data-scroll>BECERİLERİM İŞ DÜNYASINDA <span>↗</span></a></div>
   </div>
 </section>
 
-<!-- ======================= WORK ======================= -->
 <section class="work" id="work" data-scene="2">
-  <div class="sec-head mono" data-reveal><span>02</span>// SEÇİLMİŞ İŞLER</div>
-  <div class="section-intro" data-reveal><h2 class="editorial-title">Seçilmiş keşifler<span class="title-dot">.</span><br><em>Amaç olasılıkla buluşur.</em></h2><p>Yapay zekâ / ML konseptlerinden bir koleksiyon.<br>Bağımsız hayal edildi. Görsel olarak keşfedildi.<br><span class="mono">KONSEPT ÇALIŞMALARI — ÜRÜN DEĞİLDİR</span></p></div>
-  <div class="work-filters mono" aria-label="Keşifleri filtrele"><button data-filter="all" aria-pressed="true">TÜMÜ <span>05</span></button><button data-filter="vision" aria-pressed="false">GÖRÜ</button><button data-filter="language" aria-pressed="false">DİL</button><button data-filter="systems" aria-pressed="false">SİSTEMLER</button></div>
+  <div class="sec-head mono" data-reveal><span>02</span>// ÖNE ÇIKAN PROJELER</div>
+  <div class="section-intro" data-reveal><h2 class="editorial-title">Kanıtlarla<span class="title-dot">.</span><br><em>ne yapabildiğim.</em></h2><p>Her proje bir problem, bir yöntem ve ölçülebilir bir sonuç.<br>Filtreyle yetkinliğe göre süz.</p></div>
+  <div class="work-filters mono" aria-label="Projeleri filtrele"><button data-filter="all" aria-pressed="true">TÜMÜ</button><button data-filter="model" aria-pressed="false">SINIFLANDIRMA VE ANOMALİ</button><button data-filter="analiz" aria-pressed="false">SQL VE VERİ ANALİZİ</button><button data-filter="goruntu" aria-pressed="false">GÖRÜNTÜ VE COĞRAFİ VERİ</button><button data-filter="otomasyon" aria-pressed="false">OTOMASYON VE DOKÜMANTASYON</button></div>
 
   <div class="stack" id="workStack">
-
-    <article class="card">
+    <article class="card" id="p-tez-ml" data-areas="model">
       <div class="card-info">
-        <div class="card-top mono"><span>PRJ—01</span><span>2025</span></div>
-        <h3 class="card-title">SYNTHESIS</h3>
-        <p class="card-desc">Gürültüden netliği geri kazanma konsepti. Gizli difüzyonun tıbbi görüntüyü, önemli detayları koruyarak nasıl yeniden kurabileceğini araştıran bir çalışma.</p>
-        <ul class="card-tags mono"><li>PYTORCH</li><li>DIFFUSION</li><li>ONNX</li><li>DICOM</li></ul>
+        <div class="card-top mono"><span>YÜKSEK LİSANS TEZİ · MAKİNE ÖĞRENMESİ UYGULAMASI</span><span>2025–2026</span></div>
+        <h3 class="card-title"><a href="./projeler/nadir-olay-tespiti/">M33 Gökadası&#x27;nda makine öğrenmesi ile gezegenimsi bulutsu tespiti</a></h3>
+        <p class="card-desc">Yüksek lisans tezimin makine öğrenmesi uygulaması: sektör verisindeki nadir olay ve anomali tespiti problemleriyle benzerlik gösteren, aşırı dengesiz bir veri seti.</p>
+        <div class="card-metrics"><div class="metric"><b>0,96</b><span>kesinlik (Random Forest)</span></div><div class="metric"><b>5×5</b><span>algoritma × doğrulama şeması</span></div><div class="metric"><b>1.490</b><span>yanlış alarm yakalandı (LR elendi)</span></div></div>
+        <ul class="card-tags mono"><li>PYTHON</li><li>SCİKİT-LEARN</li><li>XGBOOST</li><li>SQL (ADQL)</li><li>PANDAS</li></ul>
+        <a class="card-case mono" href="./projeler/nadir-olay-tespiti/">VAKA ÇALIŞMASI →</a>
+        <details class="card-details"><summary>AYRINTILAR</summary>
+          <p><b>Problem:</b> Hubble&#x27;ın M33 kataloğundaki 285 bin temiz kaynak arasında yalnızca 54 bilinen gezegenimsi bulutsu var. Model, bu iğneleri samanlıkta bulabilir mi?</p>
+          <p><b>Yöntem:</b> SIMBAD çapraz eşleştirmesi ve A–D güven sınıflamasıyla 43 pozitif ve 5.407 temiz negatif etiket kurdum. 5 algoritmayı katmanlı, tekrarlı ve gökyüzü bölgesine göre gruplanmış çapraz doğrulama dahil 5 şemayla karşılaştırdım.</p>
+          <p><b>Ne öğrendim:</b> Dengeli test kümesinde en iyi görünen model, gerçek dağılımda en kötüsü çıktı. Metriği verinin gerçek dağılımında ölçmeden model seçmemeyi öğrendim.</p>
+          
+          <p class="card-links"></p>
+          <p class="card-note mono">Kod ve ayrıntılar tez yayımlandıktan sonra paylaşılacak.</p>
+        </details>
       </div>
-      <div class="card-art"><canvas data-art="flow"></canvas><span class="card-art-tag mono">ŞEK.01 — AKIŞ ALANI / GİZLİ UZAY</span></div>
+      <div class="card-art"><canvas data-art="scatter"></canvas><span class="card-art-tag mono">YÜKSEK LİSANS TEZİ · MAKİNE ÖĞRENMESİ UYGULAMASI</span></div>
       <span class="card-num" aria-hidden="true">01</span>
     </article>
-
-    <article class="card">
+    <article class="card" id="p-tez-veri" data-areas="analiz">
       <div class="card-info">
-        <div class="card-top mono"><span>PRJ—02</span><span>2025</span></div>
-        <h3 class="card-title">ORACLE</h3>
-        <p class="card-desc">Kaynağa dayalı dil sistemleri üzerine bir keşif. Retrieval, araç kullanımı ve özenli değerlendirme — kaynağına izlenebilen cevaplar etrafında tasarlandı.</p>
-        <ul class="card-tags mono"><li>LLM</li><li>RAG</li><li>VLLM</li><li>K8S</li></ul>
+        <div class="card-top mono"><span>YÜKSEK LİSANS TEZİ</span><span>2023–2026</span></div>
+        <h3 class="card-title"><a href="./projeler/buyuk-katalog-analizi/">M33 Gökadası&#x27;nda HST/PHATTER fotometrisi ile gezegenimsi bulutsu adaylarının araştırılması</a></h3>
+        <p class="card-desc">Tezimin veri analizi ayağı: SQL ile çekilen dev bir katalogu filtreleyip histogram ve diyagramlarla yorumlanabilir bir aday listesine dönüştürdüm.</p>
+        <div class="card-metrics"><div class="metric"><b>22M → 285K</b><span>kalite filtresi sonrası kaynak</span></div><div class="metric"><b>%89,3</b><span>bilinen bulutsuların seçim bölgesinde kalma oranı</span></div><div class="metric"><b>74 / 100</b><span>literatürde karşılığı olmayan aday</span></div></div>
+        <ul class="card-tags mono"><li>SQL (ADQL/TAP)</li><li>PANDAS</li><li>NUMPY</li><li>MATPLOTLİB</li><li>ASTROPY</li><li>DOLPHOT</li></ul>
+        <a class="card-case mono" href="./projeler/buyuk-katalog-analizi/">VAKA ÇALIŞMASI →</a>
+        <details class="card-details"><summary>AYRINTILAR</summary>
+          <p><b>Problem:</b> Yaklaşık 22 milyon kaynaklı, 6 filtreli bir Hubble kataloğunda hangi kaynaklara güvenilebilir ve bilinen bulutsular nerede kümeleniyor?</p>
+          <p><b>Yöntem:</b> Kameraya özel kalite kriterlerini SQL ile uyguladım, sonucu yayımlanmış referansla birebir doğruladım. Renk-kadir ve renk-renk diyagramları, histogramlar, görüntü kesitleri ve SED ile adayları inceledim.</p>
+          <p><b>Ne öğrendim:</b> Yeni aday seçmeden önce yöntemi bildiğim örneklerle sınadım: 56 bilinen bulutsunun %89,3&#x27;ünün seçim bölgesine düştüğünü görmeden aday listesine geçmedim. Veri temizliğini de yayımlanmış referans kümeyle birebir doğruladım. Bir bulguya güvenmenin yolu, önce yöntemin bilinen cevabı bulabildiğini göstermek.</p>
+          
+          <p class="card-links"></p>
+          <p class="card-note mono">Herkese açık PHATTER verisiyle bir demo not defteri hazırlanıyor.</p>
+        </details>
       </div>
-      <div class="card-art"><canvas data-art="tokens"></canvas><span class="card-art-tag mono">ŞEK.02 — DİKKAT / TOKEN AKIŞI</span></div>
+      <div class="card-art"><canvas data-art="wave"></canvas><span class="card-art-tag mono">YÜKSEK LİSANS TEZİ</span></div>
       <span class="card-num" aria-hidden="true">02</span>
     </article>
-
-    <article class="card">
+    <article class="card" id="p-fraud" data-areas="model analiz">
       <div class="card-info">
-        <div class="card-top mono"><span>PRJ—03</span><span>2024</span></div>
-        <h3 class="card-title">RETINA</h3>
-        <p class="card-desc">Az ile daha çok görmek. Verimli görsel algı üzerine bir çalışma — anlamsal anlayışı, dünyayla etkileşen cihazlara yaklaştırıyor.</p>
-        <ul class="card-tags mono"><li>VISION</li><li>TENSORRT</li><li>EDGE&nbsp;AI</li><li>C++</li></ul>
+        <div class="card-top mono"><span>FİNANS · BAĞIMSIZ PROJE</span><span>2025</span></div>
+        <h3 class="card-title"><a href="./projeler/dolandiricilik-tespiti/">Kredi kartı dolandırıcılık tespiti</a></h3>
+        <p class="card-desc">Dolandırıcılığın işlemlerin yalnızca %0,17&#x27;si olduğu bir veri setinde, kaçırılan dolandırıcılığın maliyetini merkeze alan uçtan uca bir ML hattı.</p>
+        <div class="card-metrics"><div class="metric"><b>%64 → %89</b><span>recall (duyarlılık)</span></div><div class="metric"><b>87 / 98</b><span>yakalanan dolandırıcılık</span></div><div class="metric"><b>284.807</b><span>işlem</span></div></div>
+        <ul class="card-tags mono"><li>PYTHON</li><li>SCİKİT-LEARN</li><li>PANDAS</li><li>STREAMLİT</li><li>POWER BI</li></ul>
+        <a class="card-case mono" href="./projeler/dolandiricilik-tespiti/">VAKA ÇALIŞMASI →</a>
+        <details class="card-details"><summary>AYRINTILAR</summary>
+          <p><b>Problem:</b> Bir dolandırıcılığı kaçırmak, şüpheli bir işlemi teyit etmekten çok daha pahalı. %99 doğruluk bu durumda hiçbir şey söylemiyor.</p>
+          <p><b>Yöntem:</b> Keşifsel analizle yüksek riskli saat aralığını buldum. Veri sızıntısını önlemek için ölçekleme ve undersampling&#x27;i yalnızca eğitim setine uyguladım. Karar eşiğini 0,10&#x27;a çektim ve modeli Streamlit ile yayına aldım.</p>
+          <p><b>Ne öğrendim:</b> Doğru metrik, iş problemini doğru tanımlamaktan geçiyor. Kodu yapay zekâ ile birlikte yazdım; amacım bu yeni çalışma biçimini de öğrenmekti.</p>
+          
+          <p class="card-links"><a href="https://github.com/k-yagmur/Fraud_project" target="_blank" rel="noopener">GitHub ↗</a></p>
+          
+        </details>
       </div>
-      <div class="card-art"><canvas data-art="scatter"></canvas><span class="card-art-tag mono">ŞEK.03 — GÖMME UZAYI</span></div>
+      <div class="card-art"><canvas data-art="tokens"></canvas><span class="card-art-tag mono">FİNANS · BAĞIMSIZ PROJE</span></div>
       <span class="card-num" aria-hidden="true">03</span>
     </article>
-
-    <article class="card">
+    <article class="card" id="p-landsat" data-areas="goruntu">
       <div class="card-info">
-        <div class="card-top mono"><span>PRJ—04</span><span>2024</span></div>
-        <h3 class="card-title">AURORA</h3>
-        <p class="card-desc">Sonsuzluğun içinde ilgiliyi bulmak. Öneri mimarileri, gömme uzayları ve keşfin ince geometrisi üzerine bir araştırma.</p>
-        <ul class="card-tags mono"><li>RECSYS</li><li>SPARK</li><li>FAISS</li><li>RAY</li></ul>
+        <div class="card-top mono"><span>UZAKTAN ALGILAMA · LİSANS PROJESİ</span><span>2021</span></div>
+        <h3 class="card-title"><a href="./projeler/uydudan-kentlesme/">Adana&#x27;da 15 yıllık uydu görüntüsüyle değişim tespiti</a></h3>
+        <p class="card-desc">Adana&#x27;da 2005–2020 arasında tarım alanlarının kente dönüşümünü dört dönemlik Landsat görüntüleriyle ölçtüm.</p>
+        <div class="card-metrics"><div class="metric"><b>~3.510 ha</b><span>kentleşen tarım alanı (2005–2020)</span></div><div class="metric"><b>4</b><span>zaman noktası</span></div></div>
+        <ul class="card-tags mono"><li>ARCGIS</li><li>QGIS</li><li>LANDSAT 5/8</li></ul>
+        <a class="card-case mono" href="./projeler/uydudan-kentlesme/">VAKA ÇALIŞMASI →</a>
+        <details class="card-details"><summary>AYRINTILAR</summary>
+          <p><b>Problem:</b> Seyhan&#x27;dan Çukurova&#x27;ya doğru büyüyen kent, 15 yılda ne kadar tarım alanını yuttu?</p>
+          <p><b>Yöntem:</b> Aynı mevsimden seçilen Landsat 5 ve 8 sahnelerine atmosferik, radyometrik ve güneş açısı düzeltmeleri uyguladım. İlçe sınırıyla kesip kontrolsüz ve kontrollü sınıflandırma yaptım; raster farkıyla değişimi hesapladım.</p>
+          <p><b>Ne öğrendim:</b> 2010 sahnesindeki bulutlar hesapları bozdu ve bulutsuz bir alternatif yoktu. Sonucu düzeltilmiş gibi göstermek yerine veri kalitesi sorununu raporda açıkça yazdım.</p>
+          <p><b>İlgili çalışmalar:</b> <a href="#p-goller" data-scroll>Google Earth ile göl alanlarının zamansal değişim analizi: Seyfe Gölü ve Akyatan Lagünü</a><a href="#p-hava-foto" data-scroll>Hava fotoğrafı yorumlama (Antalya, Aksu)</a><a href="#p-lidar" data-scroll>LiDAR nokta bulutundan yüzey modeli</a></p>
+          <p class="card-links"></p>
+          
+        </details>
       </div>
-      <div class="card-art"><canvas data-art="ridge"></canvas><span class="card-art-tag mono">ŞEK.04 — KAYIP YÜZEYİ</span></div>
+      <div class="card-art"><canvas data-art="ridge"></canvas><span class="card-art-tag mono">UZAKTAN ALGILAMA · LİSANS PROJESİ</span></div>
       <span class="card-num" aria-hidden="true">04</span>
     </article>
-
-    <article class="card">
+    <article class="card" id="p-tayf" data-areas="otomasyon analiz">
       <div class="card-info">
-        <div class="card-top mono"><span>PRJ—05</span><span>2023</span></div>
-        <h3 class="card-title">PULSE</h3>
-        <p class="card-desc">Sinyalin içine saklanmış örüntüler. Zamansal yapıyı, kapsamlı etiketlere bel bağlamadan anlamak için öz-denetimli öğrenme konsepti.</p>
-        <ul class="card-tags mono"><li>SSL</li><li>TIME-SERIES</li><li>JAX</li><li>TPU</li></ul>
+        <div class="card-top mono"><span>LİSANS BİTİRME TEZİ · PYTHON</span><span>2022–2023</span></div>
+        <h3 class="card-title"><a href="./projeler/gunes-tayfi-cizgi-teshisi/">Güneş tayfında Python ile otomatik çizgi teşhisi</a></h3>
+        <p class="card-desc">Lisans bitirme tezim: Güneş&#x27;in kırmızıöte tayfında elle yapılan çizgi teşhisini, kendi yazdığım bir Python algoritmasıyla otomatikleştirdim.</p>
+        <div class="card-metrics"><div class="metric"><b>80.000</b><span>tayf noktası</span></div><div class="metric"><b>1.951</b><span>bulunan merkez dalga boyu</span></div><div class="metric"><b>921</b><span>VALD Fe kataloğuyla eşleşme</span></div><div class="metric"><b>0,019 Å</b><span>ortalama eşleşme farkı</span></div></div>
+        <ul class="card-tags mono"><li>PYTHON</li><li>PANDAS</li><li>NUMPY</li><li>MATPLOTLİB</li><li>VALD</li></ul>
+        <a class="card-case mono" href="./projeler/gunes-tayfi-cizgi-teshisi/">VAKA ÇALIŞMASI →</a>
+        <details class="card-details"><summary>AYRINTILAR</summary>
+          <p><b>Problem:</b> Tayftaki her soğurma çizgisinin merkez dalga boyunu elle bulmak ve hangi elemente ait olduğunu katalogdan aramak, binlerce çizgi için haftalar süren, hataya açık bir iş.</p>
+          <p><b>Yöntem:</b> Şiddetin azalıp arttığı bölgelerden merkez dalga boyunu bulan bir algoritma yazdım; çizgileri izole, blend ve süreklilik kontrolü olarak sınıflandırdım, VALD Fe kataloğuyla eşleştirdim.</p>
+          <p><b>Ne öğrendim:</b> İlk sürümler çalışmadı; koşul durumlarında hatalar vardı. Her hafta test raporu yazıp hatayı belgeledim ve algoritmayı adım adım düzelttim. Bir aracı güvenilir yapan şey, nerede yanıldığını kayıt altına almak.</p>
+          
+          <p class="card-links"></p>
+          
+        </details>
       </div>
-      <div class="card-art"><canvas data-art="wave"></canvas><span class="card-art-tag mono">ŞEK.05 — SİNYAL / SPEKTRUM</span></div>
+      <div class="card-art"><canvas data-art="wave"></canvas><span class="card-art-tag mono">LİSANS BİTİRME TEZİ · PYTHON</span></div>
       <span class="card-num" aria-hidden="true">05</span>
     </article>
+    <article class="card card-soon" id="p-enerji" data-areas="analiz model">
+      <div class="card-info">
+        <div class="card-top mono"><span>ENERJİ VERİSİ · YENİ PROJE</span><span>2026</span></div>
+        <h3 class="card-title">Enerji veri seti projesi</h3>
+        <p class="card-desc mono soon">HAZIRLANIYOR.</p>
+      </div>
+      <div class="card-art"><canvas data-art="wave"></canvas></div>
+      <span class="card-num" aria-hidden="true">06</span>
+    </article>
+  </div>
 
+  <div class="archive" data-reveal>
+    <div class="sec-head mono"><span>02.1</span>// DİĞER PROJELER</div>
+    <div class="archive-grid">
+      <article class="mini" id="p-ml-karsilastirma" data-areas="model">
+        <span class="mini-top mono">SAĞLIK VERİSİ · EĞİTİM · 2023–2024</span>
+        <h4>Klasik ML algoritmalarının karşılaştırması</h4>
+        <p>Diyabet ve anemi veri setlerinde KNN, SVM, karar ağacı, RF, GB ve XGBoost&#x27;u GridSearch ile karşılaştırdım; aşırı öğrenmeyi gözlemledim.</p>
+      </article>
+      <article class="mini" id="p-ml-notlar" data-areas="model otomasyon">
+        <span class="mini-top mono">AÇIK KAYNAK · 2026</span>
+        <h4>ML öğrenme notları (açık kaynak)</h4>
+        <p>Feynman tekniğiyle yazılmış sınıflandırma metrikleri ve doğrulama notları. <a href="https://github.com/k-yagmur/DataScience-Learning-Notes" target="_blank" rel="noopener">GitHub ↗</a></p>
+      </article>
+      <article class="mini" id="p-spectral-explorer" data-areas="otomasyon">
+        <span class="mini-top mono">HACKATHON · NASA SPACE APPS 2020 · 3 KİŞİLİK EKİP · 2020</span>
+        <h4>Spectral Explorer: NASA Space Apps Challenge</h4>
+        <p>&quot;Hey! What Are You Looking At?&quot; görevinde, astrofizikçilerin kod yazmadan uzay ajansı spektrumlarına ulaşıp grafiklerini çizebileceği web tabanlı bir araç geliştirdik (Python, Django, pyvo). Ekipteki astrofizik öğrencisi olarak gözlem araçlarının neden önemli olduğunu ve kullanıcı ihtiyacını tanımladım. <a href="https://2020.spaceappschallenge.org/challenges/observe/hey-heasarc/teams/spectral-explorer" target="_blank" rel="noopener">Space Apps ↗</a> <a href="https://github.com/Spectral-Explorer/Spectral-Explorer" target="_blank" rel="noopener">GitHub ↗</a> <a href="https://youtu.be/p0d7jmKf6rk" target="_blank" rel="noopener">Demo ↗</a></p>
+      </article>
+      <article class="mini" id="p-cutouts" data-areas="goruntu">
+        <span class="mini-top mono">SERBEST ÇALIŞMA · 2026</span>
+        <h4>Sokak görüntülerinden parsel bazlı bina görüntüsü (Cutouts)</h4>
+        <p>Vergi parseli bazında doğru yapıyı bulup açı, kadraj ve engel sınıfı kurallarına göre görüntü kestim.</p>
+      </article>
+      <article class="mini" id="p-goller" data-areas="goruntu">
+        <span class="mini-top mono">UZAKTAN ALGILAMA · LİSANS PROJESİ · 2021</span>
+        <h4>Google Earth ile göl alanlarının zamansal değişim analizi: Seyfe Gölü ve Akyatan Lagünü</h4>
+        <p>İki Ramsar sulak alanında farklı yıllara ait Google Earth görüntülerinden göl ve sığ alan sınırlarını sayısallaştırdım, değişimi iki raporda yorumladım. Seyfe Gölü&#x27;nün su yüzeyi 2004&#x27;te 12,25 km² iken 2006&#x27;da 10,48 km²&#x27;ye indi (−%14). <a href="https://rsis.ramsar.org/ris/659" target="_blank" rel="noopener">Seyfe Gölü · Ramsar ↗</a> <a href="https://rsis.ramsar.org/ris/943" target="_blank" rel="noopener">Akyatan Lagünü · Ramsar ↗</a></p>
+      </article>
+      <article class="mini" id="p-hava-foto" data-areas="goruntu">
+        <span class="mini-top mono">FOTOGRAMETRİ · LİSANS · 2021</span>
+        <h4>Hava fotoğrafı yorumlama (Antalya, Aksu)</h4>
+        <p>4 kişilik ekiple stereoskop altında uçuş hattı ve arazi yorumu; 1984–2018 arası değişim analizi.</p>
+      </article>
+      <article class="mini" id="p-lidar" data-areas="goruntu">
+        <span class="mini-top mono">LAZER TARAMA · LİSANS · 2021</span>
+        <h4>LiDAR nokta bulutundan yüzey modeli</h4>
+        <p>LAZ nokta bulutundan TIN yüzey modeli ürettim.</p>
+      </article>
+      <article class="mini" id="p-iraf" data-areas="otomasyon">
+        <span class="mini-top mono">STAJ · UZAYMER · 2023</span>
+        <h4>IRAF fotometri ve tayf indirgeme kılavuzları</h4>
+        <p>Stajda bias, flat, dalga boyu ve akı kalibrasyonu adımlarını ekip için iki Türkçe kılavuza döktüm.</p>
+      </article>
+      <article class="mini" id="p-optik" data-areas="analiz">
+        <span class="mini-top mono">OPTİK LABORATUVARI · LİSANS · Lisans</span>
+        <h4>Eldeki malzemeyle deney tasarımı: ince film girişimi</h4>
+        <p>Optik laboratuvarında projemiz &quot;var olan malzemeyle yeni bir deney tasarlamak&quot;tı. Bir lamele streç film sararak ince film oluşturdum ve Michelson interferometresinde girişim desenindeki değişimi inceledim; ölçümü nicel hâle getirecek iki aşamalı bir yöntem önerdim.</p>
+      </article>
+      <article class="mini" id="p-model-secimi" data-areas="model">
+        <span class="mini-top mono">SPEKTROSKOPİ · LİSANS · Lisans</span>
+        <h4>HD 122956: süreklilik fitinde model seçimi</h4>
+        <p>2., 4., 6. ve 10. derece polinomlarla spline&#x27;ları karşılaştırıp en uygun sürekliliği seçtim; aşırı öğrenmenin fizikteki karşılığı.</p>
+      </article>
+    </div>
+    <a class="all-projects mono" href="./projeler/">TÜM PROJELER →</a>
+    <details class="academic">
+      <summary class="mono">AKADEMİK TEMEL — DERS ÇALIŞMALARI</summary>
+      <ul><li>Yörünge mekaniği: Hill küresi ve dolanım periyodu hesapları (Python)</li><li>Koordinat sistemleri ve datumlar</li><li>Görüntü füzyonu, Tasseled Cap, PCA, yüzey sıcaklığı ve NDVI</li><li>Keck teleskopları ile RTT150&#x27;nin teknik karşılaştırması</li><li>Gezegenimsi bulutsu literatürü: 3 makale özeti</li></ul>
+    </details>
   </div>
 </section>
 
-<!-- ======================= LAB (interactive) ======================= -->
-<section class="approach" id="approach" data-scene="3">
-  <div class="sec-head mono" data-reveal><span>03</span>// SİSTEMLERİN ARKASINDA</div>
-  <div class="section-intro" data-reveal><h2 class="editorial-title">Meraklı bir zihin.<br><em>Düşünülmüş bir yaklaşım.</em></h2><p>Defterdeki bir modelden fazlası.<br>İlk sorudan son adıma kadar<br>özenle kurulmuş sistemler.</p></div>
-  <div class="bento-grid">
-    <article class="bento bento-system" data-reveal>
-      <span class="bento-kicker mono">01 / BÜYÜK RESİM</span>
-      <div class="system-map" aria-hidden="true"><div class="map-orbit"></div><div class="map-orbit inner"></div><span class="map-node node-data">VERİ</span><span class="map-node node-model">MODEL</span><span class="map-node node-eval">TEST</span><span class="map-node node-ship">ÜRÜN</span><div class="map-core">y<span>k</span><i></i></div><svg viewBox="0 0 600 260" preserveAspectRatio="none"><path d="M85 130H245 M355 130H515 M300 35V95 M300 165V225"/></svg></div>
-      <div class="bento-copy"><h3>İyi modeller.<br><em>Daha iyi sistemler.</em></h3><p>Veri kalitesi, değerlendirme ve dağıtım sonradan akla gelen detaylar değil. Bunlar mimarinin ta kendisi.</p></div>
-    </article>
-    <article class="bento bento-terminal" data-reveal>
-      <div class="terminal-bar mono"><span><i></i><i></i><i></i></span>dusunce.py</div>
-      <div class="code-art" aria-label="Kodla ifade edilmiş bir felsefe"><p><span>01</span> <i>class</i> DusunceliZeka:</p><p><span>02</span> &nbsp; amac = <b>"once insan"</b></p><p><span>03</span> &nbsp; merak = <b>float("inf")</b></p><p><span>04</span></p><p><span>05</span> &nbsp; <i>def</i> kur(self, fikir):</p><p><span>06</span> &nbsp; &nbsp; sorgula(fikir)</p><p><span>07</span> &nbsp; &nbsp; test_et(varsayimlar)</p><p><span>08</span> &nbsp; &nbsp; <i>return</i> yinele()</p><p class="terminal-prompt"><span>09</span> &gt; hep_ogreniyor<span class="caret">_</span></p></div>
-      <div class="bento-copy"><h3>Araştırma odaklı.<br>Gerçeklikle sınanmış.</h3><p>Merak işi başlatır. Kanıt, neyin kalacağına karar verir.</p></div>
-    </article>
-    <article class="bento bento-world" data-reveal>
-      <span class="bento-kicker mono">02 / SINIR TANIMAZ</span>
-      <div class="wire-globe" aria-hidden="true"><i></i><i></i><i></i><i></i><span></span></div>
-      <div class="world-location mono"><i></i> İSTANBUL ↔ HER YER</div>
-      <div class="bento-copy"><h3>Farklı saat dilimleri.<br><em>Aynı frekans.</em></h3><p>Net düşünce. Ortak bağlam.<br>İyi iş, coğrafyayla sınırlı değil.</p></div>
-    </article>
-    <article class="bento bento-build" data-reveal>
-      <span class="bento-kicker mono">03 / SONRAKİ BÖLÜM</span>
-      <div class="build-glyph" aria-hidden="true">↗</div>
-      <div class="bento-copy"><h3>Senin bir sonraki fikrin.<br><em>Bizim yeni takıntımız.</em></h3><p>Aklında iddialı bir şey mi var?<br>İçindeki ilginç problemi birlikte bulalım.</p><a href="#contact" class="bento-link mono" data-scroll>KONUŞALIM <span>↗</span></a></div>
-    </article>
+<section class="approach transfer" id="approach" data-scene="3">
+  <div class="sec-head mono" data-reveal><span>03</span>// BECERİ ÇEVİRİSİ</div>
+  <div class="section-intro" data-reveal><h2 class="editorial-title">Aynı beceriler.<br><em>Yeni alan.</em></h2><p>Astrofizikte yaptığım işlerin iş dünyasındaki karşılıkları.</p></div>
+  <ol class="tmap">
+    <li class="tmap-row" data-reveal>
+      <span class="tmap-from">Milyonlarca kaynakta nadir bulutsuları bulmak</span>
+      <span class="tmap-arrow" aria-hidden="true">→</span>
+      <span class="tmap-to">Dolandırıcılık ve anomali tespiti</span>
+      <span class="tmap-proof mono">KANIT: <a href="#p-tez-ml" data-scroll>M33 Gökadası&#x27;nda makine öğrenmesi ile gezegenimsi bulutsu tespiti</a><a href="#p-fraud" data-scroll>Kredi kartı dolandırıcılık tespiti</a></span>
+    </li>
+    <li class="tmap-row" data-reveal>
+      <span class="tmap-from">Teleskop verisine kalite kriterleri uygulamak</span>
+      <span class="tmap-arrow" aria-hidden="true">→</span>
+      <span class="tmap-to">Veri temizleme ve veri kalitesi kuralları</span>
+      <span class="tmap-proof mono">KANIT: <a href="#p-tez-veri" data-scroll>M33 Gökadası&#x27;nda HST/PHATTER fotometrisi ile gezegenimsi bulutsu adaylarının araştırılması</a></span>
+    </li>
+    <li class="tmap-row" data-reveal>
+      <span class="tmap-from">Katalogları koordinatla çapraz eşleştirmek</span>
+      <span class="tmap-arrow" aria-hidden="true">→</span>
+      <span class="tmap-to">Farklı kaynaklardan gelen kayıtları birleştirmek (SQL JOIN)</span>
+      <span class="tmap-proof mono">KANIT: <a href="#p-tez-ml" data-scroll>M33 Gökadası&#x27;nda makine öğrenmesi ile gezegenimsi bulutsu tespiti</a><a href="#p-tez-veri" data-scroll>M33 Gökadası&#x27;nda HST/PHATTER fotometrisi ile gezegenimsi bulutsu adaylarının araştırılması</a></span>
+    </li>
+    <li class="tmap-row" data-reveal>
+      <span class="tmap-from">Tayf çizgisi teşhisini otomatikleştirmek</span>
+      <span class="tmap-arrow" aria-hidden="true">→</span>
+      <span class="tmap-to">Manuel süreçleri Python ile otomatikleştirmek</span>
+      <span class="tmap-proof mono">KANIT: <a href="#p-tayf" data-scroll>Güneş tayfında Python ile otomatik çizgi teşhisi</a></span>
+    </li>
+    <li class="tmap-row" data-reveal>
+      <span class="tmap-from">Uydu görüntülerinde zamansal değişim</span>
+      <span class="tmap-arrow" aria-hidden="true">→</span>
+      <span class="tmap-to">Zaman içindeki trendleri ölçmek ve raporlamak</span>
+      <span class="tmap-proof mono">KANIT: <a href="#p-landsat" data-scroll>Adana&#x27;da 15 yıllık uydu görüntüsüyle değişim tespiti</a></span>
+    </li>
+    <li class="tmap-row" data-reveal>
+      <span class="tmap-from">Gözlemevi için teknik kılavuz yazmak</span>
+      <span class="tmap-arrow" aria-hidden="true">→</span>
+      <span class="tmap-to">Süreç dokümantasyonu ve ekip eğitimi</span>
+      <span class="tmap-proof mono">KANIT: <a href="#p-iraf" data-scroll>IRAF fotometri ve tayf indirgeme kılavuzları</a></span>
+    </li>
+  </ol>
+</section>
+
+<section class="soft" id="calisma" data-scene="3">
+  <div class="sec-head mono" data-reveal><span>03.1</span>// ÇALIŞMA BİÇİMİM</div>
+  <div class="section-intro" data-reveal><h2 class="editorial-title">Nasıl çalışırım?<br><em>Örnekleriyle.</em></h2><p>Yetkinlik listesi yerine, her birini gösteren somut bir iş.</p></div>
+  <div class="soft-grid">
+    <article class="soft-card" data-reveal><span class="soft-no mono">01</span><h3>Takım çalışması</h3><p>Dört kişilik bir ekiple hava fotoğraflarını stereoskopla yorumlayıp ortak bir rapor hazırladık. NASA Space Apps Challenge 2020&#x27;de ekipçe spektral verilere erişim arayüzü geliştirdik. Göl izleme gönüllülük projesinde görevleri ortak bir tabloyla paylaştık.</p><p class="soft-proof mono">KANIT: <a href="#p-hava-foto" data-scroll>Hava fotoğrafı yorumlama (Antalya, Aksu)</a><a href="#p-spectral-explorer" data-scroll>Spectral Explorer: NASA Space Apps Challenge</a><a href="#p-goller" data-scroll>Google Earth ile göl alanlarının zamansal değişim analizi: Seyfe Gölü ve Akyatan Lagünü</a></p></article>
+    <article class="soft-card" data-reveal><span class="soft-no mono">02</span><h3>Elimdeki malzemeyle yeni bir şey üretmek</h3><p>Optik laboratuvarında projemiz &quot;var olan malzemeyle yeni bir deney tasarlamak&quot;tı. Bir lamele streç film sararak ince film oluşturdum ve Michelson interferometresinde girişim desenindeki değişimi inceledim; ölçümü nicel hâle getirecek iki aşamalı bir yöntem önerdim.</p><p class="soft-proof mono">KANIT: <a href="#p-optik" data-scroll>Eldeki malzemeyle deney tasarımı: ince film girişimi</a></p></article>
+    <article class="soft-card" data-reveal><span class="soft-no mono">03</span><h3>Dürüst raporlama ve eleştirel düşünme</h3><p>Landsat çalışmasında 2010 sahnesindeki bulutların hesapları bozduğunu raporda açıkça yazdım. Mühendislik firmasındaki stajımda iş akışı ve operasyonel süreç optimizasyonuna dair gözlemlerimi raporuma açıkça ekledim.</p><p class="soft-proof mono">KANIT: <a href="#p-landsat" data-scroll>Adana&#x27;da 15 yıllık uydu görüntüsüyle değişim tespiti</a></p></article>
+    <article class="soft-card" data-reveal><span class="soft-no mono">04</span><h3>Anlatmak ve öğretmek</h3><p>UZAYMER&#x27;de 2 yıl boyunca MEB öğrencilerine her hafta teleskop, Güneş sistemi ve Güneş gözlemi atölyeleri verdim. ML notlarımı başkasına anlatır gibi açık kaynak olarak paylaşıyorum.</p><p class="soft-proof mono">KANIT: <a href="#p-ml-notlar" data-scroll>ML öğrenme notları (açık kaynak)</a></p></article>
+    <article class="soft-card" data-reveal><span class="soft-no mono">05</span><h3>Yeni alana hızlı uyum</h3><p>Hukuk bürosunda ABD hukuk süreçleri için tıbbi ve psikolojik raporlar çevirdim. Bir mühendislik firmasında CRM geçişini yürütüp ekibe eğitim verdim. Sokak, cadde ve reklam tabelası görüntülerinde yeni bir kural setine göre analizler yaptım.</p><p class="soft-proof mono">KANIT: <a href="#p-cutouts" data-scroll>Sokak görüntülerinden parsel bazlı bina görüntüsü (Cutouts)</a></p></article>
+    <article class="soft-card" data-reveal><span class="soft-no mono">06</span><h3>Planlama ve takip</h3><p>Bitirme projemde ve tez sürecimde haftalık ilerleme ve test raporları tuttum; hataları da raporladım. Tezde her veri adımını bir adım defterine kaydettim ve Git ile sürümleyerek güncel tuttum.</p><p class="soft-proof mono">KANIT: <a href="#p-tayf" data-scroll>Güneş tayfında Python ile otomatik çizgi teşhisi</a><a href="#p-tez-ml" data-scroll>M33 Gökadası&#x27;nda makine öğrenmesi ile gezegenimsi bulutsu tespiti</a></p></article>
   </div>
 </section>
 
-<!-- ======================= STACK ======================= -->
 <section class="stack-sec" id="stack" data-scene="4">
-  <div class="sec-head mono" data-reveal><span>04</span>// YETENEKLER</div>
+  <div class="sec-head mono" data-reveal><span>04</span>// ARAÇLAR</div>
   <h2 class="sec-title"><span data-split>ARAÇ&nbsp;KUTUSU</span></h2>
   <div class="caps">
-    <div class="cap" data-reveal><span class="cap-idx mono">C—01</span><h3 data-scramble>LLM SİSTEMLERİ</h3><p class="mono">AJANLAR · RAG · FINE-TUNING · EVALS · VLLM</p></div>
-    <div class="cap" data-reveal><span class="cap-idx mono">C—02</span><h3 data-scramble>BİLGİSAYARLI GÖRÜ</h3><p class="mono">TESPİT · SEGMENTASYON · VİDEO · EDGE</p></div>
-    <div class="cap" data-reveal><span class="cap-idx mono">C—03</span><h3 data-scramble>ÜRETİCİ MODELLER</h3><p class="mono">DİFÜZYON · VAE · FLOW-MATCHING · SES</p></div>
-    <div class="cap" data-reveal><span class="cap-idx mono">C—04</span><h3 data-scramble>RL &amp; KARAR</h3><p class="mono">BANDIT · RLHF · PLANLAMA · SIM2REAL</p></div>
-    <div class="cap" data-reveal><span class="cap-idx mono">C—05</span><h3 data-scramble>MLOPS &amp; ALTYAPI</h3><p class="mono">K8S · RAY · FEATURE STORE · GPU SCHED</p></div>
-    <div class="cap" data-reveal><span class="cap-idx mono">C—06</span><h3 data-scramble>VERİ MÜHENDİSLİĞİ</h3><p class="mono">SPARK · STREAMING · ETİKETLEME · DQ</p></div>
+    <div class="cap" data-reveal><span class="cap-idx mono">C—01</span><h3 data-scramble>VERİ ANALİZİ</h3><p class="mono">SQL · PYTHON · PANDAS · NUMPY · EXCEL · EDA</p><p class="cap-proof mono">KANIT: <a href="#p-tez-veri" data-scroll>M33 Gökadası&#x27;nda HST/PHATTER fotometrisi ile gezegenimsi bulutsu adaylarının araştırılması</a><a href="#p-fraud" data-scroll>Kredi kartı dolandırıcılık tespiti</a></p></div>
+    <div class="cap" data-reveal><span class="cap-idx mono">C—02</span><h3 data-scramble>MAKİNE ÖĞRENMESİ</h3><p class="mono">SCİKİT-LEARN · XGBOOST · RANDOM FOREST · IMBALANCED LEARNİNG · CROSS-VALİDATİON</p><p class="cap-proof mono">KANIT: <a href="#p-tez-ml" data-scroll>M33 Gökadası&#x27;nda makine öğrenmesi ile gezegenimsi bulutsu tespiti</a><a href="#p-fraud" data-scroll>Kredi kartı dolandırıcılık tespiti</a><a href="#p-ml-karsilastirma" data-scroll>Klasik ML algoritmalarının karşılaştırması</a></p></div>
+    <div class="cap" data-reveal><span class="cap-idx mono">C—03</span><h3 data-scramble>GÖRSELLEŞTİRME</h3><p class="mono">POWER BI · MATPLOTLİB · SEABORN · STREAMLİT</p><p class="cap-proof mono">KANIT: <a href="#p-tez-veri" data-scroll>M33 Gökadası&#x27;nda HST/PHATTER fotometrisi ile gezegenimsi bulutsu adaylarının araştırılması</a><a href="#p-fraud" data-scroll>Kredi kartı dolandırıcılık tespiti</a></p></div>
+    <div class="cap" data-reveal><span class="cap-idx mono">C—04</span><h3 data-scramble>GÖRÜNTÜ VE COĞRAFİ VERİ</h3><p class="mono">ARCGIS · QGIS · LANDSAT · LİDAR · IMAGE ANNOTATİON</p><p class="cap-proof mono">KANIT: <a href="#p-landsat" data-scroll>Adana&#x27;da 15 yıllık uydu görüntüsüyle değişim tespiti</a><a href="#p-hava-foto" data-scroll>Hava fotoğrafı yorumlama (Antalya, Aksu)</a><a href="#p-lidar" data-scroll>LiDAR nokta bulutundan yüzey modeli</a><a href="#p-cutouts" data-scroll>Sokak görüntülerinden parsel bazlı bina görüntüsü (Cutouts)</a></p></div>
+    <div class="cap" data-reveal><span class="cap-idx mono">C—05</span><h3 data-scramble>ÇALIŞMA ARAÇLARI</h3><p class="mono">GİT · GİTHUB · LİNUX · BASH · JUPYTER · LATEX</p><p class="cap-proof mono">KANIT: <a href="#p-ml-notlar" data-scroll>ML öğrenme notları (açık kaynak)</a></p></div>
+    <div class="cap" data-reveal><span class="cap-idx mono">C—06</span><h3 data-scramble>ŞU AN ÖĞRENİYOR</h3><p class="mono">LLM VE RAG SİSTEMLERİ · DERİN ÖĞRENME · BİLGİSAYARLI GÖRÜ</p></div>
   </div>
-  <p class="stack-strip mono" data-reveal>PYTORCH — JAX — TRITON — CUDA — ONNX — TENSORRT — HF — WANDB — DOCKER — RAY — FAISS — POSTGRES</p>
+  <p class="stack-strip mono" data-reveal>PYTHON — SQL — PANDAS — SCIKIT-LEARN — XGBOOST — POWER BI — EXCEL — STREAMLIT — GIT — ARCGIS — QGIS — LINUX</p>
 </section>
 
-<!-- ======================= EXPERIENCE ======================= -->
 <section class="xp" id="xp" data-scene="5">
-  <div class="sec-head mono" data-reveal><span>05</span>// YOLCULUK</div>
-  <h2 class="sec-title"><span data-split>ZAMAN&nbsp;ÇİZELGESİ</span></h2>
-  <p class="content-note">ÖRNEK ZAMAN ÇİZELGESİ — Şirketler, roller ve tarihler gerçek kariyer geçmişi için yer tutucudur.</p>
+  <div class="sec-head mono" data-reveal><span>05</span>// DENEYİM</div>
+  <h2 class="sec-title"><span data-split>YOLCULUK</span></h2>
   <ul class="xp-list">
     <li class="xp-row" data-reveal>
-      <span class="xp-date mono">2024 — ŞİMDİ</span>
-      <div class="xp-body"><h3>KIDEMLİ ML MÜHENDİSİ</h3><span class="xp-org mono">HELIX AI — LLM PLATFORMU</span>
-      <p>Ajan altyapısı ve model kalitesine liderlik. Çıkarım maliyetini 4× düşürdü, herkesin hâlâ tartıştığı değerlendirme düzeneğini kurdu.</p></div>
+      <span class="xp-date mono">03/2026 — 06/2026</span>
+      <div class="xp-body"><h3>Kurumsal ve Operasyonel Süreçler Stajyeri</h3><span class="xp-org mono">PUSULA MÜHENDİSLİK</span>
+      <p>İş akışlarını dokümante ettim, CRM entegrasyonunu yürütüp ekibe eğitim verdim, Excel raporları hazırladım.</p></div>
     </li>
     <li class="xp-row" data-reveal>
-      <span class="xp-date mono">2022 — 2024</span>
-      <div class="xp-body"><h3>ML MÜHENDİSİ</h3><span class="xp-org mono">ORBIT — OTONOM ALGI</span>
-      <p>Teslimat robotları için çok kameralı algılama ve takip. Uç dağıtım yığınını uçtan uca sahiplendi.</p></div>
+      <span class="xp-date mono">09/2023 — 11/2026</span>
+      <div class="xp-body"><h3>Lisansüstü Araştırmacı · Veri Analizi ve ML</h3><span class="xp-org mono">ÇUKUROVA ÜNİVERSİTESİ, UZAYMER</span>
+      <p>22 milyon kaynaklı Hubble kataloğunda SQL, istatistik ve ML ile gezegenimsi bulutsu adayı tespiti. MEB öğrencilerine haftalık uzay atölyeleri.</p></div>
     </li>
     <li class="xp-row" data-reveal>
-      <span class="xp-date mono">2020 — 2022</span>
-      <div class="xp-body"><h3>VERİ BİLİMCİ → ML</h3><span class="xp-org mono">MERIDIAN — PAZARYERİ</span>
-      <p>Sıralama ve öneri sistemleri. A/B testlerinin yalan söyleyebildiğini, iyi özniteliklerin süslü modelleri (bazen) yendiğini öğrendi.</p></div>
+      <span class="xp-date mono">07/2025 — 12/2025</span>
+      <div class="xp-body"><h3>Çevirmen ve Belge Hazırlama</h3><span class="xp-org mono">HUKUK BÜROSU</span>
+      <p>ABD hukuk süreçleri için tıbbi ve psikolojik raporların İngilizce çevirisi.</p></div>
     </li>
     <li class="xp-row" data-reveal>
-      <span class="xp-date mono">2019</span>
-      <div class="xp-body"><h3>LİSANS — BİLGİSAYAR MÜHENDİSLİĞİ</h3><span class="xp-org mono">TEZ: UÇ TPU'LARDA NÖRAL STİL TRANSFERİ</span>
-      <p>Takıntının başladığı yer — bir GTX 1060 ve fazla miktarda kahve.</p></div>
+      <span class="xp-date mono">—</span>
+      <div class="xp-body"><h3>CBS ve Görüntü Verisi</h3><span class="xp-org mono">SERBEST</span>
+      <p>Yabancı bir müşteri için dünya haritası georeferanslama; nokta bulutundan reklam tabelası sayısallaştırma; Cutouts görüntü etiketleme.</p></div>
+    </li>
+    <li class="xp-row" data-reveal>
+      <span class="xp-date mono">05/2023 — 06/2024</span>
+      <div class="xp-body"><h3>Stajyer → Eğitmen</h3><span class="xp-org mono">ÇUKUROVA ÜNİVERSİTESİ, UZAYMER</span>
+      <p>Tayf indirgeme için Python betikleri ve IRAF kılavuzları; Güneş gözlemi atölyeleri.</p></div>
     </li>
   </ul>
+  <div class="edu" data-reveal>
+    <div class="sec-head mono"><span>05.1</span>// EĞİTİM</div>
+    <ul class="edu-list"><li><b>Yüksek Lisans, Astronomi ve Astrofizik</b> — Çukurova Üniversitesi · 2023–2026 · Tez savunuldu</li><li><b>Lisans, Uzay Bilimleri ve Teknolojileri</b> — Akdeniz Üniversitesi · 2018–2023</li></ul>
+    <div class="sec-head mono certs-head"><span>05.2</span>// SERTİFİKALAR VE EĞİTİMLER</div>
+    <ul class="cert-list"><li>Ford Otosan Gelecek Hayalim Programı (2025–2026)</li><li>Miuul: Data Science and AI Engineering Mini Bootcamp (Aralık 2024)</li><li>CS50x: Bilgisayar Bilimine Giriş, Harvard Üniversitesi (2020)</li><li>Geleceği Yazan Kadınlar: Yapay Zekâ eğitim modülleri</li><li>Makine Öğrenmesi Bootcamp (SQL)</li></ul>
+    <p class="edu-extra mono">DİLLER: Türkçe — ana dil · İngilizce — ileri (profesyonel çeviri deneyimi) · Almanca — başlangıç</p>
+  </div>
 </section>
 
-<!-- ======================= CONTACT ======================= -->
 <section class="contact" id="contact" data-scene="5">
   <div class="sec-head mono" data-reveal><span>06</span>// İLETİŞİM</div>
-  <h2 class="contact-title" aria-label="Güzel şeyler bir sohbetle başlar.">
-    <span class="ct-line"><span data-split>Güzel şeyler</span></span>
-    <span class="ct-line"><span data-split class="ht-outline">bir sohbetle başlar.</span></span>
+  <h2 class="contact-title" aria-label="Yeni fırsatlara ve iş birliklerine açığım.">
+    <span class="ct-line"><span data-split>Yeni fırsatlara ve</span></span>
+    <span class="ct-line"><span data-split class="ht-outline">iş birliklerine açığım.</span></span>
   </h2>
-  <p class="content-note" style="color:#172017;border-color:#172017">İLETİŞİM ŞABLONU — Örnek e-posta ve sosyal bağlantıları yayınlamadan önce kendi bilgilerinle değiştir.</p>
+  <p class="contact-text" data-reveal>Fikirlerinizi, projelerinizi veya birlikte çalışabileceğimiz fırsatları konuşmak için benimle iletişime geçebilirsiniz.</p>
   <div class="contact-actions">
-    <a class="btn-big" href="mailto:merhaba@yagmurkoca.dev" data-magnetic data-cursor="MERHABA DE →">
-      <span class="btn-big-in">merhaba@yagmurkoca.dev</span>
+    <a class="btn-big" href="mailto:koca_yagmur@icloud.com" data-magnetic data-cursor="YAZ →">
+      <span class="btn-big-in">koca_yagmur@icloud.com</span>
     </a>
     <button class="copy-email" type="button" aria-live="polite">E-POSTAYI KOPYALA</button>
-    <ul class="socials mono">
-      <li><a href="https://github.com/yagmurkoca" target="_blank" rel="noopener" data-magnetic data-scramble>GITHUB ↗</a></li>
-      <li><a href="https://linkedin.com/" target="_blank" rel="noopener" data-magnetic data-scramble>LINKEDIN ↗</a></li>
-      <li><a href="https://x.com/" target="_blank" rel="noopener" data-magnetic data-scramble>X ↗</a></li>
-      <li><a href="https://kaggle.com/" target="_blank" rel="noopener" data-magnetic data-scramble>KAGGLE ↗</a></li>
-    </ul>
+    <ul class="socials mono"><li><a href="mailto:koca_yagmur@icloud.com" data-magnetic data-scramble>E-POSTA ↗</a></li><li><a href="https://github.com/k-yagmur" target="_blank" rel="noopener" data-magnetic data-scramble>GITHUB ↗</a></li></ul>
   </div>
   <footer class="footer mono">
-    <span>© 2026 YAĞMUR KOCA — ELLE İNŞA EDİLDİ</span>
-    <span id="clock">İST 00:00:00</span>
+    <span>© 2026 YAĞMUR KOCA</span>
+    <span id="clock">TR 00:00:00</span>
     <a href="#top" data-scroll data-magnetic>BAŞA DÖN ↑</a>
   </footer>
 </section>

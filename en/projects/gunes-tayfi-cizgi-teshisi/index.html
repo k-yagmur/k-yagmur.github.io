@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automated solar spectral line identification with Python — Yağmur Koca</title>
+<meta name="description" content="My BSc thesis: I automated the manual identification of lines in the Sun&#x27;s infrared spectrum with a Python algorithm I wrote myself.">
+<meta name="theme-color" content="#090b0b">
+<meta property="og:title" content="Automated solar spectral line identification with Python — Yağmur Koca">
+<meta property="og:description" content="My BSc thesis: I automated the manual identification of lines in the Sun&#x27;s infrared spectrum with a Python algorithm I wrote myself.">
+<meta property="og:type" content="article">
+<link rel="alternate" hreflang="tr" href="../../../projeler/gunes-tayfi-cizgi-teshisi/">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../css/style.css">
+<link rel="stylesheet" href="../../../css/pages.css">
+</head>
+<body class="pp">
+<!-- Bu dosya src/build.py ile data/profile.json + data/details.json'dan üretilir. Doğrudan düzenleme. -->
+<a class="skip-link" href="#icerik">Skip to content</a>
+<header class="pp-nav">
+  <a href="../../../en/" class="pp-logo">YAĞMUR<i>·</i>KOCA</a>
+  <nav class="pp-links mono" aria-label="Main navigation">
+    <a href="../../../en/">HOME</a>
+    <a href="../../../en/projects/">PROJECTS</a>
+    <a href="../../../en/#contact">CONTACT</a>
+    <a href="../../../projeler/gunes-tayfi-cizgi-teshisi/" class="lang-switch" hreflang="tr" lang="tr">TR</a>
+  </nav>
+</header>
+<main id="icerik" class="pp-main">
+<nav class="crumbs mono" aria-label="breadcrumb"><a href="../../../en/">Home</a><span>›</span><a href="../../../en/projects/">Projects</a><span>›</span><span aria-current="page">Automated solar spectral line identification with Python</span></nav>
+<article>
+<header><h1 class="pp-title">Automated solar spectral line identification with Python</h1><p class="pp-lead">My BSc thesis: I automated the manual identification of lines in the Sun&#x27;s infrared spectrum with a Python algorithm I wrote myself.</p>
+<ul class="badges mono"><li>BSC THESIS</li><li>FEATURED</li></ul>
+
+<dl class="meta"><div><dt class="mono">TYPE</dt><dd>Automation · Signal processing</dd></div><div><dt class="mono">YEAR</dt><dd>2022–2023</dd></div><div><dt class="mono">ROLE</dt><dd>Individual project · Advisor: Prof. Dr. Timur Şahin</dd></div><div><dt class="mono">DATA</dt><dd>ESO solar spectrum · 1.5–1.7 µm (H band) · 80,000 points</dd></div><div><dt class="mono">SOURCE</dt><dd>Private repository (thesis in publication)</dd></div></dl>
+<div class="tech mono"><span>TECH STACK</span><ul class="tech" style="margin:0"><li>PYTHON</li><li>PANDAS</li><li>NUMPY</li><li>MATPLOTLIB</li><li>VALD</li></ul></div>
+<div class="pp-metrics"><div><b>80,000</b><span>spectrum points</span></div><div><b>1,951</b><span>line centres found</span></div><div><b>921</b><span>matches to the VALD Fe catalog</span></div><div><b>0.019 Å</b><span>mean match offset</span></div></div>
+</header>
+<figure class="figure"><img src="../../../assets/projeler/tayf-cizgiler-en.png" alt="A 25 Å slice of the solar spectrum and the lines the algorithm found and matched to the VALD Fe catalog. Drawn from the project&#x27;s original input and output files." loading="lazy"><figcaption>A 25 Å slice of the solar spectrum and the lines the algorithm found and matched to the VALD Fe catalog. Drawn from the project&#x27;s original input and output files.</figcaption></figure>
+<section class="sec"><span class="sec-no">01</span><div><h2>Overview</h2><p>I built a Python tool that automatically finds iron lines in the Sun&#x27;s near-infrared spectrum and matches them to a theoretical catalog. The work was designed as a sub-package of a national spectral library project and became a draft paper with my advisor.</p></div></section><section class="sec"><span class="sec-no">02</span><div><h2>Problem</h2><p>Finding each absorption line&#x27;s centre by hand and looking up its element in a catalog is a weeks-long, error-prone job when there are thousands of lines.</p></div></section><section class="sec"><span class="sec-no">03</span><div><h2>Method and data pipeline</h2><ol class="steps"><li>Reading the telluric-corrected ESO solar spectrum</li><li>Listing falling and rising intensity regions to find line centres</li><li>Classifying each line as isolated, blended or &quot;check continuum&quot;</li><li>Filtering noise with a horizontal filter</li><li>Matching to theoretical Fe lines from the VALD database</li><li>Comparison with the BASS2000 reference spectrum and weekly test reports</li></ol></div></section><section class="sec"><span class="sec-no">04</span><div><h2>Why it matters</h2><p>Automating a manual, repetitive and error-prone analysis with code is exactly the same need found in report generation, data cleaning and quality-control steps in business.</p></div></section><section class="sec"><span class="sec-no">05</span><div><h2>Result</h2><p>The algorithm found 1,951 line centres: 702 isolated, 812 blended and 437 &quot;check continuum&quot;. 921 of them matched the VALD Fe catalog with a mean offset of 0.019 Å. The work became a draft paper for TJAA with my advisor, Prof. Dr. Timur Şahin.</p></div></section><section class="sec"><span class="sec-no">06</span><div><h2>Highlights</h2><ul class="ticks"><li>A from-scratch algorithm replacing manual identification</li><li>A three-class automatic decision rule (isolated / blended / check)</li><li>Validation against a theoretical catalog</li><li>Development documented through weekly progress and test reports</li></ul></div></section><section class="sec"><span class="sec-no">07</span><div><h2>Technical structure</h2><div class="layers"><div><h3>DATA</h3><ul><li>ESO</li><li>BASS2000</li><li>VALD</li><li>HITRAN</li></ul></div><div><h3>CODE</h3><ul><li>Python</li><li>pandas</li><li>NumPy</li></ul></div><div><h3>ANALYSIS</h3><ul><li>Line centre</li><li>Classification</li><li>Catalog matching</li></ul></div><div><h3>OUTPUT</h3><ul><li>CSV</li><li>Test reports</li><li>Draft paper</li></ul></div></div></div></section><section class="sec"><span class="sec-no">08</span><div><h2>What I learned</h2><p class="reflection">The first versions didn&#x27;t work; there were bugs in the conditions. Each week I wrote a test report, documented the error and fixed the algorithm step by step. What makes a tool trustworthy is recording where it went wrong.</p></div></section>
+</article>
+<a class="next" href="../nadir-olay-tespiti/"><span>NEXT PROJECT</span><b>Planetary nebula detection in the M33 galaxy with machine learning →</b><p>The machine learning application of my MSc thesis: an extremely imbalanced dataset that closely resembles rare-event and anomaly detection problems in industry data.</p></a>
+</main>
+<footer class="pp-footer mono">
+  <span>© 2026 YAĞMUR KOCA</span>
+  <a href="mailto:koca_yagmur@icloud.com">koca_yagmur@icloud.com</a>
+  <a href="https://github.com/k-yagmur" target="_blank" rel="noopener">GITHUB ↗</a>
+</footer>
+</body>
+</html>
