@@ -2,7 +2,7 @@
   "_readme": "TEK KAYNAK. Site ve CV'ler bu dosyadan üretilir. Her metin alanı {tr, en}. Rakamlar yalnızca kanıtı olan kaynaklardan; kaynak alanı dosya yerini gösterir (yayında görünmez).",
   "meta": {
     "name": "Yağmur Koca",
-    "updated": "2026-11-28",
+    "updated": "2026-12-20",
     "email": "koca_yagmur@icloud.com",
     "github": "https://github.com/k-yagmur",
     "linkedin": "https://www.linkedin.com/in/koca-yagmur/",
@@ -61,24 +61,12 @@
         {
           "label": "CV · Veri Analisti",
           "href": "cv/Yagmur_Koca_CV_Veri_Analisti.pdf"
-        },
-        {
-          "label": "CV · Data Scientist",
-          "href": "cv/Yagmur_Koca_CV_Data_Scientist.pdf"
-        },
-        {
-          "label": "CV · English",
-          "href": "cv/Yagmur_Koca_CV_Data_Scientist_EN.pdf"
         }
       ],
       "en": [
         {
-          "label": "CV · Data Scientist",
-          "href": "cv/Yagmur_Koca_CV_Data_Scientist_EN.pdf"
-        },
-        {
-          "label": "CV · Türkçe",
-          "href": "cv/Yagmur_Koca_CV_Data_Scientist.pdf"
+          "label": "Data Analyst CV (Turkish)",
+          "href": "cv/Yagmur_Koca_CV_Veri_Analisti.pdf"
         }
       ]
     }
@@ -1229,27 +1217,27 @@
   "softskills": {
     "title": {
       "tr": [
-        "Nasıl çalışırım?",
-        "Örnekleriyle."
+        "Sosyal",
+        "becerilerim"
       ],
       "en": [
-        "How I work.",
-        "With examples."
+        "Soft",
+        "skills"
       ]
     },
     "intro": {
-      "tr": "Yetkinlik listesi yerine, her birini gösteren somut bir iş.",
-      "en": "Instead of a list of traits, a concrete piece of work that shows each one."
+      "tr": "Bir ekiple iş bölümü yaparken, bir bulguyu sunarken ya da bir sorunla karşılaştığımda kullandığım beceriler.",
+      "en": "Examples of how I share responsibilities, explain findings and solve problems with others."
     },
     "items": [
       {
         "skill": {
-          "tr": "Topluluk çalışmaları ve organizasyon",
-          "en": "Community work and organization"
+          "tr": "Organizasyon",
+          "en": "Coordination"
         },
         "example": {
-          "tr": "Pandemi döneminde Biricik Bilim bilim topluluğunun yönetiminde görev aldım. Üniversite öğrencilerinden oluşan ekipte, ortak sorumluluk ve katılımı esas alan yatay bir çalışma modeliyle ilerledik. Haftalık içerik planlarının oluşturulmasında, araştırma konularının belirlenmesinde ve ekip içi görev paylaşımında aktif rol aldım; bilimsel etkinliklerin organizasyonuna katkıda bulundum ve topluluk adına bilimsel sunumlar yaptım.",
-          "en": "During the pandemic I served on the management team of the Biricik Bilim science community. Our team of university students worked in a flat structure built on shared responsibility and participation. I took an active role in weekly content planning, choosing research topics and dividing tasks across the team; I helped organize science events and gave scientific presentations on behalf of the community."
+          "tr": "Biricik Bilim topluluğunda haftalık içerik planını ekiple birlikte hazırladım. Araştırma konularını ve görevleri paylaştık, bilim etkinlikleri düzenledik.",
+          "en": "At Biricik Bilim, I worked with the team to plan weekly content, divide research tasks and organize science events."
         },
         "proof": [],
         "links": [
@@ -1264,12 +1252,12 @@
       },
       {
         "skill": {
-          "tr": "Takım çalışması",
+          "tr": "Ekip çalışması",
           "en": "Teamwork"
         },
         "example": {
-          "tr": "Dört kişilik bir ekiple hava fotoğraflarını stereoskopla yorumlayıp ortak bir rapor hazırladık. NASA Space Apps Challenge 2020'de ekipçe spektral verilere erişim arayüzü geliştirdik. Göl izleme gönüllülük projesinde görevleri ortak bir tabloyla paylaştık.",
-          "en": "With a team of four I interpreted aerial photos under a stereoscope and co-wrote a report. At NASA Space Apps Challenge 2020 our team built an interface for spectral data. In a lake-monitoring volunteer project we split tasks through a shared tracking sheet."
+          "tr": "Dört kişilik bir ekipte hava fotoğraflarını yorumlayıp ortak bir rapor hazırladık. NASA Space Apps Challenge’da ise ekipçe spektral verilere erişim sağlayan bir arayüz geliştirdik. Göl izleme projesinde görevleri ortak bir tabloda takip ettik.",
+          "en": "In a team of four, I interpreted aerial photographs and co-wrote a report. At NASA Space Apps Challenge, we built an interface for spectral data. In a lake monitoring project, we tracked tasks in a shared spreadsheet."
         },
         "proof": [
           "hava-foto",
@@ -1279,12 +1267,12 @@
       },
       {
         "skill": {
-          "tr": "Elimdeki malzemeyle yeni bir şey üretmek",
-          "en": "Making something new with what's at hand"
+          "tr": "Yaratıcı problem çözme",
+          "en": "Creative problem solving"
         },
         "example": {
-          "tr": "Optik laboratuvarında projemiz \"var olan malzemeyle yeni bir deney tasarlamak\"tı. Bir lamele streç film sararak ince film oluşturdum ve Michelson interferometresinde girişim desenindeki değişimi inceledim; ölçümü nicel hâle getirecek iki aşamalı bir yöntem önerdim.",
-          "en": "Our optics lab project was to \"design a new experiment with the equipment at hand\". I made a thin film by wrapping cling film around a cover slip, studied the change in a Michelson interferometer's fringe pattern, and proposed a two-step method to make the measurement quantitative."
+          "tr": "Optik laboratuvarında yalnızca eldeki malzemelerle bir deney tasarlamam gerekiyordu. İnce bir tabaka oluşturmak için camın üzerine streç film gerdim ve ışık desenindeki değişimi ölçmek için iki aşamalı bir yöntem önerdim.",
+          "en": "I had to design an experiment using the materials available in the optics lab. I stretched plastic wrap over glass to create a thin film and proposed a two-step method to measure changes in the light pattern."
         },
         "proof": [
           "optik"
@@ -1292,12 +1280,12 @@
       },
       {
         "skill": {
-          "tr": "Raporlama ve eleştirel düşünme",
-          "en": "Reporting and critical thinking"
+          "tr": "Eleştirel düşünme",
+          "en": "Critical thinking"
         },
         "example": {
-          "tr": "Landsat çalışmasında 2010 sahnesindeki bulutların hesapları bozduğunu raporda açıkça yazdım. Mühendislik firmasındaki stajımda iş akışı ve operasyonel süreç optimizasyonuna dair gözlemlerimi raporuma açıkça ekledim.",
-          "en": "In the Landsat study I openly reported that clouds in the 2010 scene broke the numbers. During my engineering-firm internship I clearly documented my observations on workflows and operational process optimization in my report."
+          "tr": "Adana’daki arazi değişimini incelerken 2010 yılına ait uydu görüntüsündeki bulutların hesapları etkilediğini fark ettim. Sonuçların hangi koşullarda yorumlanması gerektiğini raporda açıkladım.",
+          "en": "While studying land use in Adana, I noticed that clouds in the 2010 satellite image affected the calculations. I explained this limitation in the report so readers could interpret the results."
         },
         "proof": [
           "landsat"
@@ -1305,12 +1293,12 @@
       },
       {
         "skill": {
-          "tr": "Anlatmak ve öğretmek",
-          "en": "Explaining and teaching"
+          "tr": "İletişim ve eğitim",
+          "en": "Communication and training"
         },
         "example": {
-          "tr": "UZAYMER'de 2 yıl boyunca MEB öğrencilerine her hafta teleskop, Güneş sistemi ve Güneş gözlemi atölyeleri verdim. ML notlarımı başkasına anlatır gibi açık kaynak olarak paylaşıyorum.",
-          "en": "For 2 years at UZAYMER I ran weekly telescope, solar system and solar observation workshops for school students. I share my ML notes openly, written as if explaining to someone else."
+          "tr": "UZAYMER’de ilkokuldan liseye farklı yaş gruplarına Güneş Sistemi’ni anlattım. Pusula Mühendislik’te iş takibi için kullanılan CRM yazılımını ekibe tanıttım ve kullanım eğitimi verdim. Makine öğrenmesi notlarımı da açık olarak paylaşıyorum.",
+          "en": "At UZAYMER, I taught students from primary through high school about the solar system. At Pusula Engineering, I trained the team to use the CRM for tracking work. I also share my machine learning notes publicly."
         },
         "proof": [
           "ml-notlar"
@@ -1318,12 +1306,12 @@
       },
       {
         "skill": {
-          "tr": "Yeni alana hızlı uyum",
-          "en": "Adapting quickly to new domains"
+          "tr": "Yeni süreçlere uyum",
+          "en": "Adaptability"
         },
         "example": {
-          "tr": "Hukuk bürosunda ABD hukuk süreçleri için tıbbi ve psikolojik raporlar çevirdim. Bir mühendislik firmasında CRM geçişini yürütüp ekibe eğitim verdim. Sokak, cadde ve reklam tabelası görüntülerinde yeni bir kural setine göre analizler yaptım.",
-          "en": "At a law firm I translated medical and psychological reports for U.S. legal proceedings. At an engineering firm I led a CRM migration and trained the team. I analyzed street, avenue and billboard imagery under a new rule set."
+          "tr": "Görüntü etiketleme projesinde sokakları ve reklam tabelalarını projeye özgü kurallara göre sınıflandırdım. Hukuk bürosunda ise tıbbi ve psikolojik raporları ABD’deki hukuki süreçler için İngilizceye çevirdim.",
+          "en": "I applied project-specific rules to label street and billboard images. At a law office, I translated medical and psychological reports into English for legal proceedings in the US."
         },
         "proof": [
           "cutouts"
@@ -1335,8 +1323,8 @@
           "en": "Planning and follow-through"
         },
         "example": {
-          "tr": "Bitirme projemde ve tez sürecimde haftalık ilerleme ve test raporları tuttum; hataları da raporladım. Tezde her veri adımını bir adım defterine kaydettim ve Git ile sürümleyerek güncel tuttum.",
-          "en": "In my BSc project and throughout my thesis I kept weekly progress and test reports, including the errors. In my thesis I logged every data step in a step log and kept it up to date with Git version control."
+          "tr": "Bitirme projemde ve yüksek lisans çalışmamda ilerlemeyi, test sonuçlarını ve hataları haftalık olarak raporladım. Veri işleme adımlarını kaydettim ve değişiklikleri Git ile takip ettim.",
+          "en": "For my undergraduate and master’s projects, I reported progress, test results and errors weekly. I documented data processing steps and tracked changes with Git."
         },
         "proof": [
           "tayf",
