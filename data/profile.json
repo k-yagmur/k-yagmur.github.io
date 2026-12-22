@@ -691,15 +691,15 @@
         "en": "Detecting vegetation covering solar panels in thermal images"
       },
       "summary": {
-        "tr": "Bir güneş enerjisi santralinde bakım ekibi hangi panelleri önce kontrol etmeli? Bu projede, termal görüntülerden yola çıkarak bitkilerin gölgelediği panelleri nasıl belirleyebileceğimi araştırıyorum.",
-        "en": "Which solar panels should a maintenance crew inspect first? I am exploring how thermal images can help identify panels shaded by vegetation."
+        "tr": "Bir güneş enerjisi santralinde hangi panellerin bitki örtüsünden etkilendiğini termal görüntülerden anlayabilir miyim?",
+        "en": "Can I tell which panels in a solar farm are affected by vegetation from thermal images?"
       },
       "tools": [
         "InfraredSolarModules"
       ],
       "problem": {
-        "tr": "Drone çekiminden sonra ekibin elinde çok sayıda panel görüntüsü kalıyor. Bitki örtüsünden etkilenen panelleri bulmak için tüm görüntüleri tek tek incelemek zaman alıyor.",
-        "en": "Drone inspections produce many images. Reviewing each one to find panels affected by vegetation takes time."
+        "tr": "Müşterimiz drone ile topladığı termal görüntüleri bize gönderiyor. Bakım ekibinin bitkilerin örttüğü panelleri bulmak için her görüntüyü tek tek incelemesi zaman alıyor.",
+        "en": "Our client collects thermal images by drone and sends them to us. Reviewing every image to find panels covered by vegetation takes time."
       },
       "source": "https://github.com/RaptorMaps/InfraredSolarModules",
       "links": [

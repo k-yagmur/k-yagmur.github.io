@@ -152,7 +152,12 @@ document.querySelectorAll('[data-f]').forEach(b => b.addEventListener('click', e
             byid = {q["id"]: q for q in projects}
             rel = "<p><b>" + l["related"] + ":</b> " + ", ".join(e(t(byid[r]["title"], lang)) for r in p["related"] if r in byid) + "</p>"
         if d.get("sections"):
-            secs = [(e(t(part["title"], lang)), f'<p>{e(t(part["text"], lang))}</p>') for part in d["sections"]]
+            secs = []
+            for part in d["sections"]:
+                content = f'<p>{e(t(part["text"], lang))}</p>'
+                if part.get("questions"):
+                    content += f'<ol class="steps">{chips(part["questions"])}</ol>'
+                secs.append((e(t(part["title"], lang)), content))
         else:
             secs = [
                 (l["overview"], f'<p>{e(t(d["overview"], lang))}</p>'),
@@ -168,15 +173,25 @@ document.querySelectorAll('[data-f]').forEach(b => b.addEventListener('click', e
             for pos, title in [(2, ("Deney planı", "Experiment plan")), (4, ("Projenin durumu", "Project status")), (7, ("Veri sızıntısı riski", "Data leakage risk"))]:
                 secs[pos] = (title[lang == "en"], secs[pos][1])
         tech_label = l["data"] if d.get("sections") else l["tech"]
-        sec_html = "".join(f'<section class="sec"><span class="sec-no">{n:02d}</span><div><h2>{h}</h2>{c}</div></section>' for n, (h, c) in enumerate(secs, 1))
+        heading = "h3" if d.get("brief") else "h2"
+        sec_html = "".join(f'<section class="sec"><span class="sec-no">{n:02d}</span><div><{heading}>{h}</{heading}>{c}</div></section>' for n, (h, c) in enumerate(secs, 1))
+        if d.get("brief"):
+            label = "Proje künyesi" if lang == "tr" else "Project brief"
+            rows = "".join(f'<div><dt>{e(t(r["label"], lang))}</dt><dd>{e(t(r["value"], lang))}</dd></div>' for r in d["brief"])
+            dataset = "Çalışmada kullanılan açık veri" if lang == "tr" else "Public dataset"
+            info = (f'<div class="project-brief"><h2>{label}</h2><dl>{rows}'
+                    f'<div><dt>{dataset}</dt><dd><a href="{e(p["source"])}">{e(p["links"][0]["label"])} · {e(p["tools"][0])} ↗</a></dd></div></dl></div>')
+            sec_html = f'<h2 class="approach-heading">{e(t(d["approach"], lang))}</h2>' + sec_html
+        else:
+            info = f"""<dl class="meta">{meta}</dl>
+<div class="tech mono"><span>{tech_label}</span><ul class="tech" style="margin:0">{"".join(f"<li>{up(e(x), lang)}</li>" for x in p.get("tools", []))}</ul></div>
+<div class="pp-metrics">{metrics}</div>"""
         body = f'''<nav class="crumbs mono" aria-label="breadcrumb"><a href="{home}">{l["home"]}</a><span>›</span><a href="{home}{l["dir"]}/">{l["projects"]}</a><span>›</span><span aria-current="page">{e(t(p["title"], lang))}</span></nav>
 <article>
 <header><h1 class="pp-title">{e(t(p["title"], lang))}</h1><p class="pp-lead">{e(t(p["summary"], lang))}</p>
 <ul class="badges mono">{badges}</ul>
 {f'<div class="pp-buttons">{btns}</div>' if btns else ""}
-<dl class="meta">{meta}</dl>
-<div class="tech mono"><span>{tech_label}</span><ul class="tech" style="margin:0">{"".join(f"<li>{up(e(x), lang)}</li>" for x in p.get("tools", []))}</ul></div>
-<div class="pp-metrics">{metrics}</div>
+{info}
 </header>
 {fig}
 {sec_html}

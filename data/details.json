@@ -988,8 +988,8 @@
     "slug": "termal-gunes-panelleri",
     "badges": [
       {
-        "tr": "Kişisel proje · Problem tanımı",
-        "en": "Personal project · Problem definition"
+        "tr": "Kişisel proje · Örnek müşteri senaryosu",
+        "en": "Personal project · Hypothetical client brief"
       }
     ],
     "meta": {
@@ -1009,44 +1009,70 @@
     "sections": [
       {
         "title": {
-          "tr": "Enerji sektöründe şirket ne yapıyor?",
-          "en": "What does the company do?"
+          "tr": "Problemin belirlenmesi",
+          "en": "Defining the problem"
         },
         "text": {
-          "tr": "Bu kişisel proje için bir saha senaryosu kurguladım. Güneş enerjisi santrallerine denetim hizmeti veren bir teknoloji şirketinde çalıştığımı düşündüm. Müşterimiz, elektrik üretimini düşürebilecek sorunları erken fark etmek ve bakım ekibini doğru panellere yönlendirmek istiyor.",
-          "en": "I built this personal project around a hypothetical field assignment. I imagined working for a technology company that inspects solar farms. Our client wants to spot problems that could reduce power generation and direct maintenance crews to the right panels."
+          "tr": "Bakım ekibinin her görüntüyü tek tek incelemesi zaman alıyor. Bu yüzden önce bitkilerin örttüğü panelleri nasıl ayırt edebileceğimi düşündüm. Müşterinin bize termal görüntüler göndereceğini öğrenince aklıma iki soru geldi.",
+          "en": "Reviewing each image takes the maintenance team time. I started by asking how I could identify panels covered by vegetation. When I learned that the client would send thermal images, two questions came to mind."
+        },
+        "questions": [
+          {
+            "tr": "Termal görüntü nedir?",
+            "en": "What is a thermal image?"
+          },
+          {
+            "tr": "Termal görüntüden nasıl bir veri elde ederim?",
+            "en": "What kind of data can I obtain from a thermal image?"
+          }
+        ]
+      }
+    ],
+    "brief": [
+      {
+        "label": {
+          "tr": "Sektör",
+          "en": "Sector"
+        },
+        "value": {
+          "tr": "Enerji teknolojileri ve güneş enerjisi santralleri",
+          "en": "Energy technology and solar farms"
         }
       },
       {
-        "title": {
-          "tr": "Sunduğumuz hizmet",
-          "en": "Our inspection service"
+        "label": {
+          "tr": "Hizmet",
+          "en": "Service"
         },
-        "text": {
-          "tr": "Santraldeki panelleri termal kameralı bir drone ile havadan görüntülüyoruz. Görüntülerdeki sıcaklık farklarını inceleyerek sahada kontrol edilmesi gereken panelleri belirliyor ve bakım ekibine raporluyoruz.",
-          "en": "We survey the solar farm with a drone equipped with a thermal camera. We examine temperature patterns, identify panels that warrant an on-site check and report them to the maintenance crew."
+        "value": {
+          "tr": "Panel denetimi ve bakım önceliklerinin belirlenmesi",
+          "en": "Panel inspection and maintenance prioritization"
         }
       },
       {
-        "title": {
-          "tr": "Panellerde hangi sorunlarla karşılaşabiliriz?",
-          "en": "What can go wrong with a panel?"
+        "label": {
+          "tr": "Görüntü kaynağı",
+          "en": "Image source"
         },
-        "text": {
-          "tr": "Panel yüzeyinde biriken toz ve kir, hücrelere ulaşan güneş ışığını azaltabilir. Hücre arızaları, fiziksel çatlaklar ve yerel aşırı ısınma da elektrik üretimini düşürebilir. Bazen sorun panelin çevresindedir. Örneğin panelin önünde büyüyen bitkiler yüzeyin bir bölümünü kapatarak gölgelenmeye yol açabilir.",
-          "en": "Dust and dirt on a panel can reduce the sunlight reaching its cells. Cell faults, physical cracks and local overheating can also reduce electricity output. Sometimes the cause is external. Plants growing in front of the panel can cover and shade part of its surface."
+        "value": {
+          "tr": "Müşterinin drone ile çekip bize gönderdiği termal görüntüler",
+          "en": "Thermal drone images collected and supplied by the client"
         }
       },
       {
-        "title": {
-          "tr": "İlk olarak hangi problemi ele aldım?",
-          "en": "Which problem did I choose first?"
+        "label": {
+          "tr": "Üretimi azaltabilen sorunlar",
+          "en": "Potential causes of lost output"
         },
-        "text": {
-          "tr": "Drone çekiminden sonra ekibin elinde çok sayıda panel görüntüsü kalıyor. Bitki örtüsünden etkilenen panelleri bulmak için tüm görüntüleri tek tek incelemek zaman alıyor. Üstelik termal görüntüdeki her sıcaklık farkı bitki örtüsünden kaynaklanmıyor. Bu yüzden ilk sorum şu oldu: Bir panelin termal görüntüsüne bakarak bitkilerin paneli kısmen örttüğünü anlayabilir miyim?",
-          "en": "Drone inspections produce many images. Reviewing each one to find panels affected by vegetation takes time. A temperature difference alone does not tell us the cause. My first question was whether a thermal image can tell us if vegetation partially covers a panel."
+        "value": {
+          "tr": "Toz ve kir birikimi, hücre arızaları, çatlaklar, aşırı ısınma, gölgelenme ve paneli örten bitkiler",
+          "en": "Dust and dirt, cell faults, cracks, overheating, shading and vegetation covering the panel"
         }
       }
-    ]
+    ],
+    "approach": {
+      "tr": "Problemi ele alış biçimim",
+      "en": "How I approach the problem"
+    }
   }
 }

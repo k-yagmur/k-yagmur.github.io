@@ -94,3 +94,15 @@ a.pl-card:hover h3{color:var(--acid)}
 .pl-card .ctx{color:var(--dim);font-size:10px;margin-top:-4px}
 .figure+.figure{margin-top:18px}
 .pl-card .thumb{width:100%;height:150px;object-fit:cover;object-position:center;border:1px solid var(--line);background:#0c100e}
+
+.project-brief{margin:32px 0 40px;border:1px solid var(--line);padding:20px 24px}
+.project-brief h2,.approach-heading,.approach-heading~.sec h3{font-family:var(--font-d);font-weight:700}
+.project-brief h2{font-size:20px;margin-bottom:12px}
+.project-brief dl>div{display:grid;grid-template-columns: minmax(190px,26%) 1fr;gap:4px 18px;border-top:1px solid var(--line);padding:9px 0;font-size:15px;line-height:1.5}
+.project-brief dt{color:var(--dim)}
+.project-brief a{color:var(--acid);overflow-wrap:anywhere}
+.approach-heading{font-size:clamp(25px,3vw,36px)}
+.approach-heading+.sec:first-of-type{margin-top:18px;padding-top:24px}
+.approach-heading~.sec h3{font-size:21px;margin-bottom:12px}
+.approach-heading~.sec .steps{margin-top:18px}
+@media(max-width:640px){.project-brief{padding:16px}.project-brief dl>div{grid-template-columns:1fr}.project-brief dt{font-size:13px}}
