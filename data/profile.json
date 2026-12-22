@@ -676,26 +676,38 @@
     {
       "id": "enerji",
       "tier": "vitrin",
-      "placeholder": true,
       "areas": [
-        "analiz",
+        "goruntu",
         "model"
       ],
       "year": "2026",
       "art": "wave",
       "context": {
-        "tr": "Enerji verisi · Yeni proje",
-        "en": "Energy data · New project"
+        "tr": "Kişisel proje · Problem tanımı",
+        "en": "Personal project · Problem definition"
       },
       "title": {
-        "tr": "Enerji veri seti projesi",
-        "en": "Energy dataset project"
+        "tr": "Termal görüntülerde güneş panellerini örten bitkilerin tespiti",
+        "en": "Detecting vegetation covering solar panels in thermal images"
       },
       "summary": {
-        "tr": "Hazırlanıyor.",
-        "en": "In progress."
+        "tr": "Bir güneş enerjisi santralinde bakım ekibi hangi panelleri önce kontrol etmeli? Bu projede, termal görüntülerden yola çıkarak bitkilerin gölgelediği panelleri nasıl belirleyebileceğimi araştırıyorum.",
+        "en": "Which solar panels should a maintenance crew inspect first? I am exploring how thermal images can help identify panels shaded by vegetation."
       },
-      "tools": []
+      "tools": [
+        "InfraredSolarModules"
+      ],
+      "problem": {
+        "tr": "Drone çekiminden sonra ekibin elinde çok sayıda panel görüntüsü kalıyor. Bitki örtüsünden etkilenen panelleri bulmak için tüm görüntüleri tek tek incelemek zaman alıyor.",
+        "en": "Drone inspections produce many images. Reviewing each one to find panels affected by vegetation takes time."
+      },
+      "source": "https://github.com/RaptorMaps/InfraredSolarModules",
+      "links": [
+        {
+          "label": "Raptor Maps",
+          "url": "https://github.com/RaptorMaps/InfraredSolarModules"
+        }
+      ]
     },
     {
       "id": "ml-karsilastirma",

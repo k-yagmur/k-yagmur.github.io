@@ -129,7 +129,10 @@ document.querySelectorAll('[data-f]').forEach(b => b.addEventListener('click', e
         badges = "".join(f"<li>{up(e(t(b, lang)), lang)}</li>" for b in d.get("badges", []))
         btns = "".join(f'<a class="pp-btn" href="{e(x["url"])}" target="_blank" rel="noopener">{l["github"]} ↗</a>' for x in p.get("links", []) if "github" in x["url"])
         src_val = (f'<a href="{e(p["links"][0]["url"])}" target="_blank" rel="noopener">GitHub ↗</a>' if p.get("links") else e(l["private"]))
-        if p["id"] == "ocr":
+        if d.get("sections"):
+            btns = ""
+            src_val = f'<a href="{e(p["links"][0]["url"])}" target="_blank" rel="noopener">{e(p["links"][0]["label"])} ↗</a>'
+        elif p["id"] == "ocr":
             src_val = e(t({"tr": "Kişisel çalışma", "en": "Personal work"}, lang))
         elif p["id"] == "yolo":
             src_val = f'<a href="{e(p["links"][0]["url"])}" target="_blank" rel="noopener">Project AgML ↗</a>'
@@ -143,24 +146,28 @@ document.querySelectorAll('[data-f]').forEach(b => b.addEventListener('click', e
         fig = "".join(f'<figure class="figure"><img src="{root}{e(t(f["src"], lang))}" alt="{e(t(f["caption"], lang))}" loading="lazy"><figcaption>{e(t(f["caption"], lang))}</figcaption></figure>' for f in figs)
         if d.get("figure_note"):
             fig += f'<p class="figure-note mono">{e(t(d["figure_note"], lang))}</p>'
-        stack = "".join(f'<div><h3>{up(e(t(s["layer"], lang)), lang)}</h3><ul>{chips(s["items"])}</ul></div>' for s in d["stack"])
+        stack = "".join(f'<div><h3>{up(e(t(s["layer"], lang)), lang)}</h3><ul>{chips(s["items"])}</ul></div>' for s in d.get("stack", []))
         rel = ""
         if p.get("related"):
             byid = {q["id"]: q for q in projects}
             rel = "<p><b>" + l["related"] + ":</b> " + ", ".join(e(t(byid[r]["title"], lang)) for r in p["related"] if r in byid) + "</p>"
-        secs = [
-            (l["overview"], f'<p>{e(t(d["overview"], lang))}</p>'),
-            (l["problem"], f'<p>{e(t(d["problem"], lang))}</p>'),
-            (l["pipeline"], f'<ol class="steps">{chips(d["pipeline"])}</ol>'),
-            (l["why"], f'<p>{e(t(d["why"], lang))}</p>'),
-            (l["result"], f'<p>{e(t(d["result"], lang))}</p>{rel}'),
-            (l["highlights"], f'<ul class="ticks">{chips(d["highlights"])}</ul>'),
-            (l["stack"], f'<div class="layers">{stack}</div>'),
-            (l["learned"], f'<p class="reflection">{e(t(p["reflection"], lang))}</p>'),
-        ]
+        if d.get("sections"):
+            secs = [(e(t(part["title"], lang)), f'<p>{e(t(part["text"], lang))}</p>') for part in d["sections"]]
+        else:
+            secs = [
+                (l["overview"], f'<p>{e(t(d["overview"], lang))}</p>'),
+                (l["problem"], f'<p>{e(t(d["problem"], lang))}</p>'),
+                (l["pipeline"], f'<ol class="steps">{chips(d["pipeline"])}</ol>'),
+                (l["why"], f'<p>{e(t(d["why"], lang))}</p>'),
+                (l["result"], f'<p>{e(t(d["result"], lang))}</p>{rel}'),
+                (l["highlights"], f'<ul class="ticks">{chips(d["highlights"])}</ul>'),
+                (l["stack"], f'<div class="layers">{stack}</div>'),
+                (l["learned"], f'<p class="reflection">{e(t(p["reflection"], lang))}</p>'),
+            ]
         if p["id"] == "yolo":
             for pos, title in [(2, ("Deney planı", "Experiment plan")), (4, ("Projenin durumu", "Project status")), (7, ("Veri sızıntısı riski", "Data leakage risk"))]:
                 secs[pos] = (title[lang == "en"], secs[pos][1])
+        tech_label = l["data"] if d.get("sections") else l["tech"]
         sec_html = "".join(f'<section class="sec"><span class="sec-no">{n:02d}</span><div><h2>{h}</h2>{c}</div></section>' for n, (h, c) in enumerate(secs, 1))
         body = f'''<nav class="crumbs mono" aria-label="breadcrumb"><a href="{home}">{l["home"]}</a><span>›</span><a href="{home}{l["dir"]}/">{l["projects"]}</a><span>›</span><span aria-current="page">{e(t(p["title"], lang))}</span></nav>
 <article>
@@ -168,7 +175,7 @@ document.querySelectorAll('[data-f]').forEach(b => b.addEventListener('click', e
 <ul class="badges mono">{badges}</ul>
 {f'<div class="pp-buttons">{btns}</div>' if btns else ""}
 <dl class="meta">{meta}</dl>
-<div class="tech mono"><span>{l["tech"]}</span><ul class="tech" style="margin:0">{"".join(f"<li>{up(e(x), lang)}</li>" for x in p.get("tools", []))}</ul></div>
+<div class="tech mono"><span>{tech_label}</span><ul class="tech" style="margin:0">{"".join(f"<li>{up(e(x), lang)}</li>" for x in p.get("tools", []))}</ul></div>
 <div class="pp-metrics">{metrics}</div>
 </header>
 {fig}

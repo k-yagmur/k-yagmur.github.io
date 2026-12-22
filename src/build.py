@@ -127,6 +127,7 @@ def build(lang):
         rel = ""
         if p.get("related"):
             rel = f'<p><b>{ui["related"]}:</b> {proof_links(p["related"])}</p>'
+        extra = "\n          ".join(f'<p><b>{ui[label]}:</b> {e(t(p[field], lang))}</p>' for field, label in (("method", "method"), ("reflection", "learned")) if p.get(field))
         vit.append(f'''    <article class="card" id="p-{p["id"]}" data-areas="{" ".join(p["areas"])}">
       <div class="card-info">
         <div class="card-top mono"><span>{up(e(t(p.get("context", ""), lang)), lang)}</span><span>{e(p["year"])}</span></div>
@@ -137,8 +138,7 @@ def build(lang):
         {f'<a class="card-case mono" href="{detail_href_from_home(lang, DETAILS[p["id"]]["slug"])}">{ui["case"]}</a>' if p["id"] in DETAILS else ""}
         <details class="card-details"><summary>{ui["details"]}</summary>
           <p><b>{ui["problem"]}:</b> {e(t(p["problem"], lang))}</p>
-          <p><b>{ui["method"]}:</b> {e(t(p["method"], lang))}</p>
-          <p><b>{ui["learned"]}:</b> {e(t(p["reflection"], lang))}</p>
+          {extra}
           {rel}
           <p class="card-links">{links}</p>
           {note}
