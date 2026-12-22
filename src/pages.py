@@ -155,6 +155,14 @@ document.querySelectorAll('[data-f]').forEach(b => b.addEventListener('click', e
             secs = []
             for part in d["sections"]:
                 content = f'<p>{e(t(part["text"], lang))}</p>'
+                content += "".join(f"<p>{e(t(line, lang))}</p>" for line in part.get("paragraphs", []))
+                if part.get("distribution"):
+                    fmt = lambda n: f"{n:,}".replace(",", ".") if lang == "tr" else f"{n:,}"
+                    col, amount, total = ("Veri etiketi", "Görüntü sayısı", "Toplam") if lang == "tr" else ("Dataset label", "Images", "Total")
+                    entries = part["distribution"]
+                    body_rows = "".join(f'<tr><th scope="row">{e(t(row["label"], lang))}</th><td>{fmt(row["count"])}</td></tr>' for row in entries)
+                    content += (f'<table class="label-counts"><thead><tr><th scope="col">{col}</th><th scope="col">{amount}</th></tr></thead>'
+                                f'<tbody>{body_rows}</tbody><tfoot><tr><th scope="row">{total}</th><td>{fmt(sum(row["count"] for row in entries))}</td></tr></tfoot></table>')
                 items = chips(part.get("questions", []))
                 for note in part.get("notes", []):
                     items += (f'<li><div class="step-note"><h4>{e(t(note["title"], lang))}</h4>'

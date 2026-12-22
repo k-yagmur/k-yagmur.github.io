@@ -988,8 +988,8 @@
     "slug": "termal-gunes-panelleri",
     "badges": [
       {
-        "tr": "Kişisel proje · Örnek müşteri senaryosu",
-        "en": "Personal project · Hypothetical client brief"
+        "tr": "Kişisel proje · Çalışma planı",
+        "en": "Personal project · Study plan"
       }
     ],
     "meta": {
@@ -1009,12 +1009,12 @@
     "sections": [
       {
         "title": {
-          "tr": "Problemin belirlenmesi",
-          "en": "Defining the problem"
+          "tr": "Görevim ve problemin belirlenmesi",
+          "en": "My task and the problem to solve"
         },
         "text": {
-          "tr": "Bakım ekibinin her görüntüyü tek tek incelemesi zaman alıyor. Bu yüzden önce bitkilerin örttüğü panelleri nasıl ayırt edebileceğimi düşündüm. Müşterinin bize termal görüntüler göndereceğini öğrenince aklıma iki soru geldi.",
-          "en": "Reviewing each image takes the maintenance team time. I started by asking how I could identify panels covered by vegetation. When I learned that the client would send thermal images, two questions came to mind."
+          "tr": "Elimde 24 × 40 piksellik 20.000 termal panel görüntüsü ve her görüntünün etiketini içeren bir JSON dosyası var. İlk görevim, daha önce görmediğim bir panel görüntüsünde bitki örtüsünün paneli kapatıp kapatmadığını belirlemek.",
+          "en": "I have 20,000 thermal images of solar panels, each 24 × 40 pixels, and a JSON file with a label for each image. My first task is to determine whether vegetation obscures a panel in a previously unseen image."
         },
         "questions": [
           {
@@ -1036,6 +1036,137 @@
               "tr": "Her veri bir bilgi taşır. Bu yüzden önce kendime “Bu veri hangi bilgiyi taşıyor?” diye sorarım. Termal kamera, yüzeylerden gelen kızılötesi ışınımı algılar. Görüntüdeki ton farkları, panel yüzeyindeki ısıl dağılım hakkında ipucu verir. Ben de bu bilgiyi ortaya çıkarmak için panelin hangi bölgelerinin çevresinden daha açık ya da daha koyu göründüğüne bakarım.",
               "en": "Every dataset carries information. I start by asking myself, “What does this data tell me?” A thermal camera detects infrared radiation from surfaces. Differences in image intensity offer clues about the thermal patterns across a panel. To explore those patterns, I look for areas that appear lighter or darker than their surroundings."
             }
+          }
+        ],
+        "paragraphs": [
+          {
+            "tr": "Bu aşamada arıza türlerini tek tek ayırmayacağım. Bir panelde hücre arızası olsa bile bitki örtüsü etiketi yoksa onu “diğer” grubuna alacağım. Bu nedenle “diğer” grubundaki her paneli sağlıklı kabul edemem.",
+            "en": "At this stage I will group all images without a vegetation label together, including those showing cell faults. A panel in this group is not necessarily healthy."
+          },
+          {
+            "tr": "Sistemin ne kadar güvenilir olduğunu iki soruyla değerlendireceğim. İşaretlediği panellerin kaçı gerçekten bitki örtüsünden etkilenmiş? Bitki örtüsünden etkilenen panellerin kaçını bulabilmiş? Yanlış alarmları ve kaçırdığı örnekleri inceleyip hangi durumlarda hata yaptığını raporlayacağım.",
+            "en": "I will assess reliability by asking what fraction of flagged panels are actually affected and what fraction of affected panels the model finds. I will inspect false alarms and missed cases and report when errors occur."
+          },
+          {
+            "tr": "Müşterinin bize termal görüntüler göndereceğini öğrenince aklıma iki soru geldi.",
+            "en": "When I learned the client would send thermal images, two questions came to mind."
+          }
+        ]
+      },
+      {
+        "title": {
+          "tr": "Veri setinde hangi sınıftan kaç görüntü var?",
+          "en": "How many images are in each class?"
+        },
+        "text": {
+          "tr": "Veri setinde 1.639 görüntü bitki örtüsü etiketi taşıyor. Kalan 18.361 görüntünün 10.000’inde anomali yok. Diğer 8.361 görüntüde farklı sorunlar var. Modelin bitki örtüsüyle en sık hangi sorunları karıştırdığını incelemek için bu etiketleri koruyacağım.",
+          "en": "The dataset contains 1,639 images labeled as vegetation. Of the remaining 18,361 images, 10,000 have no anomaly and 8,361 show other issues. I will keep the original labels to identify which issues the model most often confuses with vegetation."
+        },
+        "distribution": [
+          {
+            "label": {
+              "tr": "Anomali yok",
+              "en": "No-Anomaly"
+            },
+            "count": 10000
+          },
+          {
+            "label": {
+              "tr": "Hücre arızası",
+              "en": "Cell"
+            },
+            "count": 1877
+          },
+          {
+            "label": {
+              "tr": "Bitki örtüsü",
+              "en": "Vegetation"
+            },
+            "count": 1639
+          },
+          {
+            "label": {
+              "tr": "Diyot anomalisi",
+              "en": "Diode"
+            },
+            "count": 1499
+          },
+          {
+            "label": {
+              "tr": "Birden çok hücrede arıza",
+              "en": "Cell-Multi"
+            },
+            "count": 1288
+          },
+          {
+            "label": {
+              "tr": "Gölgelenme",
+              "en": "Shadowing"
+            },
+            "count": 1056
+          },
+          {
+            "label": {
+              "tr": "Çatlak",
+              "en": "Cracking"
+            },
+            "count": 940
+          },
+          {
+            "label": {
+              "tr": "Devre dışı panel",
+              "en": "Offline-Module"
+            },
+            "count": 827
+          },
+          {
+            "label": {
+              "tr": "Sıcak nokta",
+              "en": "Hot-Spot"
+            },
+            "count": 249
+          },
+          {
+            "label": {
+              "tr": "Birden çok sıcak nokta",
+              "en": "Hot-Spot-Multi"
+            },
+            "count": 246
+          },
+          {
+            "label": {
+              "tr": "Kirlenme",
+              "en": "Soiling"
+            },
+            "count": 204
+          },
+          {
+            "label": {
+              "tr": "Birden çok diyotta anomali",
+              "en": "Diode-Multi"
+            },
+            "count": 175
+          }
+        ],
+        "source": "https://github.com/RaptorMaps/InfraredSolarModules/blob/master/2020-02-14_InfraredSolarModules.zip • module_metadata.json"
+      },
+      {
+        "title": {
+          "tr": "Araştırma sorum",
+          "en": "My research question"
+        },
+        "text": {
+          "tr": "Düşük çözünürlüklü termal güneş paneli görüntülerinde bitki örtüsünü tespit ederken, klasik makine öğrenmesi algoritmaları ile evrişimli sinir ağları (CNN) arasında nasıl bir performans farkı var?",
+          "en": "How do classical machine learning algorithms and convolutional neural networks (CNNs) compare when identifying vegetation in low-resolution thermal images of solar panels?"
+        },
+        "paragraphs": [
+          {
+            "tr": "Her panel görüntüsü yalnızca 960 pikselden oluşuyor. Bu kadar az pikselle çalışırken benim seçtiğim özellikler mi, yoksa bir CNN’in doğrudan piksellerden öğrendiği örüntüler mi bitki örtüsünü daha iyi ayırt eder?",
+            "en": "What interests me is how much the model can learn from just 960 pixels per panel. Will the features I choose or the patterns a CNN learns directly from pixels distinguish vegetation more reliably?"
+          },
+          {
+            "tr": "İki yaklaşımı aynı eğitim, doğrulama ve test kümeleriyle karşılaştıracağım. Karar eşiklerini doğrulama kümesinde seçeceğim. Araştırma çıktısı olarak test sonuçlarını kesinlik, duyarlılık ve F1 puanıyla tek tabloda sunacağım. Modellerin farklı kararlar verdiği görüntüleri de yan yana inceleyeceğim.",
+            "en": "I will use the same training, validation and test sets for both approaches and select decision thresholds on the validation set. I will report test precision, recall and F1 in a single table, alongside images where the models disagree."
           }
         ]
       }
