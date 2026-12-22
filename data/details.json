@@ -1025,6 +1025,18 @@
             "tr": "Termal görüntüden nasıl bir veri elde ederim?",
             "en": "What kind of data can I obtain from a thermal image?"
           }
+        ],
+        "notes": [
+          {
+            "title": {
+              "tr": "Verinin taşıdığı bilginin incelenmesi",
+              "en": "Examining the information in the data"
+            },
+            "body": {
+              "tr": "Her veri bir bilgi taşır. Bu yüzden önce kendime “Bu veri hangi bilgiyi taşıyor?” diye sorarım. Termal kamera, yüzeylerden gelen kızılötesi ışınımı algılar. Görüntüdeki ton farkları, panel yüzeyindeki ısıl dağılım hakkında ipucu verir. Ben de bu bilgiyi ortaya çıkarmak için panelin hangi bölgelerinin çevresinden daha açık ya da daha koyu göründüğüne bakarım.",
+              "en": "Every dataset carries information. I start by asking myself, “What does this data tell me?” A thermal camera detects infrared radiation from surfaces. Differences in image intensity offer clues about the thermal patterns across a panel. To explore those patterns, I look for areas that appear lighter or darker than their surroundings."
+            }
+          }
         ]
       }
     ],

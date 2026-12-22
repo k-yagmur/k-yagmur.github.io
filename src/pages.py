@@ -155,8 +155,12 @@ document.querySelectorAll('[data-f]').forEach(b => b.addEventListener('click', e
             secs = []
             for part in d["sections"]:
                 content = f'<p>{e(t(part["text"], lang))}</p>'
-                if part.get("questions"):
-                    content += f'<ol class="steps">{chips(part["questions"])}</ol>'
+                items = chips(part.get("questions", []))
+                for note in part.get("notes", []):
+                    items += (f'<li><div class="step-note"><h4>{e(t(note["title"], lang))}</h4>'
+                              f'<p>{e(t(note["body"], lang))}</p></div></li>')
+                if items:
+                    content += f'<ol class="steps">{items}</ol>'
                 secs.append((e(t(part["title"], lang)), content))
         else:
             secs = [

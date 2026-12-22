@@ -106,3 +106,5 @@ a.pl-card:hover h3{color:var(--acid)}
 .approach-heading~.sec h3{font-size:21px;margin-bottom:12px}
 .approach-heading~.sec .steps{margin-top:18px}
 @media(max-width:640px){.project-brief{padding:16px}.project-brief dl>div{grid-template-columns:1fr}.project-brief dt{font-size:13px}}
+.step-note h4{font:inherit;font-weight:600;color:var(--ink)}
+.steps .step-note p{margin:8px 0 0 8px;padding-left:14px;border-left:2px solid var(--line);font-size:15px;line-height:1.65}
