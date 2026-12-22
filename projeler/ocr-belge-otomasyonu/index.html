@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OCR tabanlı belge işleme otomasyonu — Yağmur Koca</title>
+<meta name="description" content="Fiş fotoğraflarındaki metni okuyup Excel tablosuna aktaran bir Python uygulaması geliştirdim.">
+<meta name="theme-color" content="#090b0b">
+<meta property="og:title" content="OCR tabanlı belge işleme otomasyonu — Yağmur Koca">
+<meta property="og:description" content="Fiş fotoğraflarındaki metni okuyup Excel tablosuna aktaran bir Python uygulaması geliştirdim.">
+<meta property="og:type" content="article">
+<link rel="alternate" hreflang="en" href="../../en/projects/ocr-belge-otomasyonu/">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/pages.css">
+</head>
+<body class="pp">
+<!-- Bu dosya src/build.py ile data/profile.json + data/details.json'dan üretilir. Doğrudan düzenleme. -->
+<a class="skip-link" href="#icerik">İçeriğe geç</a>
+<header class="pp-nav">
+  <a href="../../" class="pp-logo">YAĞMUR<i>·</i>KOCA</a>
+  <nav class="pp-links mono" aria-label="Ana gezinme">
+    <a href="../../">ANA SAYFA</a>
+    <a href="../../projeler/">PROJELER</a>
+    <a href="../../#contact">İLETİŞİM</a>
+    <a href="../../en/projects/ocr-belge-otomasyonu/" class="lang-switch" hreflang="en" lang="en">EN</a>
+  </nav>
+</header>
+<main id="icerik" class="pp-main">
+<nav class="crumbs mono" aria-label="breadcrumb"><a href="../../">Ana Sayfa</a><span>›</span><a href="../../projeler/">Projeler</a><span>›</span><span aria-current="page">OCR tabanlı belge işleme otomasyonu</span></nav>
+<article>
+<header><h1 class="pp-title">OCR tabanlı belge işleme otomasyonu</h1><p class="pp-lead">Fiş fotoğraflarındaki metni okuyup Excel tablosuna aktaran bir Python uygulaması geliştirdim.</p>
+<ul class="badges mono"><li>KİŞİSEL PROJE · TAMAMLANDI</li></ul>
+
+<dl class="meta"><div><dt class="mono">TİP</dt><dd>Belge otomasyonu</dd></div><div><dt class="mono">YIL</dt><dd>2026</dd></div><div><dt class="mono">ROL</dt><dd>Uygulama geliştirme</dd></div><div><dt class="mono">VERİ</dt><dd>Fiş fotoğrafları</dd></div><div><dt class="mono">KAYNAK</dt><dd>Kişisel çalışma</dd></div></dl>
+<div class="tech mono"><span>TEKNOLOJİLER</span><ul class="tech" style="margin:0"><li>PYTHON</li><li>OCR</li><li>EXCEL</li></ul></div>
+<div class="pp-metrics"><div><b>OCR</b><span>metin tanıma</span></div><div><b>Excel</b><span>tablo çıktısı</span></div></div>
+</header>
+
+<section class="sec"><span class="sec-no">01</span><div><h2>Genel bakış</h2><p>Python ile görüntüyü okuma ve tabloya aktarma adımlarını tek uygulamada birleştirdim. Fişi yükledikten sonra metni Excel’de inceleyip düzenleyebiliyorum.</p></div></section><section class="sec"><span class="sec-no">02</span><div><h2>Problem</h2><p>Bir fişin fotoğrafı elimde olsa bile içeriğini Excel’de kullanmak için satırları tek tek yazmam gerekiyordu. Bu tekrar eden işi nasıl otomatikleştirebilirdim?</p></div></section><section class="sec"><span class="sec-no">03</span><div><h2>Yöntem ve veri hattı</h2><ol class="steps"><li>Fişin fotoğrafını uygulamaya yüklüyorum.</li><li>Optik karakter tanıma (OCR) ile görüntüdeki yazıları makine tarafından okunabilir metne dönüştürüyorum.</li><li>Okunan metni tabloya yerleştirip Excel’e aktarıyorum.</li></ol></div></section><section class="sec"><span class="sec-no">04</span><div><h2>Neden önemli</h2><p>Tüm fişi yeniden yazmak yerine Excel’e aktarılan hücreleri orijinal görüntüyle karşılaştırabiliyorum.</p></div></section><section class="sec"><span class="sec-no">05</span><div><h2>Sonuç</h2><p>Fotoğraftan Excel’e aktarımı tamamladım. Sonraki geliştirmede farklı fiş düzenlerinde ve düşük ışıkta çekilmiş fotoğraflarda okuma hatalarını karşılaştırmak istiyorum.</p></div></section><section class="sec"><span class="sec-no">06</span><div><h2>Öne çıkanlar</h2><ul class="ticks"><li>Girdi olarak fiş fotoğrafı kullanılıyor.</li><li>Çıktı, Excel’de düzenlenebilen bir tablo.</li></ul></div></section><section class="sec"><span class="sec-no">07</span><div><h2>Teknik yapı</h2><div class="layers"><div><h3>GİRDİ</h3><ul><li>Fiş görüntüsü</li></ul></div><div><h3>METİN TANIMA</h3><ul><li>Python</li><li>OCR</li></ul></div><div><h3>ÇIKTI</h3><ul><li>Excel</li></ul></div></div></div></section><section class="sec"><span class="sec-no">08</span><div><h2>Ne öğrendim</h2><p class="reflection">Okunan metni kontrol ederken özellikle tutarlara bakıyorum. Atlanan bir virgül, doğru tanınmış rakamların bile anlamını değiştirebilir.</p></div></section>
+</article>
+<a class="next" href="../yolo-yabanci-ot-tespiti/"><span>SIRADAKİ PROJE</span><b>YOLO ile susam tarlasında yabancı ot tespiti →</b><p>Aynı karedeki susam bitkilerini ve yabancı otları ayrı ayrı bulmak için bir nesne tespiti deneyi hazırlıyorum.</p></a>
+</main>
+<footer class="pp-footer mono">
+  <span>© 2026 YAĞMUR KOCA</span>
+  <a href="mailto:koca_yagmur@icloud.com">koca_yagmur@icloud.com</a>
+  <a href="https://github.com/k-yagmur" target="_blank" rel="noopener">GITHUB ↗</a>
+</footer>
+</body>
+</html>

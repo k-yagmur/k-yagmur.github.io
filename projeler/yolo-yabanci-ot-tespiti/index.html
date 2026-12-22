@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YOLO ile susam tarlasında yabancı ot tespiti — Yağmur Koca</title>
+<meta name="description" content="Aynı karedeki susam bitkilerini ve yabancı otları ayrı ayrı bulmak için bir nesne tespiti deneyi hazırlıyorum.">
+<meta name="theme-color" content="#090b0b">
+<meta property="og:title" content="YOLO ile susam tarlasında yabancı ot tespiti — Yağmur Koca">
+<meta property="og:description" content="Aynı karedeki susam bitkilerini ve yabancı otları ayrı ayrı bulmak için bir nesne tespiti deneyi hazırlıyorum.">
+<meta property="og:type" content="article">
+<link rel="alternate" hreflang="en" href="../../en/projects/yolo-yabanci-ot-tespiti/">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/pages.css">
+</head>
+<body class="pp">
+<!-- Bu dosya src/build.py ile data/profile.json + data/details.json'dan üretilir. Doğrudan düzenleme. -->
+<a class="skip-link" href="#icerik">İçeriğe geç</a>
+<header class="pp-nav">
+  <a href="../../" class="pp-logo">YAĞMUR<i>·</i>KOCA</a>
+  <nav class="pp-links mono" aria-label="Ana gezinme">
+    <a href="../../">ANA SAYFA</a>
+    <a href="../../projeler/">PROJELER</a>
+    <a href="../../#contact">İLETİŞİM</a>
+    <a href="../../en/projects/yolo-yabanci-ot-tespiti/" class="lang-switch" hreflang="en" lang="en">EN</a>
+  </nav>
+</header>
+<main id="icerik" class="pp-main">
+<nav class="crumbs mono" aria-label="breadcrumb"><a href="../../">Ana Sayfa</a><span>›</span><a href="../../projeler/">Projeler</a><span>›</span><span aria-current="page">YOLO ile susam tarlasında yabancı ot tespiti</span></nav>
+<article>
+<header><h1 class="pp-title">YOLO ile susam tarlasında yabancı ot tespiti</h1><p class="pp-lead">Aynı karedeki susam bitkilerini ve yabancı otları ayrı ayrı bulmak için bir nesne tespiti deneyi hazırlıyorum.</p>
+<ul class="badges mono"><li>KİŞİSEL PROJE · GELİŞTİRİLİYOR</li></ul>
+
+<dl class="meta"><div><dt class="mono">TİP</dt><dd>Nesne tespiti</dd></div><div><dt class="mono">YIL</dt><dd>2026</dd></div><div><dt class="mono">ROL</dt><dd>Deney tasarımı ve veri hazırlığı</dd></div><div><dt class="mono">VERİ</dt><dd>Susam ve yabancı ot görüntüleri</dd></div><div><dt class="mono">KAYNAK</dt><dd><a href="https://huggingface.co/datasets/Project-AgML/sesame_crop_weed_detection" target="_blank" rel="noopener">Project AgML ↗</a></dd></div></dl>
+<div class="tech mono"><span>TEKNOLOJİLER</span><ul class="tech" style="margin:0"><li>PYTHON</li><li>YOLO11N</li><li>ULTRALYTİCS</li><li>GOOGLE COLAB</li></ul></div>
+<div class="pp-metrics"><div><b>1.300</b><span>veri setindeki görüntü</span></div><div><b>2.072</b><span>etiketli kutu</span></div></div>
+</header>
+
+<section class="sec"><span class="sec-no">01</span><div><h2>Genel bakış</h2><p>Hazır etiketli bir veri seti seçtim ve Google Colab için bir çalışma defteri hazırladım. Hedefim her bitkinin konumunu bir kutuyla işaretlemek ve hangi sınıfa ait olduğunu tahmin etmek.</p></div></section><section class="sec"><span class="sec-no">02</span><div><h2>Problem</h2><p>Model bir susam bitkisini yabancı ot sanırsa ürüne zarar verilebilir. Bir otu kaçırırsa ot tarlada kalır. Bu iki hatayı nasıl ayrı ayrı ölçebilirim?</p></div></section><section class="sec"><span class="sec-no">03</span><div><h2>Deney planı</h2><ol class="steps"><li>Hazır etiketleri görüntülerin üzerine çizerek sınıfları ve kutu sınırlarını kontrol et.</li><li>Kutu koordinatlarını YOLO biçimine dönüştür. Aynı fotoğraftan türetilen benzer görüntüleri aynı grupta tutmaya çalış.</li><li>Önceden eğitilmiş YOLO11n modelini susam ve yabancı ot sınıflarına uyarla.</li><li>Doğrulama verisinde hataları incele. Son modeli ayrılmış test görüntüleriyle değerlendir.</li></ol></div></section><section class="sec"><span class="sec-no">04</span><div><h2>Neden önemli</h2><p>Yabancı ot olarak işaretlenen bitkilerin ne kadarının gerçekten ot olduğunu ve tarladaki otların ne kadarının bulunduğunu ayrı ayrı değerlendireceğim.</p></div></section><section class="sec"><span class="sec-no">05</span><div><h2>Projenin durumu</h2><p>Çalışma defteri hazır. Model eğitimi ve test değerlendirmesi henüz yapılmadı. Eğitimden sonra örnek tahminleri, yanlış tespitleri ve sınıf bazında sonuçları burada paylaşacağım.</p></div></section><section class="sec"><span class="sec-no">06</span><div><h2>Öne çıkanlar</h2><ul class="ticks"><li>Yanlış alarm örneği: susamı yabancı ot olarak işaretlemek.</li><li>Kaçırılan hedef örneği: bir yabancı otun çevresine kutu çizmemek.</li></ul></div></section><section class="sec"><span class="sec-no">07</span><div><h2>Teknik yapı</h2><div class="layers"><div><h3>VERİ HAZIRLIĞI</h3><ul><li>Python</li><li>Pillow</li></ul></div><div><h3>PLANLANAN EĞİTİM</h3><ul><li>YOLO11n</li><li>Google Colab</li></ul></div><div><h3>DEĞERLENDİRME</h3><ul><li>Precision</li><li>Recall</li><li>mAP50-95</li></ul></div></div></div></section><section class="sec"><span class="sec-no">08</span><div><h2>Veri sızıntısı riski</h2><p class="reflection">Veri setindeki bazı görüntüler aynı fotoğraftan türetilmiş. Benzer kareler hem eğitimde hem testte yer alırsa modelin yeni bir tarladaki başarısını olduğundan yüksek tahmin edebilirim.</p></div></section>
+</article>
+<a class="next" href="../nadir-olay-tespiti/"><span>SIRADAKİ PROJE</span><b>M33 Gökadası&#x27;nda makine öğrenmesi ile gezegenimsi bulutsu tespiti →</b><p>Yüksek lisans tezimin makine öğrenmesi uygulaması: sektör verisindeki nadir olay ve anomali tespiti problemleriyle benzerlik gösteren, aşırı dengesiz bir veri seti.</p></a>
+</main>
+<footer class="pp-footer mono">
+  <span>© 2026 YAĞMUR KOCA</span>
+  <a href="mailto:koca_yagmur@icloud.com">koca_yagmur@icloud.com</a>
+  <a href="https://github.com/k-yagmur" target="_blank" rel="noopener">GITHUB ↗</a>
+</footer>
+</body>
+</html>

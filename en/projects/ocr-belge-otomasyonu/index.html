@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OCR document automation — Yağmur Koca</title>
+<meta name="description" content="I built a Python application that reads text from receipt photos and transfers it to an Excel spreadsheet.">
+<meta name="theme-color" content="#090b0b">
+<meta property="og:title" content="OCR document automation — Yağmur Koca">
+<meta property="og:description" content="I built a Python application that reads text from receipt photos and transfers it to an Excel spreadsheet.">
+<meta property="og:type" content="article">
+<link rel="alternate" hreflang="tr" href="../../../projeler/ocr-belge-otomasyonu/">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../css/style.css">
+<link rel="stylesheet" href="../../../css/pages.css">
+</head>
+<body class="pp">
+<!-- Bu dosya src/build.py ile data/profile.json + data/details.json'dan üretilir. Doğrudan düzenleme. -->
+<a class="skip-link" href="#icerik">Skip to content</a>
+<header class="pp-nav">
+  <a href="../../../en/" class="pp-logo">YAĞMUR<i>·</i>KOCA</a>
+  <nav class="pp-links mono" aria-label="Main navigation">
+    <a href="../../../en/">HOME</a>
+    <a href="../../../en/projects/">PROJECTS</a>
+    <a href="../../../en/#contact">CONTACT</a>
+    <a href="../../../projeler/ocr-belge-otomasyonu/" class="lang-switch" hreflang="tr" lang="tr">TR</a>
+  </nav>
+</header>
+<main id="icerik" class="pp-main">
+<nav class="crumbs mono" aria-label="breadcrumb"><a href="../../../en/">Home</a><span>›</span><a href="../../../en/projects/">Projects</a><span>›</span><span aria-current="page">OCR document automation</span></nav>
+<article>
+<header><h1 class="pp-title">OCR document automation</h1><p class="pp-lead">I built a Python application that reads text from receipt photos and transfers it to an Excel spreadsheet.</p>
+<ul class="badges mono"><li>PERSONAL PROJECT · COMPLETED</li></ul>
+
+<dl class="meta"><div><dt class="mono">TYPE</dt><dd>Document automation</dd></div><div><dt class="mono">YEAR</dt><dd>2026</dd></div><div><dt class="mono">ROLE</dt><dd>Application development</dd></div><div><dt class="mono">DATA</dt><dd>Receipt photos</dd></div><div><dt class="mono">SOURCE</dt><dd>Personal work</dd></div></dl>
+<div class="tech mono"><span>TECH STACK</span><ul class="tech" style="margin:0"><li>PYTHON</li><li>OCR</li><li>EXCEL</li></ul></div>
+<div class="pp-metrics"><div><b>OCR</b><span>text recognition</span></div><div><b>Excel</b><span>spreadsheet output</span></div></div>
+</header>
+
+<section class="sec"><span class="sec-no">01</span><div><h2>Overview</h2><p>I combined image reading and spreadsheet export in a single Python application. After uploading the receipt, I can review and edit the text in Excel.</p></div></section><section class="sec"><span class="sec-no">02</span><div><h2>Problem</h2><p>Even with a photo of a receipt, I still had to type its contents into Excel. How could I automate that repetitive step?</p></div></section><section class="sec"><span class="sec-no">03</span><div><h2>Method and data pipeline</h2><ol class="steps"><li>I load a receipt photo into the application.</li><li>I use optical character recognition (OCR) to turn the printed characters into machine-readable text.</li><li>I arrange the extracted text in a table and export it to Excel.</li></ol></div></section><section class="sec"><span class="sec-no">04</span><div><h2>Why it matters</h2><p>I can compare the spreadsheet cells with the original photo instead of retyping the entire receipt.</p></div></section><section class="sec"><span class="sec-no">05</span><div><h2>Result</h2><p>The photo-to-Excel workflow is complete. Next I want to compare recognition errors across different receipt layouts and low-light photos.</p></div></section><section class="sec"><span class="sec-no">06</span><div><h2>Highlights</h2><ul class="ticks"><li>The input is a receipt photo.</li><li>The output is an editable Excel table.</li></ul></div></section><section class="sec"><span class="sec-no">07</span><div><h2>Technical structure</h2><div class="layers"><div><h3>INPUT</h3><ul><li>Receipt image</li></ul></div><div><h3>RECOGNITION</h3><ul><li>Python</li><li>OCR</li></ul></div><div><h3>OUTPUT</h3><ul><li>Excel</li></ul></div></div></div></section><section class="sec"><span class="sec-no">08</span><div><h2>What I learned</h2><p class="reflection">When checking the extracted text, I pay particular attention to amounts. A missing decimal separator can change the value even if every digit is correct.</p></div></section>
+</article>
+<a class="next" href="../yolo-yabanci-ot-tespiti/"><span>NEXT PROJECT</span><b>Detecting weeds in sesame fields with YOLO →</b><p>I am preparing an object detection experiment to locate individual sesame plants and weeds in the same image.</p></a>
+</main>
+<footer class="pp-footer mono">
+  <span>© 2026 YAĞMUR KOCA</span>
+  <a href="mailto:koca_yagmur@icloud.com">koca_yagmur@icloud.com</a>
+  <a href="https://github.com/k-yagmur" target="_blank" rel="noopener">GITHUB ↗</a>
+</footer>
+</body>
+</html>

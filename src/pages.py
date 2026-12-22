@@ -129,6 +129,10 @@ document.querySelectorAll('[data-f]').forEach(b => b.addEventListener('click', e
         badges = "".join(f"<li>{up(e(t(b, lang)), lang)}</li>" for b in d.get("badges", []))
         btns = "".join(f'<a class="pp-btn" href="{e(x["url"])}" target="_blank" rel="noopener">{l["github"]} ↗</a>' for x in p.get("links", []) if "github" in x["url"])
         src_val = (f'<a href="{e(p["links"][0]["url"])}" target="_blank" rel="noopener">GitHub ↗</a>' if p.get("links") else e(l["private"]))
+        if p["id"] == "ocr":
+            src_val = e(t({"tr": "Kişisel çalışma", "en": "Personal work"}, lang))
+        elif p["id"] == "yolo":
+            src_val = f'<a href="{e(p["links"][0]["url"])}" target="_blank" rel="noopener">Project AgML ↗</a>'
         meta = (f'<div><dt class="mono">{l["type"]}</dt><dd>{e(t(d["meta"]["type"], lang))}</dd></div>'
                 f'<div><dt class="mono">{l["year"]}</dt><dd>{e(p["year"])}</dd></div>'
                 f'<div><dt class="mono">{l["role"]}</dt><dd>{e(t(d["meta"]["role"], lang))}</dd></div>'
@@ -154,6 +158,9 @@ document.querySelectorAll('[data-f]').forEach(b => b.addEventListener('click', e
             (l["stack"], f'<div class="layers">{stack}</div>'),
             (l["learned"], f'<p class="reflection">{e(t(p["reflection"], lang))}</p>'),
         ]
+        if p["id"] == "yolo":
+            for pos, title in [(2, ("Deney planı", "Experiment plan")), (4, ("Projenin durumu", "Project status")), (7, ("Veri sızıntısı riski", "Data leakage risk"))]:
+                secs[pos] = (title[lang == "en"], secs[pos][1])
         sec_html = "".join(f'<section class="sec"><span class="sec-no">{n:02d}</span><div><h2>{h}</h2>{c}</div></section>' for n, (h, c) in enumerate(secs, 1))
         body = f'''<nav class="crumbs mono" aria-label="breadcrumb"><a href="{home}">{l["home"]}</a><span>›</span><a href="{home}{l["dir"]}/">{l["projects"]}</a><span>›</span><span aria-current="page">{e(t(p["title"], lang))}</span></nav>
 <article>

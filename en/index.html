@@ -75,10 +75,10 @@
       <span class="ht-line"><span class="ht-word hero-serif" data-split>Koca</span></span>
     </h1>
     <div class="hero-sub">
-      <ul class="hero-titles mono" data-intro><li>Junior Data Analyst</li><li>Junior Data Scientist</li><li>Junior Researcher</li></ul>
+      <ul class="hero-titles mono" data-intro><li>Junior Data Analyst</li><li>Junior Machine Learning and Remote Sensing</li><li>Junior Data Scientist</li><li>Junior Researcher</li></ul>
       <ul class="hero-edu" data-intro><li>MSc · Astronomy and Astrophysics · Çukurova University</li><li>BSc · Space Sciences and Technologies · Akdeniz University</li></ul>
       <p class="hero-desc" data-intro>I graduated in Space Sciences and Technologies and hold a master&#x27;s degree in Astronomy and Astrophysics. I enjoy analyzing data from different disciplines and approaching complex problems in a data-driven way. By combining my scientific research background with Python, data analysis and machine learning, I build solutions to data problems across different fields while advancing my analytical skills in data science.</p>
-      <div class="hero-actions hero-links" data-intro><a href="../cv/Yagmur_Koca_CV_Veri_Analisti.pdf" class="primary-link mono" target="_blank" rel="noopener" download>Data Analyst CV (Turkish) <span>↓</span></a><a href="https://www.linkedin.com/in/koca-yagmur/" class="text-link mono" target="_blank" rel="noopener">LINKEDIN <span>↗</span></a><a href="https://github.com/k-yagmur" class="text-link mono" target="_blank" rel="noopener">GITHUB <span>↗</span></a></div>
+      <div class="hero-actions hero-links" data-intro><a href="../cv/Yagmur_Koca_CV_Veri_Analisti.pdf" class="primary-link mono" target="_blank" rel="noopener" download>Data Analyst CV (Turkish) <span>↓</span></a><a href="../cv/Yagmur_Koca_CV_Makine_Ogrenmesi_Uzaktan_Algilama.pdf" class="primary-link mono" target="_blank" rel="noopener" download>Junior Machine Learning and Remote Sensing CV (TR) <span>↓</span></a><a href="https://www.linkedin.com/in/koca-yagmur/" class="text-link mono" target="_blank" rel="noopener">LINKEDIN <span>↗</span></a><a href="https://github.com/k-yagmur" class="text-link mono" target="_blank" rel="noopener">GITHUB <span>↗</span></a></div>
     </div>
   </div>
   <div class="specimen" aria-hidden="true"><span class="mono specimen-label">FIG. 001 / SPHERE</span><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><span class="specimen-cross">+</span><span class="mono specimen-caption">FROM NOISE TO SIGNAL.<br>MOVE THE CURSOR TO INTERACT.</span></div>
@@ -213,6 +213,46 @@
       <div class="card-art"><canvas data-art="wave"></canvas><span class="card-art-tag mono">BSC THESIS · PYTHON</span></div>
       <span class="card-num" aria-hidden="true">05</span>
     </article>
+    <article class="card" id="p-ocr" data-areas="otomasyon goruntu">
+      <div class="card-info">
+        <div class="card-top mono"><span>PERSONAL PROJECT · COMPLETED</span><span>2026</span></div>
+        <h3 class="card-title"><a href="./projects/ocr-belge-otomasyonu/">OCR document automation</a></h3>
+        <p class="card-desc">I built a Python application that reads text from receipt photos and transfers it to an Excel spreadsheet.</p>
+        <div class="card-metrics"><div class="metric"><b>OCR</b><span>text recognition</span></div><div class="metric"><b>Excel</b><span>spreadsheet output</span></div></div>
+        <ul class="card-tags mono"><li>PYTHON</li><li>OCR</li><li>EXCEL</li></ul>
+        <a class="card-case mono" href="./projects/ocr-belge-otomasyonu/">CASE STUDY →</a>
+        <details class="card-details"><summary>DETAILS</summary>
+          <p><b>Problem:</b> Even with a photo of a receipt, I still had to type its contents into Excel. How could I automate that repetitive step?</p>
+          <p><b>Method:</b> I combined image reading and spreadsheet export in a single Python application. After uploading the receipt, I can review and edit the text in Excel.</p>
+          <p><b>What I learned:</b> When checking the extracted text, I pay particular attention to amounts. A missing decimal separator can change the value even if every digit is correct.</p>
+          
+          <p class="card-links"></p>
+          
+        </details>
+      </div>
+      <div class="card-art"><canvas data-art="tokens"></canvas><span class="card-art-tag mono">PERSONAL PROJECT · COMPLETED</span></div>
+      <span class="card-num" aria-hidden="true">06</span>
+    </article>
+    <article class="card" id="p-yolo" data-areas="goruntu model">
+      <div class="card-info">
+        <div class="card-top mono"><span>PERSONAL PROJECT · IN PROGRESS</span><span>2026</span></div>
+        <h3 class="card-title"><a href="./projects/yolo-yabanci-ot-tespiti/">Detecting weeds in sesame fields with YOLO</a></h3>
+        <p class="card-desc">I am preparing an object detection experiment to locate individual sesame plants and weeds in the same image.</p>
+        <div class="card-metrics"><div class="metric"><b>1,300</b><span>dataset images</span></div><div class="metric"><b>2,072</b><span>annotated boxes</span></div></div>
+        <ul class="card-tags mono"><li>PYTHON</li><li>YOLO11N</li><li>ULTRALYTICS</li><li>GOOGLE COLAB</li></ul>
+        <a class="card-case mono" href="./projects/yolo-yabanci-ot-tespiti/">CASE STUDY →</a>
+        <details class="card-details"><summary>DETAILS</summary>
+          <p><b>Problem:</b> Mistaking sesame for a weed could damage a crop. Missing a weed leaves it in the field. How can I measure these two errors separately?</p>
+          <p><b>Method:</b> I selected an annotated dataset and prepared a Google Colab notebook. The goal is to draw a box around each plant and predict its class.</p>
+          <p><b>What I learned:</b> Some images are variants of the same photo. If similar frames occur in both training and test sets, I may overestimate performance in a new field.</p>
+          
+          <p class="card-links"><a href="https://huggingface.co/datasets/Project-AgML/sesame_crop_weed_detection" target="_blank" rel="noopener">Project AgML ↗</a></p>
+          
+        </details>
+      </div>
+      <div class="card-art"><canvas data-art="ridge"></canvas><span class="card-art-tag mono">PERSONAL PROJECT · IN PROGRESS</span></div>
+      <span class="card-num" aria-hidden="true">07</span>
+    </article>
     <article class="card card-soon" id="p-enerji" data-areas="analiz model">
       <div class="card-info">
         <div class="card-top mono"><span>ENERGY DATA · NEW PROJECT</span><span>2026</span></div>
@@ -220,7 +260,7 @@
         <p class="card-desc mono soon">IN PROGRESS.</p>
       </div>
       <div class="card-art"><canvas data-art="wave"></canvas></div>
-      <span class="card-num" aria-hidden="true">06</span>
+      <span class="card-num" aria-hidden="true">08</span>
     </article>
   </div>
 

@@ -785,5 +785,203 @@
         ]
       }
     ]
+  },
+  "ocr": {
+    "slug": "ocr-belge-otomasyonu",
+    "badges": [
+      {
+        "tr": "Kişisel proje · Tamamlandı",
+        "en": "Personal project · Completed"
+      }
+    ],
+    "meta": {
+      "type": {
+        "tr": "Belge otomasyonu",
+        "en": "Document automation"
+      },
+      "role": {
+        "tr": "Uygulama geliştirme",
+        "en": "Application development"
+      },
+      "data": {
+        "tr": "Fiş fotoğrafları",
+        "en": "Receipt photos"
+      }
+    },
+    "overview": {
+      "tr": "Python ile görüntüyü okuma ve tabloya aktarma adımlarını tek uygulamada birleştirdim. Fişi yükledikten sonra metni Excel’de inceleyip düzenleyebiliyorum.",
+      "en": "I combined image reading and spreadsheet export in a single Python application. After uploading the receipt, I can review and edit the text in Excel."
+    },
+    "problem": {
+      "tr": "Bir fişin fotoğrafı elimde olsa bile içeriğini Excel’de kullanmak için satırları tek tek yazmam gerekiyordu. Bu tekrar eden işi nasıl otomatikleştirebilirdim?",
+      "en": "Even with a photo of a receipt, I still had to type its contents into Excel. How could I automate that repetitive step?"
+    },
+    "pipeline": [
+      {
+        "tr": "Fişin fotoğrafını uygulamaya yüklüyorum.",
+        "en": "I load a receipt photo into the application."
+      },
+      {
+        "tr": "Optik karakter tanıma (OCR) ile görüntüdeki yazıları makine tarafından okunabilir metne dönüştürüyorum.",
+        "en": "I use optical character recognition (OCR) to turn the printed characters into machine-readable text."
+      },
+      {
+        "tr": "Okunan metni tabloya yerleştirip Excel’e aktarıyorum.",
+        "en": "I arrange the extracted text in a table and export it to Excel."
+      }
+    ],
+    "why": {
+      "tr": "Tüm fişi yeniden yazmak yerine Excel’e aktarılan hücreleri orijinal görüntüyle karşılaştırabiliyorum.",
+      "en": "I can compare the spreadsheet cells with the original photo instead of retyping the entire receipt."
+    },
+    "result": {
+      "tr": "Fotoğraftan Excel’e aktarımı tamamladım. Sonraki geliştirmede farklı fiş düzenlerinde ve düşük ışıkta çekilmiş fotoğraflarda okuma hatalarını karşılaştırmak istiyorum.",
+      "en": "The photo-to-Excel workflow is complete. Next I want to compare recognition errors across different receipt layouts and low-light photos."
+    },
+    "highlights": [
+      {
+        "tr": "Girdi olarak fiş fotoğrafı kullanılıyor.",
+        "en": "The input is a receipt photo."
+      },
+      {
+        "tr": "Çıktı, Excel’de düzenlenebilen bir tablo.",
+        "en": "The output is an editable Excel table."
+      }
+    ],
+    "stack": [
+      {
+        "layer": {
+          "tr": "Girdi",
+          "en": "Input"
+        },
+        "items": [
+          {
+            "tr": "Fiş görüntüsü",
+            "en": "Receipt image"
+          }
+        ]
+      },
+      {
+        "layer": {
+          "tr": "Metin tanıma",
+          "en": "Recognition"
+        },
+        "items": [
+          "Python",
+          "OCR"
+        ]
+      },
+      {
+        "layer": {
+          "tr": "Çıktı",
+          "en": "Output"
+        },
+        "items": [
+          "Excel"
+        ]
+      }
+    ],
+    "figures": []
+  },
+  "yolo": {
+    "slug": "yolo-yabanci-ot-tespiti",
+    "badges": [
+      {
+        "tr": "Kişisel proje · Geliştiriliyor",
+        "en": "Personal project · In progress"
+      }
+    ],
+    "meta": {
+      "type": {
+        "tr": "Nesne tespiti",
+        "en": "Object detection"
+      },
+      "role": {
+        "tr": "Deney tasarımı ve veri hazırlığı",
+        "en": "Experiment design and data preparation"
+      },
+      "data": {
+        "tr": "Susam ve yabancı ot görüntüleri",
+        "en": "Sesame and weed images"
+      }
+    },
+    "overview": {
+      "tr": "Hazır etiketli bir veri seti seçtim ve Google Colab için bir çalışma defteri hazırladım. Hedefim her bitkinin konumunu bir kutuyla işaretlemek ve hangi sınıfa ait olduğunu tahmin etmek.",
+      "en": "I selected an annotated dataset and prepared a Google Colab notebook. The goal is to draw a box around each plant and predict its class."
+    },
+    "problem": {
+      "tr": "Model bir susam bitkisini yabancı ot sanırsa ürüne zarar verilebilir. Bir otu kaçırırsa ot tarlada kalır. Bu iki hatayı nasıl ayrı ayrı ölçebilirim?",
+      "en": "Mistaking sesame for a weed could damage a crop. Missing a weed leaves it in the field. How can I measure these two errors separately?"
+    },
+    "pipeline": [
+      {
+        "tr": "Hazır etiketleri görüntülerin üzerine çizerek sınıfları ve kutu sınırlarını kontrol et.",
+        "en": "Inspect the class labels and boxes overlaid on the images."
+      },
+      {
+        "tr": "Kutu koordinatlarını YOLO biçimine dönüştür. Aynı fotoğraftan türetilen benzer görüntüleri aynı grupta tutmaya çalış.",
+        "en": "Convert boxes to YOLO format and group likely variants of the same photo together."
+      },
+      {
+        "tr": "Önceden eğitilmiş YOLO11n modelini susam ve yabancı ot sınıflarına uyarla.",
+        "en": "Fine-tune a pretrained YOLO11n detector on sesame and weed labels."
+      },
+      {
+        "tr": "Doğrulama verisinde hataları incele. Son modeli ayrılmış test görüntüleriyle değerlendir.",
+        "en": "Review validation errors and evaluate the final model on held-out test images."
+      }
+    ],
+    "why": {
+      "tr": "Yabancı ot olarak işaretlenen bitkilerin ne kadarının gerçekten ot olduğunu ve tarladaki otların ne kadarının bulunduğunu ayrı ayrı değerlendireceğim.",
+      "en": "I will measure both the share of weed detections that are correct and the share of actual weeds detected."
+    },
+    "result": {
+      "tr": "Çalışma defteri hazır. Model eğitimi ve test değerlendirmesi henüz yapılmadı. Eğitimden sonra örnek tahminleri, yanlış tespitleri ve sınıf bazında sonuçları burada paylaşacağım.",
+      "en": "The notebook is ready. Model training and testing are pending. I will add predictions, errors and per-class results after training."
+    },
+    "highlights": [
+      {
+        "tr": "Yanlış alarm örneği: susamı yabancı ot olarak işaretlemek.",
+        "en": "False positive example: labeling sesame as a weed."
+      },
+      {
+        "tr": "Kaçırılan hedef örneği: bir yabancı otun çevresine kutu çizmemek.",
+        "en": "False negative example: missing a weed entirely."
+      }
+    ],
+    "stack": [
+      {
+        "layer": {
+          "tr": "Veri hazırlığı",
+          "en": "Preparation"
+        },
+        "items": [
+          "Python",
+          "Pillow"
+        ]
+      },
+      {
+        "layer": {
+          "tr": "Planlanan eğitim",
+          "en": "Planned training"
+        },
+        "items": [
+          "YOLO11n",
+          "Google Colab"
+        ]
+      },
+      {
+        "layer": {
+          "tr": "Değerlendirme",
+          "en": "Evaluation"
+        },
+        "items": [
+          "Precision",
+          "Recall",
+          "mAP50-95"
+        ]
+      }
+    ],
+    "figures": []
   }
 }

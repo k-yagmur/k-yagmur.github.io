@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Detecting weeds in sesame fields with YOLO — Yağmur Koca</title>
+<meta name="description" content="I am preparing an object detection experiment to locate individual sesame plants and weeds in the same image.">
+<meta name="theme-color" content="#090b0b">
+<meta property="og:title" content="Detecting weeds in sesame fields with YOLO — Yağmur Koca">
+<meta property="og:description" content="I am preparing an object detection experiment to locate individual sesame plants and weeds in the same image.">
+<meta property="og:type" content="article">
+<link rel="alternate" hreflang="tr" href="../../../projeler/yolo-yabanci-ot-tespiti/">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../css/style.css">
+<link rel="stylesheet" href="../../../css/pages.css">
+</head>
+<body class="pp">
+<!-- Bu dosya src/build.py ile data/profile.json + data/details.json'dan üretilir. Doğrudan düzenleme. -->
+<a class="skip-link" href="#icerik">Skip to content</a>
+<header class="pp-nav">
+  <a href="../../../en/" class="pp-logo">YAĞMUR<i>·</i>KOCA</a>
+  <nav class="pp-links mono" aria-label="Main navigation">
+    <a href="../../../en/">HOME</a>
+    <a href="../../../en/projects/">PROJECTS</a>
+    <a href="../../../en/#contact">CONTACT</a>
+    <a href="../../../projeler/yolo-yabanci-ot-tespiti/" class="lang-switch" hreflang="tr" lang="tr">TR</a>
+  </nav>
+</header>
+<main id="icerik" class="pp-main">
+<nav class="crumbs mono" aria-label="breadcrumb"><a href="../../../en/">Home</a><span>›</span><a href="../../../en/projects/">Projects</a><span>›</span><span aria-current="page">Detecting weeds in sesame fields with YOLO</span></nav>
+<article>
+<header><h1 class="pp-title">Detecting weeds in sesame fields with YOLO</h1><p class="pp-lead">I am preparing an object detection experiment to locate individual sesame plants and weeds in the same image.</p>
+<ul class="badges mono"><li>PERSONAL PROJECT · IN PROGRESS</li></ul>
+
+<dl class="meta"><div><dt class="mono">TYPE</dt><dd>Object detection</dd></div><div><dt class="mono">YEAR</dt><dd>2026</dd></div><div><dt class="mono">ROLE</dt><dd>Experiment design and data preparation</dd></div><div><dt class="mono">DATA</dt><dd>Sesame and weed images</dd></div><div><dt class="mono">SOURCE</dt><dd><a href="https://huggingface.co/datasets/Project-AgML/sesame_crop_weed_detection" target="_blank" rel="noopener">Project AgML ↗</a></dd></div></dl>
+<div class="tech mono"><span>TECH STACK</span><ul class="tech" style="margin:0"><li>PYTHON</li><li>YOLO11N</li><li>ULTRALYTICS</li><li>GOOGLE COLAB</li></ul></div>
+<div class="pp-metrics"><div><b>1,300</b><span>dataset images</span></div><div><b>2,072</b><span>annotated boxes</span></div></div>
+</header>
+
+<section class="sec"><span class="sec-no">01</span><div><h2>Overview</h2><p>I selected an annotated dataset and prepared a Google Colab notebook. The goal is to draw a box around each plant and predict its class.</p></div></section><section class="sec"><span class="sec-no">02</span><div><h2>Problem</h2><p>Mistaking sesame for a weed could damage a crop. Missing a weed leaves it in the field. How can I measure these two errors separately?</p></div></section><section class="sec"><span class="sec-no">03</span><div><h2>Experiment plan</h2><ol class="steps"><li>Inspect the class labels and boxes overlaid on the images.</li><li>Convert boxes to YOLO format and group likely variants of the same photo together.</li><li>Fine-tune a pretrained YOLO11n detector on sesame and weed labels.</li><li>Review validation errors and evaluate the final model on held-out test images.</li></ol></div></section><section class="sec"><span class="sec-no">04</span><div><h2>Why it matters</h2><p>I will measure both the share of weed detections that are correct and the share of actual weeds detected.</p></div></section><section class="sec"><span class="sec-no">05</span><div><h2>Project status</h2><p>The notebook is ready. Model training and testing are pending. I will add predictions, errors and per-class results after training.</p></div></section><section class="sec"><span class="sec-no">06</span><div><h2>Highlights</h2><ul class="ticks"><li>False positive example: labeling sesame as a weed.</li><li>False negative example: missing a weed entirely.</li></ul></div></section><section class="sec"><span class="sec-no">07</span><div><h2>Technical structure</h2><div class="layers"><div><h3>PREPARATION</h3><ul><li>Python</li><li>Pillow</li></ul></div><div><h3>PLANNED TRAINING</h3><ul><li>YOLO11n</li><li>Google Colab</li></ul></div><div><h3>EVALUATION</h3><ul><li>Precision</li><li>Recall</li><li>mAP50-95</li></ul></div></div></div></section><section class="sec"><span class="sec-no">08</span><div><h2>Data leakage risk</h2><p class="reflection">Some images are variants of the same photo. If similar frames occur in both training and test sets, I may overestimate performance in a new field.</p></div></section>
+</article>
+<a class="next" href="../nadir-olay-tespiti/"><span>NEXT PROJECT</span><b>Planetary nebula detection in the M33 galaxy with machine learning →</b><p>The machine learning application of my MSc thesis: an extremely imbalanced dataset that closely resembles rare-event and anomaly detection problems in industry data.</p></a>
+</main>
+<footer class="pp-footer mono">
+  <span>© 2026 YAĞMUR KOCA</span>
+  <a href="mailto:koca_yagmur@icloud.com">koca_yagmur@icloud.com</a>
+  <a href="https://github.com/k-yagmur" target="_blank" rel="noopener">GITHUB ↗</a>
+</footer>
+</body>
+</html>

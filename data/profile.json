@@ -2,7 +2,7 @@
   "_readme": "TEK KAYNAK. Site ve CV'ler bu dosyadan üretilir. Her metin alanı {tr, en}. Rakamlar yalnızca kanıtı olan kaynaklardan; kaynak alanı dosya yerini gösterir (yayında görünmez).",
   "meta": {
     "name": "Yağmur Koca",
-    "updated": "2026-12-20",
+    "updated": "2026-12-22",
     "email": "koca_yagmur@icloud.com",
     "github": "https://github.com/k-yagmur",
     "linkedin": "https://www.linkedin.com/in/koca-yagmur/",
@@ -37,11 +37,13 @@
     "titles": {
       "tr": [
         "Junior Veri Analisti",
+        "Junior Makine Öğrenmesi ve Uzaktan Algılama",
         "Junior Data Scientist",
         "Junior Araştırmacı"
       ],
       "en": [
         "Junior Data Analyst",
+        "Junior Machine Learning and Remote Sensing",
         "Junior Data Scientist",
         "Junior Researcher"
       ]
@@ -61,12 +63,20 @@
         {
           "label": "CV · Veri Analisti",
           "href": "cv/Yagmur_Koca_CV_Veri_Analisti.pdf"
+        },
+        {
+          "label": "CV · Junior Makine Öğrenmesi ve Uzaktan Algılama",
+          "href": "cv/Yagmur_Koca_CV_Makine_Ogrenmesi_Uzaktan_Algilama.pdf"
         }
       ],
       "en": [
         {
           "label": "Data Analyst CV (Turkish)",
           "href": "cv/Yagmur_Koca_CV_Veri_Analisti.pdf"
+        },
+        {
+          "label": "Junior Machine Learning and Remote Sensing CV (TR)",
+          "href": "cv/Yagmur_Koca_CV_Makine_Ogrenmesi_Uzaktan_Algilama.pdf"
         }
       ]
     }
@@ -536,6 +546,132 @@
         "tr": "İlk sürümler çalışmadı; koşul durumlarında hatalar vardı. Her hafta test raporu yazıp hatayı belgeledim ve algoritmayı adım adım düzelttim. Bir aracı güvenilir yapan şey, nerede yanıldığını kayıt altına almak.",
         "en": "The first versions didn't work; there were bugs in the conditions. Each week I wrote a test report, documented the error and fixed the algorithm step by step. What makes a tool trustworthy is recording where it went wrong."
       }
+    },
+    {
+      "id": "ocr",
+      "tier": "vitrin",
+      "areas": [
+        "otomasyon",
+        "goruntu"
+      ],
+      "year": "2026",
+      "art": "tokens",
+      "title": {
+        "tr": "OCR tabanlı belge işleme otomasyonu",
+        "en": "OCR document automation"
+      },
+      "summary": {
+        "tr": "Fiş fotoğraflarındaki metni okuyup Excel tablosuna aktaran bir Python uygulaması geliştirdim.",
+        "en": "I built a Python application that reads text from receipt photos and transfers it to an Excel spreadsheet."
+      },
+      "problem": {
+        "tr": "Bir fişin fotoğrafı elimde olsa bile içeriğini Excel’de kullanmak için satırları tek tek yazmam gerekiyordu. Bu tekrar eden işi nasıl otomatikleştirebilirdim?",
+        "en": "Even with a photo of a receipt, I still had to type its contents into Excel. How could I automate that repetitive step?"
+      },
+      "method": {
+        "tr": "Python ile görüntüyü okuma ve tabloya aktarma adımlarını tek uygulamada birleştirdim. Fişi yükledikten sonra metni Excel’de inceleyip düzenleyebiliyorum.",
+        "en": "I combined image reading and spreadsheet export in a single Python application. After uploading the receipt, I can review and edit the text in Excel."
+      },
+      "reflection": {
+        "tr": "Okunan metni kontrol ederken özellikle tutarlara bakıyorum. Atlanan bir virgül, doğru tanınmış rakamların bile anlamını değiştirebilir.",
+        "en": "When checking the extracted text, I pay particular attention to amounts. A missing decimal separator can change the value even if every digit is correct."
+      },
+      "tools": [
+        "Python",
+        "OCR",
+        "Excel"
+      ],
+      "context": {
+        "tr": "Kişisel proje · Tamamlandı",
+        "en": "Personal project · Completed"
+      },
+      "links": [],
+      "source": "Yağmur Koca, OCR tabanlı belge işleme otomasyonu, 2026",
+      "metrics": [
+        {
+          "value": "OCR",
+          "label": {
+            "tr": "metin tanıma",
+            "en": "text recognition"
+          }
+        },
+        {
+          "value": "Excel",
+          "label": {
+            "tr": "tablo çıktısı",
+            "en": "spreadsheet output"
+          }
+        }
+      ]
+    },
+    {
+      "id": "yolo",
+      "tier": "vitrin",
+      "areas": [
+        "goruntu",
+        "model"
+      ],
+      "year": "2026",
+      "art": "ridge",
+      "title": {
+        "tr": "YOLO ile susam tarlasında yabancı ot tespiti",
+        "en": "Detecting weeds in sesame fields with YOLO"
+      },
+      "summary": {
+        "tr": "Aynı karedeki susam bitkilerini ve yabancı otları ayrı ayrı bulmak için bir nesne tespiti deneyi hazırlıyorum.",
+        "en": "I am preparing an object detection experiment to locate individual sesame plants and weeds in the same image."
+      },
+      "problem": {
+        "tr": "Model bir susam bitkisini yabancı ot sanırsa ürüne zarar verilebilir. Bir otu kaçırırsa ot tarlada kalır. Bu iki hatayı nasıl ayrı ayrı ölçebilirim?",
+        "en": "Mistaking sesame for a weed could damage a crop. Missing a weed leaves it in the field. How can I measure these two errors separately?"
+      },
+      "method": {
+        "tr": "Hazır etiketli bir veri seti seçtim ve Google Colab için bir çalışma defteri hazırladım. Hedefim her bitkinin konumunu bir kutuyla işaretlemek ve hangi sınıfa ait olduğunu tahmin etmek.",
+        "en": "I selected an annotated dataset and prepared a Google Colab notebook. The goal is to draw a box around each plant and predict its class."
+      },
+      "reflection": {
+        "tr": "Veri setindeki bazı görüntüler aynı fotoğraftan türetilmiş. Benzer kareler hem eğitimde hem testte yer alırsa modelin yeni bir tarladaki başarısını olduğundan yüksek tahmin edebilirim.",
+        "en": "Some images are variants of the same photo. If similar frames occur in both training and test sets, I may overestimate performance in a new field."
+      },
+      "tools": [
+        "Python",
+        "YOLO11n",
+        "Ultralytics",
+        "Google Colab"
+      ],
+      "context": {
+        "tr": "Kişisel proje · Geliştiriliyor",
+        "en": "Personal project · In progress"
+      },
+      "links": [
+        {
+          "label": "Project AgML",
+          "url": "https://huggingface.co/datasets/Project-AgML/sesame_crop_weed_detection"
+        }
+      ],
+      "source": "https://huggingface.co/datasets/Project-AgML/sesame_crop_weed_detection",
+      "metrics": [
+        {
+          "value": {
+            "tr": "1.300",
+            "en": "1,300"
+          },
+          "label": {
+            "tr": "veri setindeki görüntü",
+            "en": "dataset images"
+          }
+        },
+        {
+          "value": {
+            "tr": "2.072",
+            "en": "2,072"
+          },
+          "label": {
+            "tr": "etiketli kutu",
+            "en": "annotated boxes"
+          }
+        }
+      ]
     },
     {
       "id": "enerji",

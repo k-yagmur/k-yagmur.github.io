@@ -697,3 +697,5 @@ body:not(.anim) .cursor,body:not(.anim) .work-filters,body:not(.anim) .copy-emai
 .cert-list{display:grid;gap:8px;margin:2.5vh 0 3vh;padding-left:18px;list-style:square;color:var(--ink);font-size:clamp(14px,1.1vw,16.5px)}
 .cert-list li::marker{color:var(--acid)}
 .contact-text{max-width:56ch;font-size:clamp(16px,1.4vw,20px);line-height:1.6;margin:3vh 0 4vh;opacity:.85}
+.hero-links .primary-link{max-width:100%;line-height:1.4;white-space:normal}
+.hero-titles li{max-width:100%;line-height:1.45;white-space:normal}
